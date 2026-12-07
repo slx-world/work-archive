@@ -111,7 +111,10 @@ def scan(path, data, reviews):
         except UnicodeDecodeError:
             return {"non-utf8-text"}
     entry = reviews.get(normalized, {})
-    if isinstance(entry, dict) and entry.get("sha256") == digest and entry.get("redacted") is True and entry.get("reviewed_by") and entry.get("reviewed_at"):
+    reviewed_hashes = entry.get("sha256") if isinstance(entry, dict) else None
+    if isinstance(reviewed_hashes, str):
+        reviewed_hashes = [reviewed_hashes]
+    if isinstance(entry, dict) and isinstance(reviewed_hashes, list) and digest in reviewed_hashes and entry.get("redacted") is True and entry.get("reviewed_by") and entry.get("reviewed_at"):
         return set()
     return {"binary-requires-manual-redaction-review"}
 
