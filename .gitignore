@@ -15,6 +15,7 @@ credentials.json
 raw/
 private/
 local-only/
+_tmp_shapi/
 .DS_Store
 Thumbs.db
 ~$*

@@ -1,0 +1,30 @@
+[
+  {
+    "lable": "开发指南",
+    "value": 0
+  },
+  {
+    "lable": "公共",
+    "value": 1
+  },
+  {
+    "lable": "开票（数电）",
+    "value": 3
+  },
+  {
+    "lable": "开票（乐企）",
+    "value": 4
+  },
+  {
+    "lable": "OCR及查验",
+    "value": 5
+  },
+  {
+    "lable": "进项勾选",
+    "value": 6
+  },
+  {
+    "lable": "纳税申报",
+    "value": 7
+  }
+]

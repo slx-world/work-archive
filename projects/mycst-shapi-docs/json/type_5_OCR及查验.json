@@ -1,0 +1,2527 @@
+[
+  {
+    "id": "b47bc589e8f74bf292cea1347d3b571d",
+    "type": "5",
+    "title": "发票查验",
+    "data": {
+      "sort": "1",
+      "type": [
+        5
+      ],
+      "title": "发票查验",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "parameterInstance": "FPDM=[发票代码]&FPHM=[发票号码]&KPRQ=[开票日期]&XYM=[校验码]&BHSJE=[不含税金额]&token=",
+      "requestParameters": [
+        {
+          "id": "d876c71b-f7aa-47f9-b32d-b592564df11f",
+          "name": "fpdm",
+          "describe": "发票代码;数电发票时可不传;注意机动车发票用纸质发票号码查验",
+          "leave": 1,
+          "isbt": "可选"
+        },
+        {
+          "id": "e5575324-27dd-4218-a87c-ef9f772517fa",
+          "name": "fphm",
+          "describe": "发票号码;数电发票时传20位;注意机动车发票用纸质发票号码查验",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e2218875-2407-4f99-8b67-945d00d84ec3",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "d2f75261-974b-43d3-9e8a-2949e48495b7",
+          "name": "xym",
+          "describe": "校验码，除专票后，需要传这个，可以只传后6位",
+          "leave": 1,
+          "isbt": "可选"
+        },
+        {
+          "id": "da1948d3-2771-48b1-9d8a-40d631be6270",
+          "name": "bhsje",
+          "describe": "不含税金额;数电发票时需传含税金额",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "b2dee982-9678-4a48-b680-e0782e3ef8c5",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "c427b665-b9e2-4a81-8c8b-558a2dd853b1",
+          "name": "hsje",
+          "describe": "含税金额，当传此值时，bhsje就是不含税金额",
+          "leave": 1
+        }
+      ],
+      "responseExample": "{     \"invoiceCode\": \"044002300211\",     \"invoiceNo\": \"20313577\",     \"invoiceType\": \"10\",     \"realinvoiceType\": \"10\",     \"invoiceDate\": \"20240102\",     \"machineNo\": \"661840465301\",     \"buyerName\": \"示例姓名\",     \"salerName\": \"示例姓名\",     \"khmc_ly\": \"1\",     \"khmc_redis\": \"\",     \"xfmc_redis\": \"广东帝豪药业有限公司\",     \"buyerTaxNo\": \"91441300MA52BR554R\",     \"buyerAddressPhone\": \"\",     \"buyerAccount\": \"\",     \"checkCode\": \"59249777454028895930\",     \"checkCount\": 1,     \"drawer\": \"\",     \"payee\": \"\",     \"reviewer\": \"\",     \"resultCode\": \"0000\",     \"resultTip\": \"查验成功发票一致\",     \"salerTaxNo\": \"REDACTED_TAXNO\",     \"salerAddressPhone\": \"广州市黄埔区国际生物岛螺旋大道68号合景科盛广场A栋地上第7层01、02单元 020-89811503\",     \"salerBankAccount\": \"招商银行广州海珠支行120914388810902\",     \"cancellationMark\": \"0\",     \"invoiceAmount\": \"438.58\",     \"taxAmount\": \"57.01\",     \"totalAmount\": \"495.59\",     \"fplxdm\": \"\",     \"hcbz\": \"0\",     \"qdbz\": \"0\",     \"remark\": \"共3个订单：SKP2023c1075270,SKP2023c1075275,SKP2023c1075276\",     \"remark_b64\": \"5YWxM+S4quiuouWNle+8mlNLUDIwMjNjMTA3NTI3MCxTS1AyMDIzYzEwNzUyNzUsU0tQMjAyM2MxMDc1Mjc2\",     \"detailList\": [         {             \"goodsName\": \"*中成药*痛风舒片\",             \"specificationModel\": \"0.33g*15片*2板\",             \"unit\": \"盒\",             \"num\": \"4.00000000\",             \"unitPrice\": \"3.36250000\",             \"detailAmount\": \"13.45\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"1.75\",             \"flbm\": \"1070304040000000000\",             \"detailNo\": \"1\"         },         {             \"goodsName\": \"*中成药*痛风舒片\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-0.27\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.03\",             \"flbm\": \"1070304040000000000\",             \"detailNo\": \"2\"         },         {             \"goodsName\": \"*化学药品制剂*转移因子口服溶液\",             \"specificationModel\": \"10ml*6支\",             \"unit\": \"盒\",             \"num\": \"6.00000000\",             \"unitPrice\": \"7.16833333\",             \"detailAmount\": \"43.01\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"5.59\",             \"flbm\": \"1070302130000000000\",             \"detailNo\": \"3\"         },         {             \"goodsName\": \"*化学药品制剂*转移因子口服溶液\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-0.85\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.11\",             \"flbm\": \"1070302130000000000\",             \"detailNo\": \"4\"         },         {             \"goodsName\": \"*中成药*复方枣仁胶囊\",             \"specificationModel\": \"0.4g*6粒\",             \"unit\": \"盒\",             \"num\": \"1.00000000\",             \"unitPrice\": \"30.87000000\",             \"detailAmount\": \"30.87\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"4.01\",             \"flbm\": \"1070304080000000000\",             \"detailNo\": \"5\"         },         {             \"goodsName\": \"*中成药*复方枣仁胶囊\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-0.61\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.08\",             \"flbm\": \"1070304080000000000\",             \"detailNo\": \"6\"         },         {             \"goodsName\": \"*中成药*连花清瘟胶囊\",             \"specificationModel\": \"0.35g*12粒*2板\",             \"unit\": \"盒\",             \"num\": \"9.00000000\",             \"unitPrice\": \"9.42444444\",             \"detailAmount\": \"84.82\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"11.03\",             \"flbm\": \"1070304080000000000\",             \"detailNo\": \"7\"         },         {             \"goodsName\": \"*中成药*连花清瘟胶囊\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-1.69\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.22\",             \"flbm\": \"1070304080000000000\",             \"detailNo\": \"8\"         },         {             \"goodsName\": \"*化学药品制剂*双氯芬酸钠缓释片\",             \"specificationModel\": \"75mg*10片\",             \"unit\": \"盒\",             \"num\": \"3.00000000\",             \"unitPrice\": \"24.33666667\",             \"detailAmount\": \"73.01\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"9.49\",             \"flbm\": \"1070302050000000000\",             \"detailNo\": \"9\"         },         {             \"goodsName\": \"*化学药品制剂*双氯芬酸钠缓释片\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-1.44\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.19\",             \"flbm\": \"1070302050000000000\",             \"detailNo\": \"10\"         },         {             \"goodsName\": \"*中成药*参苓白术丸\",             \"specificationModel\": \"6g*10袋\",             \"unit\": \"盒\",             \"num\": \"5.00000000\",             \"unitPrice\": \"8.39000000\",             \"detailAmount\": \"41.95\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"5.45\",             \"flbm\": \"1070304010000000000\",             \"detailNo\": \"11\"         },         {             \"goodsName\": \"*中成药*参苓白术丸\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-0.83\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.11\",             \"flbm\": \"1070304010000000000\",             \"detailNo\": \"12\"         },         {             \"goodsName\": \"*化学药品制剂*替米沙坦片\",             \"specificationModel\": \"20mg*14片*2板\",             \"unit\": \"盒\",             \"num\": \"4.00000000\",             \"unitPrice\": \"7.78750000\",             \"detailAmount\": \"31.15\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"4.05\",             \"flbm\": \"1070302050000000000\",             \"detailNo\": \"13\"         },         {             \"goodsName\": \"*化学药品制剂*替米沙坦片\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-0.61\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.08\",             \"flbm\": \"1070302050000000000\",             \"detailNo\": \"14\"         },         {             \"goodsName\": \"*化学药品制剂*维生素C泡腾片\",             \"specificationModel\": \"1.0g*15片(橙味)\",             \"unit\": \"盒\",             \"num\": \"2.00000000\",             \"unitPrice\": \"13.03500000\",             \"detailAmount\": \"26.07\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"3.39\",             \"flbm\": \"1070302050000000000\",             \"detailNo\": \"15\"         },         {             \"goodsName\": \"*化学药品制剂*维生素C泡腾片\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-0.51\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.07\",             \"flbm\": \"1070302050000000000\",             \"detailNo\": \"16\"         },         {             \"goodsName\": \"*化学药品制剂*复方葡萄糖酸钙口服溶液\",             \"specificationModel\": \"10ml*12支\",             \"unit\": \"盒\",             \"num\": \"5.00000000\",             \"unitPrice\": \"20.62000000\",             \"detailAmount\": \"103.1\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"13.4\",             \"flbm\": \"1070302130000000000\",             \"detailNo\": \"17\"         },         {             \"goodsName\": \"*化学药品制剂*复方葡萄糖酸钙口服溶液\",             \"specificationModel\": \"\",             \"unit\": \"\",             \"num\": \"\",             \"unitPrice\": \"\",             \"detailAmount\": \"-2.04\",             \"taxRate\": \"13.0\",             \"taxAmount\": \"-0.26\",             \"flbm\": \"1070302130000000000\",             \"detailNo\": \"18\"         }     ],     \"balance\": \"1124872\" }",
+      "messageData": [
+        {
+          "id": "6f32448e-1014-4786-a627-b510b8e6b797",
+          "name": "resultCode",
+          "describe": "查验结果：0000 查验成功，0001 代码号码输入错误， 0002 开票日期有误，0003 校验码必需输入\\金额必需输入，0005 查无此票，0004/0006 系统异常，0008 超过查验次数，0009 查验不一致，0010/0011/0012 税务局异常",
+          "leave": 1
+        },
+        {
+          "id": "d1847bf5-ae38-4a71-ae2d-0d2bb6e5ec1b",
+          "name": "resultTip",
+          "describe": "查询结果的信息",
+          "leave": 1
+        },
+        {
+          "id": "54bd091a-4616-444d-aa14-8dd4549dcc61",
+          "name": "invoiceCode",
+          "describe": "类型代码",
+          "leave": 1
+        },
+        {
+          "id": "0059ea37-9e8e-4018-95d6-4a7e278742c4",
+          "name": "invoiceNo",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "dd71edfe-a42c-4799-a18c-32e13305aa90",
+          "name": "invoiceType",
+          "describe": "发票种类01纸质发票（增值税专用发票）04纸质发票（普通发票）03机动车销售统一发票 08电子发票（增值税专用发票）(电专)10电子发票（普通发票）14电子发票（普通发票-通行费）09数电发票(需要再与realinvoiceType字段组合判断,realinvoiceType 08 数电电子专票 09 数电纸质专票 10=数电电子普票 11 数电纸质普票)",
+          "leave": 1
+        },
+        {
+          "id": "68ad0683-9a4d-4db5-93c0-f0a5d7e92985",
+          "name": "realinvoiceType",
+          "describe": "真实发票种类",
+          "leave": 1
+        },
+        {
+          "id": "80116702-36ff-46cd-a849-b69f7edbadc1",
+          "name": "invoiceDate",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "7a62a464-08f7-4bf5-a1da-242fb5c3ee6c",
+          "name": "machineNo",
+          "describe": "机器编码",
+          "leave": 1
+        },
+        {
+          "id": "380da281-8378-4ff4-8c73-1a038727b382",
+          "name": "buyerName",
+          "describe": "购买方名称",
+          "leave": 1
+        },
+        {
+          "id": "37348a8a-9386-42f8-9ce4-34e5769ed866",
+          "name": "salerName",
+          "describe": "销方名称",
+          "leave": 1
+        },
+        {
+          "id": "34977f46-3fab-4012-89b6-381eb0ad6a63",
+          "name": "buyerTaxNo",
+          "describe": "购买方税号",
+          "leave": 1
+        },
+        {
+          "id": "e9c9a726-83c9-432d-970c-3a9d1d810564",
+          "name": "buyerAddressPhone",
+          "describe": "购买方地址电话",
+          "leave": 1
+        },
+        {
+          "id": "2d8e3ce9-ff67-4462-b2d4-29ac03e0de84",
+          "name": "buyerAccount",
+          "describe": "购买方银行账号",
+          "leave": 1
+        },
+        {
+          "id": "5a97bef0-7f2e-41d5-ad44-2300dc0dd8e3",
+          "name": "checkCode",
+          "describe": "校验码",
+          "leave": 1
+        },
+        {
+          "id": "2dff634a-b148-4b14-b680-2a4cbbccac95",
+          "name": "checkCount",
+          "describe": "查验次数",
+          "leave": 1
+        },
+        {
+          "id": "5f6260fa-0223-4c12-98d9-f0dabb24d1d9",
+          "name": "salerTaxNo",
+          "describe": "销方税号",
+          "leave": 1
+        },
+        {
+          "id": "469fc5b9-fdae-4449-9e73-de4e94218451",
+          "name": "salerAddressPhone",
+          "describe": "销方地址电话",
+          "leave": 1
+        },
+        {
+          "id": "a30cd1e3-3f36-4a73-8f52-f8d0cb024199",
+          "name": "salerBankAccount",
+          "describe": "销方银行账号",
+          "leave": 1
+        },
+        {
+          "id": "3e6bf8e1-226c-4383-9eef-0f8b1ea3ba84",
+          "name": "cancellationMark",
+          "describe": "作废标记 0 未作废 1 已作废",
+          "leave": 1
+        },
+        {
+          "id": "de7da79f-85bf-4fe8-8e03-f6e43582e4f8",
+          "name": "invoiceAmount",
+          "describe": "整张发票不含税金额",
+          "leave": 1
+        },
+        {
+          "id": "9d877984-b22e-4055-97b1-392cd2e8bd59",
+          "name": "taxAmount",
+          "describe": "整张发票税额",
+          "leave": 1
+        },
+        {
+          "id": "0caa41f4-6a65-452e-a51f-2125860c3126",
+          "name": "totalAmount",
+          "describe": "整张发票价税合计",
+          "leave": 1
+        },
+        {
+          "id": "e2e41984-e285-409f-a31d-4b77524dc5fc",
+          "name": "hcbz",
+          "describe": "被红冲标记 0 未被红冲 1 已被红冲 （如果需要关注部份还是全部，字段 hcztmc）",
+          "leave": 1
+        },
+        {
+          "id": "db7ac33f-000e-4758-b011-d56fc578209c",
+          "name": "qdbz",
+          "describe": "清单标记",
+          "leave": 1
+        },
+        {
+          "id": "8db539b3-b8ec-4d59-83cf-2951febb159a",
+          "name": "remark",
+          "describe": "备注",
+          "leave": 1
+        },
+        {
+          "id": "2e0af320-566c-4713-a796-8867d10aab08",
+          "name": "detailList",
+          "describe": "明细",
+          "leave": 1,
+          "zflx": "list",
+          "children": [
+            {
+              "id": "13b76009-9462-4296-b359-5b9e05b70d65",
+              "name": "goodsName",
+              "describe": "产品名称",
+              "leave": 2
+            },
+            {
+              "id": "cd13952b-1f2a-4619-87a9-d52333e26ee4",
+              "name": "specificationModel",
+              "describe": "产品型号",
+              "leave": 2
+            },
+            {
+              "id": "4578b26d-b2f4-45a3-b665-8d025b6ac8eb",
+              "name": "unit",
+              "describe": "计量单位",
+              "leave": 2
+            },
+            {
+              "id": "20e2c4b8-d262-4f73-8a93-0d1f6b28b620",
+              "name": "num",
+              "describe": "数量",
+              "leave": 2
+            },
+            {
+              "id": "d30764b5-c570-4d50-81e6-7df5198d5ec6",
+              "name": "unitPrice",
+              "describe": "单价",
+              "leave": 2
+            },
+            {
+              "id": "dd277384-fb77-4969-8897-bf7038290c75",
+              "name": "detailAmount",
+              "describe": "明细不含税金额",
+              "leave": 2
+            },
+            {
+              "id": "5e8c3bdb-1e16-4eca-8138-a5fa97eaca65",
+              "name": "taxRate",
+              "describe": "税率",
+              "leave": 2
+            },
+            {
+              "id": "d72b494a-8aa3-4cb6-a61e-2da4d7951539",
+              "name": "taxAmount",
+              "describe": "税额",
+              "leave": 2
+            },
+            {
+              "id": "85b2d1c5-8ea5-48ee-beb7-5ffca283c24c",
+              "name": "flbm",
+              "describe": "分类编码",
+              "leave": 2
+            },
+            {
+              "id": "3d424faf-c44e-4497-83e3-a4d41af3b978",
+              "name": "detailNo",
+              "describe": "明细行数",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "f04a9242-2f71-498d-a2f9-52481cc455af",
+          "name": "bandModel",
+          "describe": "厂牌型号  （机动车）",
+          "leave": 1
+        },
+        {
+          "id": "caf52578-1796-4701-ad32-732987659555",
+          "name": "blueInvoiceCode",
+          "describe": "蓝票发票代码",
+          "leave": 1
+        },
+        {
+          "id": "db36c6af-2591-430d-ba47-2e8a463c8759",
+          "name": "blueInvoiceNo",
+          "describe": "蓝票发票号码",
+          "leave": 1
+        },
+        {
+          "id": "3e57c24c-6683-4b39-84ab-0170b07ab205",
+          "name": "certificateOfImport",
+          "describe": "进口证明（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "9c115c0b-7021-41b4-afbd-f70cccbe805c",
+          "name": "commodityInspectionNo",
+          "describe": "商检单号（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "7b22c621-8ff2-479e-9bf2-56e7dd942e4b",
+          "name": "engineNo",
+          "describe": "发动机号（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "eac93ca5-ba17-44da-ab51-7dbb5b3f0473",
+          "name": "limitedPeopleCount",
+          "describe": "限乘人数（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "66c26315-88e7-4d2e-926d-0d7bee66dd3f",
+          "name": "produceArea",
+          "describe": "产地(机动车）",
+          "leave": 1
+        },
+        {
+          "id": "ed8be0c8-4230-4967-a68c-5d024d8c58aa",
+          "name": "qualifiedNo",
+          "describe": "合格证号（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "bc9766ce-a58e-4a04-8af5-76f7a061c6df",
+          "name": "salerAccount",
+          "describe": "销方账号（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "fa9f516b-4cf6-4d4b-869d-f2deaae297c9",
+          "name": "salerAddress",
+          "describe": "销方地址（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "646451f5-6025-4b82-bc8c-b029ab1ec55e",
+          "name": "salerBankName",
+          "describe": "销方银行（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "6106fd09-a57d-43a5-800b-f1a9c4fd164a",
+          "name": "salerPhone",
+          "describe": "销方电话（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "25d17f2b-6718-4430-9310-69af84064332",
+          "name": "vehicleIdentificationNo",
+          "describe": "车架号（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "45fd0765-e903-4c73-b43b-903039c812be",
+          "name": "vehicleTonnage",
+          "describe": "吨位（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "2d157f84-44f6-4123-81c4-abd42060627b",
+          "name": "vehicleType",
+          "describe": "车辆类型(机动车）",
+          "leave": 1
+        },
+        {
+          "id": "cb17ef05-3821-4230-9a04-d152c5b87be7",
+          "name": "cjfy",
+          "describe": "车架费用（机动车）",
+          "leave": 1
+        },
+        {
+          "id": "85dacb3b-58ea-4bdf-9e56-b2b1eaa8fc0a",
+          "name": "dzkph",
+          "describe": "电子客票号（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "c2a13a09-699a-496c-8156-eb9ba7a5dac5",
+          "name": "cfz",
+          "describe": "出发地（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "8c12288f-3111-42ef-bafb-31c2e58dfd2c",
+          "name": "cx",
+          "describe": "车厢（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "b39f596e-9691-42c1-9122-cececb1c1da4",
+          "name": "cccc",
+          "describe": "列车号（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "77460007-23c9-4a85-92c3-18f9af98d65b",
+          "name": "xw",
+          "describe": "座位（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "40e48029-fde2-4319-ab0c-21b61176dc2d",
+          "name": "xb",
+          "describe": "席别（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "300dca52-34e8-4b7b-8a3d-a5f137befd04",
+          "name": "zjhm",
+          "describe": "证件号码（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "1014e292-71c1-41cc-95bf-4f8841832ca0",
+          "name": "ddz",
+          "describe": "到达地（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "ee6c679b-d3ca-4a02-b88f-c818e8d33c44",
+          "name": "cfsj",
+          "describe": "出发时间（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "6d003942-36aa-4403-b7ad-33fb477fdbfc",
+          "name": "ccrq",
+          "describe": "出发日期（火车票）",
+          "leave": 1
+        },
+        {
+          "id": "bc7e9803-5b3d-4755-b683-a03bee897fe9",
+          "name": "hcztmc",
+          "describe": "红冲状态名称  已红冲-部分 、已红冲-全部",
+          "leave": 1
+        }
+      ],
+      "illustrate": "有些字段，在不同的发票种类不一样"
+    }
+  },
+  {
+    "id": "bd221c7301344b39908e44a6beffb650",
+    "type": "5",
+    "title": "纸质卷票查验",
+    "data": {
+      "type": [
+        "5"
+      ],
+      "sort": "2",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "title": "纸质卷票查验",
+      "requestParameters": [
+        {
+          "id": "4d89246f-b9e4-45b2-9b2e-7cb62223945f",
+          "name": "fpdm",
+          "describe": "发票代码",
+          "leave": 1
+        },
+        {
+          "id": "c12d9451-5292-46ba-97a0-0c5e5a037d47",
+          "name": "fphm",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "6e985bee-3e32-4773-9301-970d8ed64bf2",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1
+        },
+        {
+          "id": "a9385cca-9714-4253-be91-6496d582b4e5",
+          "name": "xym",
+          "describe": "校验码，可以只传后6位",
+          "leave": 1
+        },
+        {
+          "id": "70707006-e79c-4eaa-b208-085e2ea4c91b",
+          "name": "token",
+          "describe": "token",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "8b415345-130b-4de3-a1be-6864dd6b60f4",
+          "name": "invoiceCode",
+          "describe": "类型代码",
+          "leave": 1
+        },
+        {
+          "id": "70e0456f-83d6-41a0-bf34-be26fb0274cc",
+          "name": "invoiceNo",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "56542a06-a578-420d-a90e-ec65dd6cac49",
+          "name": "invoiceType",
+          "describe": "发票种类01纸质发票（增值税专用发票）04纸质发票（普通发票）03机动车销售统一发票 08电子发票（增值税专用发票）(电专)10电子发票（普通发票）14电子发票（普通发票-通行费）09数电发票(需要再与realinvoiceType字段组合判断,realinvoiceType 08 数电电子专票 09 数电纸质专票 10=数电电子普票 11 数电纸质普票)",
+          "leave": 1
+        },
+        {
+          "id": "91cf6672-5796-4c87-b225-af90fcb866b0",
+          "name": "realinvoiceType",
+          "describe": "真实发票种类",
+          "leave": 1
+        },
+        {
+          "id": "63bc7dcb-02b7-4a27-ac37-445c3cd2f01d",
+          "name": "machineNo",
+          "describe": "机器编码",
+          "leave": 1
+        },
+        {
+          "id": "d3dc5cec-4e6f-4d6d-b95d-c269a3276e01",
+          "name": "invoiceDate",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "2c936629-e2b1-431a-9513-608c62280cc8",
+          "name": "buyerName",
+          "describe": "购买方名称",
+          "leave": 1
+        },
+        {
+          "id": "0baf9ded-be50-4ab6-8e70-ac99fdfcc118",
+          "name": "salerName",
+          "describe": "销方名称",
+          "leave": 1
+        },
+        {
+          "id": "fa010020-c60b-4d7d-b64b-3d64edea2204",
+          "name": "buyerTaxNo",
+          "describe": "购买方税号",
+          "leave": 1
+        },
+        {
+          "id": "d516e528-62c4-4d0c-be52-c2a703dc3056",
+          "name": "buyerAddressPhone",
+          "describe": "购买方地址电话",
+          "leave": 1
+        },
+        {
+          "id": "95ef8afd-ba4a-49e8-8e00-f016e62addc0",
+          "name": "buyerAccount",
+          "describe": "购买方银行账号",
+          "leave": 1
+        },
+        {
+          "id": "0ebe8ca6-d765-4e24-a87d-c33b60f20275",
+          "name": "checkCode",
+          "describe": "校验码",
+          "leave": 1
+        },
+        {
+          "id": "9c892e98-0a10-49bd-a39b-e61abb34a098",
+          "name": "checkCount",
+          "describe": "查验次数",
+          "leave": 1
+        },
+        {
+          "id": "239a62a1-07a9-4f1f-82b6-1fa24fbced87",
+          "name": "salerTaxNo",
+          "describe": "销方税号",
+          "leave": 1
+        },
+        {
+          "id": "8778e57b-2091-4ecb-975e-1b8a2e80e066",
+          "name": "salerAddressPhone",
+          "describe": "销方地址电话",
+          "leave": 1
+        },
+        {
+          "id": "89c28a2c-6c2c-45bf-92a0-2a57157a32e0",
+          "name": "salerBankAccount",
+          "describe": "销方银行账号",
+          "leave": 1
+        },
+        {
+          "id": "e1a480b9-9029-4190-b7b0-4bb52df41bcd",
+          "name": "cancellationMark",
+          "describe": "作废标记 0 未作废 1 已作废",
+          "leave": 1
+        },
+        {
+          "id": "a301acb8-4a80-46d6-953f-530635c013ce",
+          "name": "invoiceAmount",
+          "describe": "整张发票不含税金额",
+          "leave": 1
+        },
+        {
+          "id": "e1951c0b-5301-44b9-8699-e6016edd13c4",
+          "name": "taxAmount",
+          "describe": "整张发票税额",
+          "leave": 1
+        },
+        {
+          "id": "8c6037c8-179c-4faf-b959-c0bb3f0d37a3",
+          "name": "totalAmount",
+          "describe": "整张发票价税合计",
+          "leave": 1
+        },
+        {
+          "id": "1769698b-73c2-4a04-9435-77d465dc09d1",
+          "name": "hcbz",
+          "describe": "被红冲标记 0 未被红冲 1 已被红冲",
+          "leave": 1
+        },
+        {
+          "id": "32bcc29d-d8fc-4adf-af37-b33282140efa",
+          "name": "qdbz",
+          "describe": "清单标志",
+          "leave": 1
+        },
+        {
+          "id": "458995a8-3821-44f8-b104-d6f79e104503",
+          "name": "shy",
+          "describe": "收款员",
+          "leave": 1
+        },
+        {
+          "id": "ca0cac1b-510d-49b8-96f1-a0e827913104",
+          "name": "detailList",
+          "describe": "明细",
+          "leave": 1,
+          "children": [
+            {
+              "id": "4ccea057-4ffc-432a-8865-e37000b5225b",
+              "name": "goodsName",
+              "describe": "项目",
+              "leave": 2
+            },
+            {
+              "id": "109e1e0c-6b8d-4b55-8c8f-80c52887b729",
+              "name": "num",
+              "describe": "数量",
+              "leave": 2
+            },
+            {
+              "id": "090960ab-d444-44b6-8b59-0eb1d7288750",
+              "name": "unitPrice",
+              "describe": "单价",
+              "leave": 2
+            },
+            {
+              "id": "ae1acd95-38ef-4801-955c-36ff770683b7",
+              "name": "detailAmount",
+              "describe": "金额",
+              "leave": 2
+            },
+            {
+              "id": "13bf6545-a05e-48d6-b6ff-4f5fe2678fc4",
+              "name": "flbm",
+              "describe": "税收分类编码",
+              "leave": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "9b9a0cd74c0b4967a3e01c1ef6481328",
+    "type": "5",
+    "title": "二手车发票查验",
+    "data": {
+      "type": [
+        "5"
+      ],
+      "sort": "5",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "title": "二手车发票查验",
+      "requestParameters": [
+        {
+          "id": "9bbb1d6d-9ac7-4c04-b885-7b3449832208",
+          "name": "fpdm",
+          "describe": "发票代码;注意机动车发票用纸质发票号码查验",
+          "leave": 1,
+          "isbt": "可选"
+        },
+        {
+          "id": "25bcbe85-0ca2-452c-99aa-8808df4b9b8b",
+          "name": "fphm",
+          "describe": "发票号码;注意机动车发票用纸质发票号码查验",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "de022731-8faa-408b-8d0f-7be0fa76bd17",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "34f1c7c3-05a4-43bc-ad69-a7372b6691ae",
+          "name": "xym",
+          "describe": "校验码，除专票后，需要传这个，可以只传后6位",
+          "leave": 1,
+          "isbt": "可选"
+        },
+        {
+          "id": "8dbd13ce-ab53-42b0-82bb-2fca6cff613e",
+          "name": "bhsje",
+          "describe": "不含税金额;数电发票时需传含税金额",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "bab29580-7c3c-40dd-8699-4b062d42ab0a",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": " 是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "21919bbe-d831-41cf-9ccf-678843589d14",
+          "name": "invoiceCode  ",
+          "describe": "发票代码 ",
+          "leave": 1
+        },
+        {
+          "id": "316c3ade-08a0-4f0d-9ef6-4505f292ae88",
+          "name": "invoiceNo  ",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "e55d473d-3d3e-4305-a6ad-2d68851a73d2",
+          "name": "invoiceType  ",
+          "describe": "发票种类 15为二手车发票",
+          "leave": 1
+        },
+        {
+          "id": "51a10996-9f8b-403b-a4e6-251a4822ab68",
+          "name": "invoiceDate  ",
+          "describe": "开票日期 ",
+          "leave": 1
+        },
+        {
+          "id": "5089cae6-0ff5-4c8d-a92a-4c784db76b38",
+          "name": "resultTip  ",
+          "describe": "查验结果",
+          "leave": 1
+        },
+        {
+          "id": "fe74d638-f362-410b-b590-a7644cee94c2",
+          "name": "salerName  ",
+          "describe": "销方单位 ",
+          "leave": 1
+        },
+        {
+          "id": "c031023f-1973-417e-b641-cba594892083",
+          "name": "salerTaxNo  ",
+          "describe": "单位代码/身份证号码 ",
+          "leave": 1
+        },
+        {
+          "id": "423e64c7-e896-40d0-b162-ee5b3768c276",
+          "name": "hcbz ",
+          "describe": "红冲标记",
+          "leave": 1
+        },
+        {
+          "id": "8b19d965-6eb4-4b31-b836-ee5875f8c838",
+          "name": "totalAmount  ",
+          "describe": "价税合计",
+          "leave": 1
+        },
+        {
+          "id": "e749427c-e58d-41f7-93bd-8cb2b9a5efec",
+          "name": "invoiceAmount  ",
+          "describe": "价税合计",
+          "leave": 1
+        },
+        {
+          "id": "7301bd5c-9328-407c-8bfc-1a9b1cf34c7e",
+          "name": "bandModel  ",
+          "describe": "厂牌型号",
+          "leave": 1
+        },
+        {
+          "id": "97c0deaa-ab13-49d1-8159-8fe3c2faef56",
+          "name": "buyerUnitOrIndividual  ",
+          "describe": "买方单位 ",
+          "leave": 1
+        },
+        {
+          "id": "1a19ec05-c8fa-4963-be2b-93a8c971c9a3",
+          "name": "buyerUnitCodeOrIdNo  ",
+          "describe": "买方单位代码/身份证号码  ",
+          "leave": 1
+        },
+        {
+          "id": "d253ba9f-bf34-45ce-b02f-6a5c8f97a568",
+          "name": "buyerPhone  ",
+          "describe": "买方电话  ",
+          "leave": 1
+        },
+        {
+          "id": "eb71fb98-072d-41e9-8d6b-d43499209bcc",
+          "name": "buyerUnitOrIndividualAddress  ",
+          "describe": "买方单位/个人住址  ",
+          "leave": 1
+        },
+        {
+          "id": "7ef09427-d9d9-4a0c-bf84-d6e2bc74f6af",
+          "name": "commodityInspectionNo  ",
+          "describe": "商检单号",
+          "leave": 1
+        },
+        {
+          "id": "abede768-1ef3-4bf8-8dc4-75642533a55c",
+          "name": "lemonMarket  ",
+          "describe": "二手车市场",
+          "leave": 1
+        },
+        {
+          "id": "08cd195c-f2cc-4f29-aa8a-454dabb77efb",
+          "name": "lemonMarketAddress  ",
+          "describe": "二手车市场地址 ",
+          "leave": 1
+        },
+        {
+          "id": "44f75094-4d73-4404-9efb-69666adc3ddf",
+          "name": "lemonMarketBankAndAccount  ",
+          "describe": "二手车市场开户银行、帐号",
+          "leave": 1
+        },
+        {
+          "id": "1ea3fd21-6dcc-4e6d-a913-d644f8e841c0",
+          "name": "lemonMarketPhone  ",
+          "describe": "二手车市场电话",
+          "leave": 1
+        },
+        {
+          "id": "869a379d-9c38-4ae0-acae-d82ab22870c5",
+          "name": "lemonMarketTaxNo  ",
+          "describe": "二手车市场纳税人识别号",
+          "leave": 1
+        },
+        {
+          "id": "44c2194e-b86f-4666-8f4a-bfb60ef82d76",
+          "name": "salerAddress  ",
+          "describe": "卖方单位/个人住址",
+          "leave": 1
+        },
+        {
+          "id": "b623f12e-2b97-4511-9775-24b1bec340da",
+          "name": "salerPhone  ",
+          "describe": "卖方电话",
+          "leave": 1
+        },
+        {
+          "id": "0f506d6b-8745-4951-acd8-ffe0a12d6268",
+          "name": "vehicleIdentificationNo  ",
+          "describe": "车架号/车辆识别代码",
+          "leave": 1
+        },
+        {
+          "id": "02d98cfd-1a56-487a-86b9-e87fe5ee9d3e",
+          "name": "vehicleType  ",
+          "describe": "车辆类型",
+          "leave": 1
+        },
+        {
+          "id": "142e19f6-d3db-4b7f-b30f-6300407c7d9d",
+          "name": "cpzh  ",
+          "describe": "车牌照号",
+          "leave": 1
+        },
+        {
+          "id": "73e3719e-8db9-4e35-976f-8a269412a87a",
+          "name": "djzhm  ",
+          "describe": "登记证号",
+          "leave": 1
+        },
+        {
+          "id": "d598f14b-a843-4c7f-93f9-3d3e4c41543a",
+          "name": "cpxh  ",
+          "describe": "厂牌型号",
+          "leave": 1
+        },
+        {
+          "id": "c3864b74-4503-489e-a01c-b6126072e0de",
+          "name": "zrcgs  ",
+          "describe": "转入地车辆管理所名称 ",
+          "leave": 1
+        },
+        {
+          "id": "c93e3d0a-3884-4189-9a72-99cb901853fe",
+          "name": "remark  ",
+          "describe": "备注",
+          "leave": 1
+        }
+      ],
+      "parameterInstance": "fphm=04403220011700401771&kprq=2023-07-25&bhsje=200&token=demo_value",
+      "responseExample": "{     \"invoiceCode\": \"044032200117\",     \"invoiceNo\": \"00401771\",     \"invoiceType\": \"15\",     \"realinvoiceType\": \"15\",     \"invoiceDate\": \"20230725\",     \"machineNo\": \"661800945449\",     \"buyerName\": \"\",     \"buyerTaxNo\": \"\",     \"checkCode\": \"\",     \"checkCount\": 3,     \"drawer\": \"\",     \"payee\": \"\",     \"reviewer\": \"\",     \"resultCode\": \"0000\",     \"resultTip\": \"查验成功发票一致\",     \"salerName\": \"示例姓名\",     \"salerTaxNo\": \"REDACTED_TAXNO\",     \"cancellationMark\": \"0\",     \"totalAmount\": \"200.00\",     \"taxAmount\": \"0\",     \"invoiceAmount\": \"200.00\",     \"bandModel\": \"粤B620ZP\",     \"blueInvoiceCode\": \"\",     \"blueInvoiceNo\": \"\",     \"businessUnit\": \"\",     \"businessUnitAddress\": \"\",     \"businessUnitBankAndAccount\": \"\",     \"businessUnitPhone\": \"\",     \"businessUnitTaxNo\": \"\",     \"buyerUnitOrIndividual\": \"液晶器件（深圳）有限公司\",     \"buyerUnitCodeOrIdNo\": \"REDACTED_TAXNO\",     \"buyerPhone\": \"REDACTED_MOBILE\",     \"buyerUnitOrIndividualAddress\": \"深圳市宝安区石4层及元件厂一层\",     \"carNumber\": \"\",     \"carPrice\": \"\",     \"carrierName\": \"\",     \"carrierTaxNo\": \"\",     \"certificateOfImport\": \"\",     \"commodityInspectionNo\": \"LFMJ34AF6D3010123\",     \"consignorName\": \"\",     \"consignorTaxNo\": \"\",     \"draweeName\": \"\",     \"draweeTaxNo\": \"\",     \"engineNo\": \"\",     \"idNo\": \"\",     \"lemonMarket\": \"深圳市汽车服务有限公司\",     \"lemonMarketAddress\": \"深圳市宝安区32号3楼302\",     \"lemonMarketBankAndAccount\": \"中国农业银行股份有限公司深圳东海支行41008100040016123\",     \"lemonMarketPhone\": \"REDACTED_MOBILE\",     \"lemonMarketTaxNo\": \"REDACTED_TAXNO\",     \"licensePlate\": \"\",     \"limitedPeopleCount\": \"\",     \"produceArea\": \"\",     \"qualifiedNo\": \"\",     \"receiveName\": \"\",     \"receiveTaxNo\": \"\",     \"registrationNo\": \"\",     \"salerAccount\": \"\",     \"salerAddress\": \"广东省深圳市宝安区石岩街道\",     \"salerBankName\": \"\",     \"salerPhone\": \"REDACTED_MOBILE\",     \"sellerPhone\": \"\",     \"sellerUnitCodeOrIdNo\": \"\",     \"sellerUnitOrIndividual\": \"\",     \"sellerUnitOrIndividualAddress\": \"\",     \"taxAuthorityCode\": \"\",     \"taxAuthorityName\": \"\",     \"taxDiskNumber\": \"\",     \"taxPaymentCertificateNo\": \"\",     \"taxRate\": \"\",     \"throughAddress\": \"\",     \"tonnage\": \"\",     \"trafficFeeFlag\": \"\",     \"transferredVehicleOffice\": \"\",     \"transportGoodsInfo\": \"\",     \"vehicleIdentificationNo\": \"LFMJ34AF6D3010123\",     \"vehicleTonnage\": \"\",     \"vehicleType\": \"小型普通客车\",     \"zeroTaxRateFlag\": \"\",     \"cpzh\": \"粤B62123\",     \"djzhm\": \"440024816123\",     \"cpxh\": \"丰田牌CA64604T123\",     \"zrcgs\": \"广东省深圳市车管所\",     \"remark\": \"\",     \"hcbz\": \"0\",     \"balance\": \"315660\" }"
+    }
+  },
+  {
+    "id": "d4eef67a0bf146c48d2a9e36e9694481",
+    "type": "5",
+    "title": "数电票（通行费发票）查验",
+    "data": {
+      "type": [
+        "5"
+      ],
+      "sort": "6",
+      "title": "数电票（通行费发票）查验",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "requestParameters": [
+        {
+          "id": "b82c1baa-35ee-4837-a4aa-940dae2fbf91",
+          "name": "fphm",
+          "describe": "数电发票号码（20位）",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "84ae58eb-2ff2-4e5a-9091-e4368e58becf",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "23bea2d3-3f4d-4368-aa22-4c55c8ff888c",
+          "name": "bhsje",
+          "describe": "价税合计",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "6c24c6fe-b186-43df-94bd-2ac5a303868c",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "c9749ab2-6047-4663-a022-396277a13af0",
+          "name": "invoiceCode",
+          "describe": "类型代码",
+          "leave": 1
+        },
+        {
+          "id": "aaf16527-a79f-40bc-ad20-aa0e1d1aaf43",
+          "name": "invoiceNo",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "5ff5c73b-5b64-412d-bd8c-3a93b5d11def",
+          "name": "invoiceType",
+          "describe": "发票种类01纸质发票（增值税专用发票）04纸质发票（普通发票）03机动车销售统一发票 08电子发票（增值税专用发票）(电专)10电子发票（普通发票）14电子发票（普通发票-通行费）09数电发票(需要再与realinvoiceType字段组合判断,realinvoiceType 08 数电电子专票 09 数电纸质专票 10=数电电子普票 11 数电纸质普票)",
+          "leave": 1
+        },
+        {
+          "id": "1fd0172f-c3d9-4acf-9dc6-b217275fdda6",
+          "name": "realinvoiceType",
+          "describe": "真实发票种类",
+          "leave": 1
+        },
+        {
+          "id": "d88d1061-524a-4135-9db0-6e5417b0456c",
+          "name": "machineNo",
+          "describe": "机器编码",
+          "leave": 1
+        },
+        {
+          "id": "fc2f9116-3233-41cc-8260-4dfe4d9249ae",
+          "name": "invoiceDate",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "4f173a6c-75ef-4255-bbd2-4f05780802ed",
+          "name": "buyerName",
+          "describe": "购买方名称",
+          "leave": 1
+        },
+        {
+          "id": "32e373c8-5504-44c9-9554-9c8325622c31",
+          "name": "salerName",
+          "describe": "销方名称",
+          "leave": 1
+        },
+        {
+          "id": "f52f46b3-dc2a-442c-9614-d8bf2aff6a80",
+          "name": "buyerTaxNo",
+          "describe": "购买方税号",
+          "leave": 1
+        },
+        {
+          "id": "a02218cd-923c-4ec0-a11a-8ae00008708c",
+          "name": "buyerAddressPhone",
+          "describe": "购买方地址电话",
+          "leave": 1
+        },
+        {
+          "id": "48f696b8-249d-4170-91a8-2111730920b8",
+          "name": "buyerAccount",
+          "describe": "购买方银行账号 ",
+          "leave": 1
+        },
+        {
+          "id": "de721684-7e71-409a-a63d-7a6ff340258f",
+          "name": "checkCode",
+          "describe": "校验码",
+          "leave": 1
+        },
+        {
+          "id": "be804528-a47c-493c-837a-9e0208dadeaa",
+          "name": "checkCount",
+          "describe": "查验次数",
+          "leave": 1
+        },
+        {
+          "id": "e7398481-4519-4aaf-b570-053ec458cee5",
+          "name": "salerTaxNo",
+          "describe": "销方税号",
+          "leave": 1
+        },
+        {
+          "id": "deb553a0-7e84-48f5-959d-75e0acda05d5",
+          "name": "salerAddressPhone",
+          "describe": "销方地址电话",
+          "leave": 1
+        },
+        {
+          "id": "30ad1561-e757-4e87-974d-df2ed068816f",
+          "name": "salerBankAccount",
+          "describe": "销方银行账号",
+          "leave": 1
+        },
+        {
+          "id": "67692292-b53c-4944-a0f4-0a1de28db126",
+          "name": "cancellationMark",
+          "describe": "作废标记 0 未作废 1 已作废",
+          "leave": 1
+        },
+        {
+          "id": "278db56a-e7e4-46c6-9348-6ad0e711eb98",
+          "name": "invoiceAmount",
+          "describe": "整张发票不含税金额",
+          "leave": 1
+        },
+        {
+          "id": "d7d545dd-7873-47d2-b8e3-cbbcc081a0b3",
+          "name": "taxAmount",
+          "describe": "整张发票税额",
+          "leave": 1
+        },
+        {
+          "id": "7a93ffd4-2296-4344-a013-e2180c5dd136",
+          "name": "totalAmount",
+          "describe": "整张发票价税合计",
+          "leave": 1
+        },
+        {
+          "id": "e4e42554-36b4-461c-bda4-0898249366e5",
+          "name": "hcbz",
+          "describe": "被红冲标记 0 未被红冲 1 已被红冲",
+          "leave": 1
+        },
+        {
+          "id": "7a7f1654-e96b-4091-9a3f-59cbf396b770",
+          "name": "qdbz",
+          "describe": "清单标志",
+          "leave": 1
+        },
+        {
+          "id": "81ef2387-f788-4e24-a866-0875ab93eaa6",
+          "name": "detailList",
+          "describe": "明细",
+          "leave": 1,
+          "children": [
+            {
+              "id": "f7883bdb-9ef1-48ed-acb7-1d5d01dcf864",
+              "name": "goodsName",
+              "describe": "项目名称",
+              "leave": 2
+            },
+            {
+              "id": "1857e3dc-bee3-4ba1-8942-d12532a5de5c",
+              "name": "specificationModel",
+              "describe": "车牌号",
+              "leave": 2
+            },
+            {
+              "id": "575674c3-eb3c-4028-9fc0-a5e657b8e102",
+              "name": "unit",
+              "describe": "车辆类型",
+              "leave": 2
+            },
+            {
+              "id": "96bc7a41-e98e-4e57-a895-687fddad46d0",
+              "name": "num",
+              "describe": "通行日期起 ",
+              "leave": 2
+            },
+            {
+              "id": "63d83c8a-18a8-4a95-a280-365bd30f0f9a",
+              "name": "unitPrice",
+              "describe": "通行日期止",
+              "leave": 2
+            },
+            {
+              "id": "fbc55c90-7884-412c-82f5-4b19b3e139ad",
+              "name": "detailAmount",
+              "describe": "金额",
+              "leave": 2
+            },
+            {
+              "id": "cb35cf7b-d707-4ccd-ba1a-b614e6f1a740",
+              "name": "taxRate",
+              "describe": "税率/征收率",
+              "leave": 2
+            },
+            {
+              "id": "25069deb-46fe-4e82-bb7b-05461e961d98",
+              "name": "taxAmount",
+              "describe": "税 额",
+              "leave": 2
+            },
+            {
+              "id": "15e71c14-e8a6-4af3-9e74-e7a618b07bb4",
+              "name": "flbm",
+              "describe": "税收分类编码",
+              "leave": 2
+            }
+          ]
+        }
+      ],
+      "parameterInstance": ""
+    }
+  },
+  {
+    "id": "c8a235b7c7284b7ca65795be0d68a212",
+    "type": "5",
+    "title": "电子发票（铁路电子客票）查验",
+    "data": {
+      "type": [
+        "5"
+      ],
+      "sort": "7",
+      "title": "电子发票（铁路电子客票）查验",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "requestParameters": [
+        {
+          "id": "be28dcaf-1d2a-4178-ba99-e6b052fef45e",
+          "name": "fphm",
+          "describe": "数电发票号码（20位）",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "b87473f4-54b9-4cfd-a860-7ddc6663ad6c",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "1975fc71-cfc6-426d-8558-0988535a6480",
+          "name": "bhsje",
+          "describe": "票价",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "909b9b90-d19f-4d33-94e7-db02e2b6001e",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "3795a75a-afb5-42eb-9a7d-f44e58a47a72",
+          "name": "invoiceCode",
+          "describe": "发票代码",
+          "leave": 1
+        },
+        {
+          "id": "285fa319-2bcb-42f2-86eb-1adc3769094b",
+          "name": "invoiceNo",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "2fec8c97-6b43-4e54-8fa6-dd91595e61cb",
+          "name": "invoiceType",
+          "describe": "发票种类01纸质发票（增值税专用发票）04纸质发票（普通发票）03机动车销售统一发票 08电子发票（增值税专用发票）(电专)10电子发票（普通发票）14电子发票（普通发票-通行费）09数电发票(需要再与realinvoiceType字段组合判断,realinvoiceType 08 数电电子专票 09 数电纸质专票 10=数电电子普票 11 数电纸质普票) ",
+          "leave": 1
+        },
+        {
+          "id": "60f15c3f-be60-466c-a511-d22071780791",
+          "name": "realinvoiceType",
+          "describe": "真实发票种类",
+          "leave": 1
+        },
+        {
+          "id": "75410bb8-753b-4da6-9bea-74609608175c",
+          "name": "invoiceDate",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "81c69f04-1e32-429b-bb32-a9053c0d6274",
+          "name": "buyerTaxNo",
+          "describe": "购买方税号",
+          "leave": 1
+        },
+        {
+          "id": "833127cf-0278-4faa-a8ea-290aa72a6688",
+          "name": "buyerName",
+          "describe": "购买方名称 ",
+          "leave": 1
+        },
+        {
+          "id": "b50797df-42a5-44d1-9f83-b4df02dd8556",
+          "name": "taxAmount",
+          "describe": "整张发票税额",
+          "leave": 1
+        },
+        {
+          "id": "5494cfc4-9acd-43d4-a53c-3e5b949678cb",
+          "name": "checkCount",
+          "describe": "查验次数",
+          "leave": 1
+        },
+        {
+          "id": "f1a6dc95-ead1-4fef-a3e9-8f9ab27664a6",
+          "name": "cancellationMark",
+          "describe": "作废标记 0 未作废 1 已作废",
+          "leave": 1
+        },
+        {
+          "id": "2825c93f-4b6e-46b5-97a1-813673d859b8",
+          "name": "hcbz",
+          "describe": "被红冲标记 0 未被红冲 1 已被红冲",
+          "leave": 1
+        },
+        {
+          "id": "4d05801c-8e24-4489-96ad-a0a3c45b400d",
+          "name": "machineNo",
+          "describe": "机器编码",
+          "leave": 1
+        },
+        {
+          "id": "8dd56bb9-a51e-4eb2-8d91-66756a5463ff",
+          "name": "salerName",
+          "describe": "姓名",
+          "leave": 1
+        },
+        {
+          "id": "94a64a61-86a1-43c1-ba3c-1093b535555e",
+          "name": "salerTaxNo",
+          "describe": "证件号",
+          "leave": 1
+        },
+        {
+          "id": "d822e97d-fd43-46e2-b8df-8b31d1a04698",
+          "name": "alerName1",
+          "describe": "销方公司 ",
+          "leave": 1
+        },
+        {
+          "id": "d3e18a14-92bd-4ac5-85d1-eb922e84609e",
+          "name": "salerTaxNo1",
+          "describe": "销方税号",
+          "leave": 1
+        },
+        {
+          "id": "28c7cd2e-116b-422f-a7f5-7f3cc7547135",
+          "name": "invoiceAmount",
+          "describe": "不含税金额 ",
+          "leave": 1
+        },
+        {
+          "id": "82af1191-246c-440f-903c-3cbcff983b8c",
+          "name": "totalAmount",
+          "describe": "票价",
+          "leave": 1
+        },
+        {
+          "id": "53cf891c-6da6-467e-8f8b-251e0939b2b2",
+          "name": "dzkph",
+          "describe": "电子客票号",
+          "leave": 1
+        },
+        {
+          "id": "cb6f0867-79f1-4f48-b701-cb65f38a690e",
+          "name": "cfz",
+          "describe": "出发站",
+          "leave": 1
+        },
+        {
+          "id": "6470ceb5-d2b7-4379-a12c-7eeecd6bbfa1",
+          "name": "cx",
+          "describe": "车厢",
+          "leave": 1
+        },
+        {
+          "id": "f3309aa4-75c6-4865-9b49-348a06261590",
+          "name": "cccc",
+          "describe": "车次",
+          "leave": 1
+        },
+        {
+          "id": "27482771-6dd7-4ab0-9d05-a7fbc1f9a6dc",
+          "name": "xw",
+          "describe": "席位",
+          "leave": 1
+        },
+        {
+          "id": "ac56ccf2-4790-4967-88f3-8e4eedf30434",
+          "name": "slv",
+          "describe": "税率",
+          "leave": 1
+        },
+        {
+          "id": "7c00c970-a864-4f15-a640-071fda3adc49",
+          "name": "kttz",
+          "describe": "空调特征",
+          "leave": 1
+        },
+        {
+          "id": "02b6a16a-a561-4ce3-8012-4cb354bd5392",
+          "name": "tldzkppzmc",
+          "describe": "票种",
+          "leave": 1
+        },
+        {
+          "id": "a87430d8-48a9-43af-958d-f7574c892363",
+          "name": "xb",
+          "describe": "席别",
+          "leave": 1
+        },
+        {
+          "id": "a65e19ca-fac7-4f3c-9a54-25e83e5d90c9",
+          "name": "zjhm",
+          "describe": "证件号",
+          "leave": 1
+        },
+        {
+          "id": "4e5750ab-aa65-464e-8730-707ccf297eb1",
+          "name": "ccrq",
+          "describe": "乘车日期",
+          "leave": 1
+        },
+        {
+          "id": "93843df5-76ec-4a95-ae75-69c7c4e023ec",
+          "name": "ddz",
+          "describe": "到达站",
+          "leave": 1
+        },
+        {
+          "id": "786274ab-4a51-4ec9-9735-1ce4d036aa97",
+          "name": "cfsj",
+          "describe": "出发时间",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "cae005fb24514c12949ef6c0e91fa847",
+    "type": "5",
+    "title": "电子发票（航空运输电子客票行程单）查验",
+    "data": {
+      "type": [
+        "5"
+      ],
+      "title": "电子发票（航空运输电子客票行程单）查验",
+      "sort": "8",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "requestParameters": [
+        {
+          "id": "c175d43c-3cbf-44e9-a92d-55b27d532510",
+          "name": "fphm",
+          "describe": "数电发票号码（20位）",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "8b76fad6-0361-4077-aeab-307a6bf7bc1f",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "ffa594cc-99ed-49f9-b75c-e3334f19ab0f",
+          "name": "bhsje",
+          "describe": "合计",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "20b00c83-069c-4899-8c92-c0559c9308e2",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "33982854-b275-4bb9-9cc4-8625e80f9738",
+          "name": "invoiceCode",
+          "describe": "发票代码",
+          "leave": 1
+        },
+        {
+          "id": "efb78a9e-6c75-4c92-85b0-807705516c82",
+          "name": "invoiceNo",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "893a124e-d924-4949-8aad-b2db0416c5f2",
+          "name": "invoiceType",
+          "describe": "发票种类01纸质发票（增值税专用发票）04纸质发票（普通发票）03机动车销售统一发票 08电子发票（增值税专用发票）(电专)10电子发票（普通发票）14电子发票（普通发票-通行费）09数电发票(需要再与realinvoiceType字段组合判断,realinvoiceType 08 数电电子专票 09 数电纸质专票 10=数电电子普票 11 数电纸质普票) ",
+          "leave": 1
+        },
+        {
+          "id": "3f407a4d-63ca-4094-9d7a-9079581e9a76",
+          "name": "realinvoiceType",
+          "describe": "真实发票种类",
+          "leave": 1
+        },
+        {
+          "id": "03b924fa-af55-4d1c-86fd-6db5f95b9057",
+          "name": "invoiceDate",
+          "describe": "开票日期 ",
+          "leave": 1
+        },
+        {
+          "id": "b994f0cb-5747-4532-ae4d-8349cc14be3a",
+          "name": "buyerTaxNo",
+          "describe": "购买方税号",
+          "leave": 1
+        },
+        {
+          "id": "0c726172-b5bb-42d7-925d-9c5c22458df0",
+          "name": "buyerName",
+          "describe": "购买方名称 ",
+          "leave": 1
+        },
+        {
+          "id": "b98b9ea3-9262-4814-babe-79477f061b29",
+          "name": "taxAmount",
+          "describe": "整张发票税额 ",
+          "leave": 1
+        },
+        {
+          "id": "63505a7d-e744-439b-aded-50d650290b7d",
+          "name": "cancellationMark",
+          "describe": "作废标记 0 未作废 1 已作废",
+          "leave": 1
+        },
+        {
+          "id": "441d96f6-6f4e-40d8-bbe2-45821a739935",
+          "name": "hcbz",
+          "describe": "被红冲标记 0 未被红冲 1 已被红冲",
+          "leave": 1
+        },
+        {
+          "id": "bd0706f0-742f-40e2-829a-8538034f96fb",
+          "name": "hcztmc",
+          "describe": "红冲状态 ",
+          "leave": 1
+        },
+        {
+          "id": "d025da66-4cb0-4baa-a2dd-34e71e000ca2",
+          "name": "lzfpqdhm",
+          "describe": "蓝字发票全电号码",
+          "leave": 1
+        },
+        {
+          "id": "636227f9-67f4-499f-a376-971d377c9385",
+          "name": "machineNo",
+          "describe": "机器编码",
+          "leave": 1
+        },
+        {
+          "id": "79887cd0-fc0d-48a6-adf3-dc5e56397900",
+          "name": "salerName",
+          "describe": "姓名",
+          "leave": 1
+        },
+        {
+          "id": "4f6a861c-57cf-46d8-9dbc-178c8d912eab",
+          "name": "salerTaxNo",
+          "describe": "证件号码",
+          "leave": 1
+        },
+        {
+          "id": "8bedeb42-30cf-46b6-94ad-ed9a35355180",
+          "name": "totalAmount",
+          "describe": "价税合计",
+          "leave": 1
+        },
+        {
+          "id": "7f800708-6d37-4b2b-8c68-353d33f5d35b",
+          "name": "invoiceAmount",
+          "describe": "不含税金额",
+          "leave": 1
+        },
+        {
+          "id": "bbc6c5b9-53c9-494e-949f-af286c308f9a",
+          "name": "number",
+          "describe": "电子客票号码",
+          "leave": 1
+        },
+        {
+          "id": "4c019819-96a4-4e7e-8574-b66d19154cf0",
+          "name": "gpdh",
+          "describe": "GP单号",
+          "leave": 1
+        },
+        {
+          "id": "c721a0a9-16b6-4c8a-98cc-db0573437c9a",
+          "name": "checkCount",
+          "describe": "查验次数",
+          "leave": 1
+        },
+        {
+          "id": "e7c4bdd5-01a1-4b19-aa8f-55bc391aa259",
+          "name": "detailList",
+          "describe": "明细",
+          "leave": 1,
+          "children": [
+            {
+              "id": "ec9299a0-b733-45c7-88d7-8ea09638c027",
+              "name": "number",
+              "describe": "航段",
+              "leave": 2
+            },
+            {
+              "id": "aa38e46a-a868-4837-b420-1f4369050c04",
+              "name": "goodsName",
+              "describe": "始发站",
+              "leave": 2
+            },
+            {
+              "id": "9499969a-7443-4119-8151-019c857e23ff",
+              "name": "specificationModel",
+              "describe": "目的站",
+              "leave": 2
+            },
+            {
+              "id": "98032753-238e-4a66-8ac8-a989a4877019",
+              "name": "unit",
+              "describe": "承运人",
+              "leave": 2
+            },
+            {
+              "id": "ac104959-5990-4082-88ef-a77b4b7407b5",
+              "name": "num",
+              "describe": "航班号",
+              "leave": 2
+            },
+            {
+              "id": "edcf7b48-a64a-44e0-a4de-2413f08b72d6",
+              "name": "unitPrice",
+              "describe": "座位等级 ",
+              "leave": 2
+            },
+            {
+              "id": "09f106c7-a4f2-4377-a6eb-f693bfadac4a",
+              "name": "detailAmount",
+              "describe": "承运日期",
+              "leave": 2
+            },
+            {
+              "id": "10475976-e6bf-42bc-acc4-e6ec82ce6d16",
+              "name": "taxRate",
+              "describe": "起飞时间",
+              "leave": 2
+            },
+            {
+              "id": "38a9530e-4725-44d5-8e4c-e75795fc49d3",
+              "name": "taxAmount",
+              "describe": "客票级别/客票类型",
+              "leave": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "574298c6e4da4066b1bf6e689943b6c0",
+    "type": "5",
+    "title": "电子发票（机动车销售统一发票）查验",
+    "data": {
+      "type": [
+        "5"
+      ],
+      "title": "电子发票（机动车销售统一发票）查验",
+      "path": "/NEWKP/JXFPAPI/FPCY",
+      "sort": "10",
+      "requestParameters": [
+        {
+          "id": "7cee78ce-fe69-475e-8749-c710e40b57c9",
+          "name": "fphm",
+          "describe": "数电发票号码（20位）",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "f7f56be6-17e2-4537-975c-9198e7fb2686",
+          "name": "kprq",
+          "describe": "开票日期，格式YYYYMMDD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "10f76450-5ede-4bbd-bde6-5575482634d5",
+          "name": "bhsje",
+          "describe": "价税合计",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "1face6e6-088a-43a3-afb1-e78fad55c2d8",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "a9a0d89e-097f-42c2-bb1d-c59d33ff360a",
+          "name": "invoiceCode",
+          "describe": "发票代码",
+          "leave": 1
+        },
+        {
+          "id": "843ab368-845f-40bd-bc85-dd3b8f45b4d5",
+          "name": "invoiceNo",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "a089404b-875f-430d-99e8-cb29c3b91a90",
+          "name": "invoiceType",
+          "describe": "发票种类01纸质发票（增值税专用发票）04纸质发票（普通发票）03机动车销售统一发票 08电子发票（增值税专用发票）(电专)10电子发票（普通发票）14电子发票（普通发票-通行费）09数电发票(需要再与realinvoiceType字段组合判断,realinvoiceType 08 数电电子专票 09 数电纸质专票 10=数电电子普票 11 数电纸质普票)",
+          "leave": 1
+        },
+        {
+          "id": "7e882f63-12ab-44ae-895d-8aadf330b183",
+          "name": "realinvoiceType",
+          "describe": "真实发票种类",
+          "leave": 1
+        },
+        {
+          "id": "265e30c4-d206-46a4-8a38-33ae1a330c56",
+          "name": "invoiceDate",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "64974e1f-2ff9-490c-99cd-6a9db97fec35",
+          "name": "buyerName",
+          "describe": "购买方名称",
+          "leave": 1
+        },
+        {
+          "id": "94d5aa62-5209-4ffe-8ea1-252397405184",
+          "name": "salerName",
+          "describe": "销方名称",
+          "leave": 1
+        },
+        {
+          "id": "56387334-179a-47a6-9f5c-e5a6fd652585",
+          "name": "buyerTaxNo",
+          "describe": "购买方税号",
+          "leave": 1
+        },
+        {
+          "id": "efcdb864-aa96-4145-92bc-1faf299fc594",
+          "name": "checkCount",
+          "describe": "查验次数",
+          "leave": 1
+        },
+        {
+          "id": "64838335-eb55-40f1-bd3d-0988a6308d4d",
+          "name": "salerTaxNo",
+          "describe": "销方税号",
+          "leave": 1
+        },
+        {
+          "id": "770be990-5e4e-44b4-9eb9-ed3100bb9373",
+          "name": "cancellationMark",
+          "describe": "作废标记 0 未作废 1 已作废",
+          "leave": 1
+        },
+        {
+          "id": "04648052-368f-4fb2-89c5-bcf9b8957ae4",
+          "name": "totalAmount",
+          "describe": "价 税 合 计",
+          "leave": 1
+        },
+        {
+          "id": "617c18e5-1cb1-4eea-8651-d82b68777d23",
+          "name": "taxAmount",
+          "describe": "增值税税额",
+          "leave": 1
+        },
+        {
+          "id": "7ee6f481-d964-427a-986d-e5aabb11fa1e",
+          "name": "invoiceAmount",
+          "describe": "不 含 税 价",
+          "leave": 1
+        },
+        {
+          "id": "26507c5b-a292-478b-85c2-dd23dfd8665e",
+          "name": "bandModel",
+          "describe": "厂牌型号",
+          "leave": 1
+        },
+        {
+          "id": "2f264c3f-da3b-4906-b7f5-3f4d81c30e7d",
+          "name": "certificateOfImport",
+          "describe": "进口证明书号",
+          "leave": 1
+        },
+        {
+          "id": "acce5e6b-5bae-4ebd-ac27-498bc4781845",
+          "name": "commodityInspectionNo",
+          "describe": "商检单号",
+          "leave": 1
+        },
+        {
+          "id": "59919ecd-ac67-416f-bf27-6a19d1636f78",
+          "name": "engineNo",
+          "describe": "发 动 机 号 码",
+          "leave": 1
+        },
+        {
+          "id": "70a30df9-afb3-41a7-b3de-1354071899ec",
+          "name": "limitedPeopleCount",
+          "describe": "限乘人数",
+          "leave": 1
+        },
+        {
+          "id": "cd353336-4563-4aac-bcd6-a0446a8e3442",
+          "name": "produceArea",
+          "describe": "产地  ",
+          "leave": 1
+        },
+        {
+          "id": "660478ad-efb7-418e-959a-c23574ba6604",
+          "name": "qualifiedNo",
+          "describe": "合 格 证 号",
+          "leave": 1
+        },
+        {
+          "id": "9be1147d-252c-483b-a3b9-2ad253ed95b7",
+          "name": "salerAccount",
+          "describe": "账号",
+          "leave": 1
+        },
+        {
+          "id": "592e53ed-0344-4997-9110-052caa285265",
+          "name": "salerAddress",
+          "describe": "地址",
+          "leave": 1
+        },
+        {
+          "id": "9ccbf09b-c792-4655-84ed-edc1d3b2b721",
+          "name": "salerBankName",
+          "describe": "开户银行",
+          "leave": 1
+        },
+        {
+          "id": "eb18cc17-0ee3-47ff-84e8-598143cfce23",
+          "name": "salerPhone",
+          "describe": "电话",
+          "leave": 1
+        },
+        {
+          "id": "9d8c69df-284f-42b2-8d76-6cff7f2e0d93",
+          "name": "taxAuthorityCode",
+          "describe": "主管税务机关及代码",
+          "leave": 1
+        },
+        {
+          "id": "14222f6a-e2b9-4875-9655-87bc8cfb0593",
+          "name": "taxAuthorityName",
+          "describe": "主管税务机关",
+          "leave": 1
+        },
+        {
+          "id": "65a10936-439b-48ff-bce2-7d41fa6a951c",
+          "name": "taxPaymentCertificateNo",
+          "describe": "完税凭证号码",
+          "leave": 1
+        },
+        {
+          "id": "91e5e936-640a-42a1-8131-458a9ee39294",
+          "name": "taxRate",
+          "describe": "增 值 税 税 率或 征 收 率",
+          "leave": 1
+        },
+        {
+          "id": "bcdebc9e-1646-484f-a3e9-89e0e5ed50cd",
+          "name": "vehicleIdentificationNo",
+          "describe": "车辆识别代号/车架号码",
+          "leave": 1
+        },
+        {
+          "id": "3109fc27-67bf-4e02-9402-f457e46bc8fb",
+          "name": "vehicleTonnage",
+          "describe": "吨位",
+          "leave": 1
+        },
+        {
+          "id": "a5243da7-cddf-4e97-b822-106877eb6584",
+          "name": "vehicleType",
+          "describe": "车 辆 类 型",
+          "leave": 1
+        },
+        {
+          "id": "38bfac08-8105-4c4c-8961-4a00a5b7c47f",
+          "name": "cjfy",
+          "describe": "不 含 税 价",
+          "leave": 1
+        },
+        {
+          "id": "c900845b-3d4e-459a-a9df-98a81ced1172",
+          "name": "xsyh",
+          "describe": "税收优惠",
+          "leave": 1
+        },
+        {
+          "id": "9c6c6b47-74aa-477e-bd42-b1625e8cd5ae",
+          "name": "hcbz",
+          "describe": "被红冲标记 0 未被红冲 1 已被红冲",
+          "leave": 1
+        },
+        {
+          "id": "4ac890d8-00b2-448f-81a2-82b97df22e63",
+          "name": "emw",
+          "describe": "二维码",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "75ede29661d34e79ad6e1e6bd0aa5bac",
+    "type": "5",
+    "title": "发票OCR及查验",
+    "data": {
+      "sort": "11",
+      "type": [
+        5
+      ],
+      "title": "发票OCR及查验",
+      "path": "/NEWKP/JXFPAPI/Recognize",
+      "requestParameters": [
+        {
+          "id": "98e9612c-443c-4567-84c1-32c5e9cfbaa8",
+          "name": "img",
+          "describe": "图像的Base64编码",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "de945050-65b5-43ff-9bb7-1075e68247b8",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "b3c61669-a139-44ed-a0f4-8870aaa334b1",
+          "name": "cy",
+          "describe": "是否需要即时查验 1是",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "fd2f28fc-30a4-4f40-9dba-0355297bdf22",
+          "name": "ver",
+          "describe": "固定用2",
+          "leave": 1
+        }
+      ],
+      "parameterInstance": "IMG=[图像的Base64编码]&token=",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"识别成功\",     \"Data\": \"\",     \"YHYE\": 10259804 }",
+      "messageData": [
+        {
+          "id": "94162298-921a-47e6-8de0-b3ab53090337",
+          "name": "Result",
+          "describe": "调用结果 1成功 0失败",
+          "leave": 1
+        },
+        {
+          "id": "01cc3a2b-6d6f-4e0b-9a7b-12789cdcd1d1",
+          "name": "Message",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "1cdea195-bece-4796-8597-547641a2a55a",
+          "name": "Data",
+          "describe": "OCR数据",
+          "leave": 1,
+          "children": [
+            {
+              "id": "1187cc10-d309-4d5f-9176-ef11a841eb5b",
+              "name": "SCANID",
+              "describe": "流水号",
+              "leave": 2
+            },
+            {
+              "id": "1ab351a2-be11-4783-a03f-02aed9655396",
+              "name": "PicID",
+              "describe": "图片id",
+              "leave": 2
+            },
+            {
+              "id": "bbc41dcd-9f81-4d35-abd0-5c810b8e6418",
+              "name": "OCRINFO",
+              "describe": "OCR信息，进行了base64",
+              "leave": 2,
+              "children": [
+                {
+                  "id": "90460eb5-be53-48e1-8e79-d91bd4cd8c65",
+                  "name": "FPZL",
+                  "describe": "发票种类（与开票的发票种类不同），vat_special_invoice 增值税专用发票 motor_vehicle_sale_invoice 机动车销售统一发票 vat_common_invoice 增值税普通发票 vat_electronic_special_invoice 增值税电子专用发票 vat_electronic_invoice 增值税普通发票（电子） vat_roll_invoice 增值税普通发票（卷式） vat_electronic_toll_invoice 增值税电子普通发票(通行费) used_car_purchase_invoice 二手车销售统一发票 new_vat_special_invoice 数电纸质发票(增值税专用发票) new_vat_common_invoice 数电纸质发票(增值税普通发票) vat_electronic_special_invoice_new 电子发票(增值税专用发票) vat_electronic_invoice_new 电子发票(普通发票) railway_digital_ticket 数电票(铁路电子客票) flight_digital_ticket 数电票(航空运输电子客票行程单) machine_printed_invoice 通用机打（电子）发票 general_machine_invoice 通用机打发票 quota_invoice 通用定额发票 railway_digital_ticket_refund 火车退票费 train_ticket 火车票 taxi_ticket 出租车 passenger_transport_invoice 客运票 shipping_invoice 船票 air_transport 航空行程单 non_tax_income_unified_bill 非税收入票据（电子） blockchain_electronic_invoice 增值税电子普通发票（区块链） highway_passenger_invoice 高速公路费 vehicle_toll 过路过桥费发票",
+                  "leave": 3
+                },
+                {
+                  "id": "9819fb19-a7eb-492e-9bfc-d779e3f7d04a",
+                  "name": "FPDM",
+                  "describe": "纸质发票代码",
+                  "leave": 3
+                },
+                {
+                  "id": "7d5056e4-bd41-4eb0-881c-7118ff073b5d",
+                  "name": "FPHM",
+                  "describe": "纸质发票号码",
+                  "leave": 3
+                },
+                {
+                  "id": "0aebba79-912c-4199-815d-f42f2f452b7d",
+                  "name": "SDFPHM",
+                  "describe": "数电发票号码",
+                  "leave": 3
+                },
+                {
+                  "id": "b2283a25-0d71-4d4e-a6cd-e7dbcf176e20",
+                  "name": "KPRQ",
+                  "describe": "开票日期",
+                  "leave": 3
+                },
+                {
+                  "id": "30e128aa-57f4-47fd-b3a8-04c720a96ea3",
+                  "name": "FPJE",
+                  "describe": "发票金额",
+                  "leave": 3
+                },
+                {
+                  "id": "81e948c6-1158-4528-a235-eb664fad6f28",
+                  "name": "FPSE",
+                  "describe": "发票税额",
+                  "leave": 3
+                },
+                {
+                  "id": "fb6dd4f7-6a26-4a30-acd7-c9ad429aa6b7",
+                  "name": "SL",
+                  "describe": "税率",
+                  "leave": 3
+                },
+                {
+                  "id": "26cbef62-3faa-44a7-938d-68f2ae4ef2de",
+                  "name": "JSHJ",
+                  "describe": "价税合计",
+                  "leave": 3
+                },
+                {
+                  "id": "828e3f52-cf3c-49e7-aeca-2a482768d012",
+                  "name": "XYM",
+                  "describe": "校验码",
+                  "leave": 3
+                },
+                {
+                  "id": "094be350-6c03-4a28-9275-7d6a556849f6",
+                  "name": "GFSH",
+                  "describe": "购方税号",
+                  "leave": 3
+                },
+                {
+                  "id": "12e65db5-3a27-4b56-9f08-e2d40ff4e800",
+                  "name": "GFMC",
+                  "describe": "购方名称",
+                  "leave": 3
+                },
+                {
+                  "id": "a38411fc-83c2-4551-9200-3cb27f3af9c4",
+                  "name": "XFSH",
+                  "describe": "销方税号",
+                  "leave": 3
+                },
+                {
+                  "id": "05de4c47-a465-4409-bafe-0b714afabe7c",
+                  "name": "XFMC",
+                  "describe": "销方名称",
+                  "leave": 3
+                },
+                {
+                  "id": "9f306cb5-69ac-48b8-a79b-eec27dea63ac",
+                  "name": "SFQZ",
+                  "describe": "是否有盖章",
+                  "leave": 3
+                },
+                {
+                  "id": "98a35dfe-526b-4ebf-aa5a-cff32c821b1f",
+                  "name": "SFDZFP",
+                  "describe": "是否是电子发票",
+                  "leave": 3
+                },
+                {
+                  "id": "91d7ef42-8d21-4da1-8a81-4ed04dac10b3",
+                  "name": "SFDK",
+                  "describe": "是否代开",
+                  "leave": 3
+                },
+                {
+                  "id": "f678b2ae-7aaa-4361-bc4c-ae951061a71d",
+                  "name": "CPH",
+                  "describe": "车牌号码/车牌照号",
+                  "leave": 3
+                },
+                {
+                  "id": "aeda425f-b1d8-42d2-aee7-101414f76b6c",
+                  "name": "CPXH",
+                  "describe": "厂牌型号",
+                  "leave": 3
+                },
+                {
+                  "id": "bf2d20b7-6e17-4e7b-b08c-a643a4097d02",
+                  "name": "FDJC",
+                  "describe": "发动机号码",
+                  "leave": 3
+                },
+                {
+                  "id": "ac1a10c0-3567-4b31-b095-d5c432306a16",
+                  "name": "HGZH",
+                  "describe": "合格证号",
+                  "leave": 3
+                },
+                {
+                  "id": "14f5db8a-7746-4647-9c05-d05fc5671b9d",
+                  "name": "DW",
+                  "describe": "吨位",
+                  "leave": 3
+                },
+                {
+                  "id": "ebeef26f-e0e1-44c3-a793-45e094885aca",
+                  "name": "SJDH",
+                  "describe": "商检单号",
+                  "leave": 3
+                },
+                {
+                  "id": "7947a330-e561-4da5-9c31-c5d0bee201d4",
+                  "name": "WSPZ",
+                  "describe": "完税凭证",
+                  "leave": 3
+                },
+                {
+                  "id": "abb65ef6-73ff-436a-ad64-bde6a2c48145",
+                  "name": "CLLX",
+                  "describe": "车辆类型",
+                  "leave": 3
+                },
+                {
+                  "id": "d171ee2a-eddc-4d53-9548-271360902145",
+                  "name": "CJH",
+                  "describe": "车架号",
+                  "leave": 3
+                },
+                {
+                  "id": "29b8af89-fe58-423e-8a0d-7ea8bf878914",
+                  "name": "JKZM",
+                  "describe": "进口证明",
+                  "leave": 3
+                },
+                {
+                  "id": "d8ae560c-c4ac-495a-8e96-3e1bb55896b2",
+                  "name": "XCRS",
+                  "describe": "限乘人数",
+                  "leave": 3
+                },
+                {
+                  "id": "73d044f6-a9d8-48b9-bc27-fc0e28fe9455",
+                  "name": "RSCSCMC",
+                  "describe": "二手车市场名称",
+                  "leave": 3
+                },
+                {
+                  "id": "82b93c11-b9ce-4a7a-83fb-c604153ea443",
+                  "name": "RSCSCDZ",
+                  "describe": "二手车市场地址",
+                  "leave": 3
+                },
+                {
+                  "id": "d8fbffdb-51a4-4549-ae62-842d38578154",
+                  "name": "RSCSCYHZH",
+                  "describe": "二手车市场银行账号",
+                  "leave": 3
+                },
+                {
+                  "id": "b3acd2a8-575a-4215-86e5-d551e8ce4f92",
+                  "name": "RSCSCDH",
+                  "describe": "二手车市场电话",
+                  "leave": 3
+                },
+                {
+                  "id": "d16c5923-90a9-48d0-a6bf-c8c70db67455",
+                  "name": "RSCSCSBH",
+                  "describe": "二手车市场识别号",
+                  "leave": 3
+                },
+                {
+                  "id": "7d1d4a11-5bc9-4e66-909d-065682bbb89a",
+                  "name": "JRDCLGLS",
+                  "describe": "转入车管所名称",
+                  "leave": 3
+                },
+                {
+                  "id": "6c99350d-86e4-42a6-9a64-633045fa0b42",
+                  "name": "JYDW",
+                  "describe": "经营、拍卖单位",
+                  "leave": 3
+                },
+                {
+                  "id": "ded58407-03a3-4801-a03b-dfc76cde4884",
+                  "name": "JYDWDZ",
+                  "describe": "经营、拍卖单位地址",
+                  "leave": 3
+                },
+                {
+                  "id": "b3c4db24-67ee-442b-8b8d-8dc2ea021930",
+                  "name": "JYDWSBH",
+                  "describe": "经营、拍卖单位纳税人识别号",
+                  "leave": 3
+                },
+                {
+                  "id": "1b141199-fdd3-40e1-942c-cc6a87242bd0",
+                  "name": "JYDWYHZH",
+                  "describe": "经营、拍卖单位开户银行、账号",
+                  "leave": 3
+                },
+                {
+                  "id": "0760e025-9e8e-45a2-8b86-d2bf07b966f9",
+                  "name": "JYDWDH",
+                  "describe": "经营、拍卖单位电话",
+                  "leave": 3
+                },
+                {
+                  "id": "a08f95c9-e75b-48a4-a3e2-ef061ede3f26",
+                  "name": "CFD",
+                  "describe": "出发地",
+                  "leave": 3
+                },
+                {
+                  "id": "3c732ccb-b3c9-48a7-a31c-f467a3056fa4",
+                  "name": "CC",
+                  "describe": "车次/航班号/船票号",
+                  "leave": 3
+                },
+                {
+                  "id": "d4a67d16-49ec-421b-ada5-b6873cfc8dc8",
+                  "name": "MDD",
+                  "describe": "目的地",
+                  "leave": 3
+                },
+                {
+                  "id": "ce6c000c-af5d-45cd-99f6-e995902a2ab4",
+                  "name": "CCRQ",
+                  "describe": "乘车/乘机、乘船日期/出租车 上车时间",
+                  "leave": 3
+                },
+                {
+                  "id": "74649fa3-2336-4a2b-9223-82cca756b315",
+                  "name": "ZWH",
+                  "describe": "座位号",
+                  "leave": 3
+                },
+                {
+                  "id": "4225064f-369d-47df-8d11-e14e82da88d9",
+                  "name": "PJ",
+                  "describe": "票价 注：数电火车票的票价放在JSHJ字段上",
+                  "leave": 3
+                },
+                {
+                  "id": "0b9952a8-ee3f-4ece-bc0e-309d97319a09",
+                  "name": "ZWLB",
+                  "describe": "座位类型",
+                  "leave": 3
+                },
+                {
+                  "id": "c413cc98-943e-447c-baa8-73e325e05c8e",
+                  "name": "LKSFZH",
+                  "describe": "旅客身份证号",
+                  "leave": 3
+                },
+                {
+                  "id": "6bd3e08a-c2f0-4b7d-b41c-9980c42cbc69",
+                  "name": "LKXM",
+                  "describe": "旅额姓名",
+                  "leave": 3
+                },
+                {
+                  "id": "f677270d-0a00-410f-a35d-1860fb3a59f7",
+                  "name": "DZPH",
+                  "describe": "电子票号",
+                  "leave": 3
+                },
+                {
+                  "id": "1b84886c-8f36-4fae-82db-46094b62a48a",
+                  "name": "TPH",
+                  "describe": "退票费",
+                  "leave": 3
+                },
+                {
+                  "id": "5a2293a6-f4f5-4843-a649-542b07e5cc05",
+                  "name": "YTJE",
+                  "describe": "已退金额",
+                  "leave": 3
+                },
+                {
+                  "id": "5ebb42ec-4c51-4682-b55e-095fd059ab5d",
+                  "name": "GQF",
+                  "describe": "改签费",
+                  "leave": 3
+                },
+                {
+                  "id": "d8a893b5-757d-457b-ae34-d2e5868cc114",
+                  "name": "CCSJ",
+                  "describe": "乘车/乘机、乘船时间/出租车下车时间",
+                  "leave": 3
+                },
+                {
+                  "id": "c89d4449-e7b1-434e-a594-8396d39deedc",
+                  "name": "CCID",
+                  "describe": "车次id",
+                  "leave": 3
+                },
+                {
+                  "id": "ccdf80fb-4ab6-41c6-91e7-89c341533fe8",
+                  "name": "MHFZJJ",
+                  "describe": "民航发展基金",
+                  "leave": 3
+                },
+                {
+                  "id": "55fea7f4-8fad-4849-91e4-9b36cbb2c2dd",
+                  "name": "RYFJF",
+                  "describe": "燃油附加费",
+                  "leave": 3
+                },
+                {
+                  "id": "ea7e9316-c9a1-4e0e-ac23-7200cbb91180",
+                  "name": "QTSF",
+                  "describe": "其他税费/出租车里程",
+                  "leave": 3
+                },
+                {
+                  "id": "f9a270d0-c691-4c42-9d0d-8054db8d2745",
+                  "name": "BXF",
+                  "describe": "保险费",
+                  "leave": 3
+                },
+                {
+                  "id": "42b2d2b8-7b40-410e-8fa5-cbef561d981f",
+                  "name": "GRGW",
+                  "describe": "国内国际标签",
+                  "leave": 3
+                },
+                {
+                  "id": "a2164e80-c29f-4046-84b1-64f9b9f5f8a2",
+                  "name": "GPDH",
+                  "describe": "GP单号",
+                  "leave": 3
+                },
+                {
+                  "id": "2d1a03a7-2320-40a6-8c94-be4d996fee96",
+                  "name": "CYR",
+                  "describe": "承运人",
+                  "leave": 3
+                },
+                {
+                  "id": "345cc05c-f1f6-44f5-b96d-fb386e1088e7",
+                  "name": "OCRITEMS",
+                  "describe": "明细行",
+                  "leave": 3,
+                  "zflx": "list",
+                  "children": [
+                    {
+                      "id": "17292595-5f17-40fb-9d77-77d08ccd4bab",
+                      "name": "HWMC",
+                      "describe": "货物名称",
+                      "leave": 4
+                    },
+                    {
+                      "id": "ddf703f3-a9d0-43a0-9aa1-81ba061633c4",
+                      "name": "CPXH",
+                      "describe": "规格型号",
+                      "leave": 4
+                    },
+                    {
+                      "id": "e76d6ae3-a775-4d40-8b30-4441ac62793b",
+                      "name": "CPDW",
+                      "describe": "计量单位",
+                      "leave": 4
+                    },
+                    {
+                      "id": "45274908-ae33-43fe-bc2e-403907b64c6b",
+                      "name": "CPSL",
+                      "describe": "数量",
+                      "leave": 4
+                    },
+                    {
+                      "id": "afd67a99-f285-4782-9a12-6cd34ee06807",
+                      "name": "CPDJ",
+                      "describe": "单价",
+                      "leave": 4
+                    },
+                    {
+                      "id": "44ecadbb-b36a-4b3f-98a2-1edb9036653d",
+                      "name": "BHSJE",
+                      "describe": "不含税金额",
+                      "leave": 4
+                    },
+                    {
+                      "id": "e812e957-1647-4cf2-b990-064ed67aa2e5",
+                      "name": "SL",
+                      "describe": "税率",
+                      "leave": 4
+                    },
+                    {
+                      "id": "7fd9cfde-3a4c-4fa7-89f4-c239a3664e1d",
+                      "name": "SE",
+                      "describe": "税额",
+                      "leave": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "cd90f557-3d3f-4428-bd1c-fe0e49f6456b",
+                  "name": "KPLB",
+                  "describe": "客票类型（航空）",
+                  "leave": 3
+                },
+                {
+                  "id": "7ae90230-661c-487d-9e4c-0be338e5b152",
+                  "name": "GFDZ",
+                  "describe": "购方地址电话",
+                  "leave": 3
+                },
+                {
+                  "id": "93a13b7c-666b-4581-9389-535bceed25ab",
+                  "name": "GFYH",
+                  "describe": "购方银行账号",
+                  "leave": 3
+                },
+                {
+                  "id": "0886bdc5-43fc-4108-bc23-bf67fd82ff04",
+                  "name": "XFDZ",
+                  "describe": "销方地址电话",
+                  "leave": 3
+                },
+                {
+                  "id": "4a4ffb04-b418-4056-9feb-a115860fabb7",
+                  "name": "XFYH",
+                  "describe": "销方银行账号",
+                  "leave": 3
+                },
+                {
+                  "id": "728fa71e-8e9d-4d83-b99c-3bd18728f540",
+                  "name": "BZ",
+                  "describe": "备注",
+                  "leave": 3
+                },
+                {
+                  "id": "71c9b6ea-0303-4da9-9b8a-70a17c568c04",
+                  "name": "BIZ",
+                  "describe": "币种",
+                  "leave": 3
+                },
+                {
+                  "id": "720d9337-0f72-4275-8132-6d34b7cc37cd",
+                  "name": "JQBH",
+                  "describe": "机器编号",
+                  "leave": 3
+                }
+              ]
+            },
+            {
+              "id": "481b64aa-b020-4127-af38-624f413b7c8f",
+              "name": "CYINFO",
+              "describe": "查验信息，没有此节点或此节点为空时，表示不需要查验",
+              "leave": 2
+            },
+            {
+              "id": "39d5e44a-ad98-49c7-8633-1ff9623ea1bc",
+              "name": "Result",
+              "describe": "识别结果 0 失识失败 1失识成功",
+              "leave": 2
+            }
+          ],
+          "zflx": "list"
+        }
+      ],
+      "illustrate": ""
+    }
+  },
+  {
+    "id": "691a467e448f4162b07a57b5bbc3ffef",
+    "type": "5",
+    "title": "解析PDF或OFD获取关键要素",
+    "data": {
+      "sort": "12",
+      "type": [
+        5
+      ],
+      "title": "解析PDF或OFD获取关键要素",
+      "path": "/NEWKP/JXFPAPI/ReadInvoice",
+      "parameterInstance": "IMG=[图像的Base64编码]&LX=[PDF或OFD]&token=",
+      "responseExample": "{ \"Result\": \"1\", \"Message\": \"成功。\", \"FPDM\":\"发票代码\", \"FPHM\":\"发票代码\", \"KPRQ\":\"发票代码\", \"XYM\":\"校验码\", \"FPJE\":\"发票金额\", \"HJJE\":\"合计金额\" }",
+      "requestParameters": [
+        {
+          "id": "e1a4ced5-cc51-4a38-8e7a-106ea916b4e0",
+          "name": "img",
+          "describe": "图像的Base64编码",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "cc7fa552-b2eb-42e7-ba18-332520635073",
+          "name": "lx",
+          "describe": "PDF或OFD",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "f249e97b-2673-4d13-8e35-bd4d64b558e7",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "2dfe0946-c351-4a4c-b40b-68f7decd4b98",
+          "name": "FPDM",
+          "describe": "发票代码",
+          "leave": 1
+        },
+        {
+          "id": "e1b0fc14-d69e-4bda-9d12-5fea02ab0f83",
+          "name": "FPHM",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "afe2cc0b-bdbf-43f2-a875-f6386e5e220e",
+          "name": "KPRQ",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "a2a9e710-fd86-41df-a4f9-9d7851f55221",
+          "name": "XYM",
+          "describe": "校验码",
+          "leave": 1
+        },
+        {
+          "id": "ce1c6e82-fe79-4908-86a6-2fd37847c64c",
+          "name": "FPJE",
+          "describe": "发票金额",
+          "leave": 1
+        },
+        {
+          "id": "553febf8-ee1f-44bd-95f4-7554128c3194",
+          "name": "HJJE",
+          "describe": "合计金额",
+          "leave": 1
+        }
+      ]
+    }
+  }
+]

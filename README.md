@@ -10,6 +10,7 @@
 | [发货单 Excel 规整](projects/fahuodan-excel-rpa/) | 取消合并单元格并向下填充，输出影刀可循环读取的扁平表；含 Python 指令、脱敏示例表、影刀与数据处理说明 |
 | [钉钉群聊 @人（影刀指令）](projects/dingtalk-at-text-rpa/) | 回调 sessionWebhook 发送 Text 消息并 @人，含 urllib/requests 两版指令、Flask 示例、离线测试、参数对照表和使用说明 |
 | [钉钉群聊发送 Excel（影刀指令）](projects/dingtalk-send-excel-rpa/) | 企业内部应用机器人上传并发送本地 .xlsx 到群聊，含标准库指令、离线测试、参数示例和使用说明 |
+| [数电开放平台接口文档](projects/mycst-shapi-docs/) | 整理自 mycst shapi 公开文档站的接口说明，含分类索引、Markdown 明细与脱敏 JSON |
 
 ## 目录约定
 

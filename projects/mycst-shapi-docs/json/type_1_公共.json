@@ -1,0 +1,2382 @@
+[
+  {
+    "id": "91fd4511bbef4751a5bcb6db92ad5222",
+    "type": "1",
+    "title": "获取token",
+    "data": {
+      "type": [
+        1
+      ],
+      "title": "获取token",
+      "path": "/NEWKP/LOGIN/GetToken",
+      "sort": "1",
+      "parameterInstance": "UserName=demo_user&Password1=demo_password",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"系统登陆成功。(000)\",     \"CZYID\": \"demo_czyid\",     \"Domain\": \"\",     \"TEXT\": \"系统登陆成功。\",     \"ID\": \"[REDACTED_DEMO_TOKEN]\",     \"ChagePassword\": \"demo_value\" }",
+      "illustrate": "<p>1、获取到的ID,用于以下接口的header头的token参数。</p> <p>2、获取到的ID,前后是有[]括起来的，请不要去掉中括号。</p> <p>3、所有接口头部都需要加上token。</p>",
+      "requestParameters": [
+        {
+          "id": "1e22fe82-bbaa-45b1-bd26-10713317933c",
+          "name": "UserName",
+          "describe": "用户名",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "4f0c9fb8-7c99-4790-a396-008c8f139384",
+          "name": "Password1",
+          "describe": "密码",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "9af632f6-d758-4af5-bd0a-f915711ec13c",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "0bc37484-7f9c-45d5-ba59-dc6d3ee08d24",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "fda62213-dab4-437b-848d-e20f1984c30b",
+          "name": "ID",
+          "describe": "token",
+          "leave": 1
+        }
+      ],
+      "codeExample": [
+        {
+          "name": "redacted",
+          "describe": "demo_only: original multi-language samples omitted from archive"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2e18f268684f4f4faf9618f4d6d78fb0",
+    "type": "1",
+    "title": "创建票帮手平台的新账号",
+    "data": {
+      "type": [
+        1
+      ],
+      "path": "/NEWKP/YHXX/Registry",
+      "title": "创建票帮手平台的新账号",
+      "sort": "2",
+      "requestParameters": [
+        {
+          "id": "cf8d7b4f-9120-4c71-b677-d7562be61e01",
+          "name": "data",
+          "describe": "创建用户的报文base64编码",
+          "leave": 1,
+          "isbt": "是",
+          "children": [
+            {
+              "id": "70b7e8d1-e559-4b3d-9a08-275eb3f5b5cf",
+              "name": "CZYDM",
+              "describe": "操作员代码/登录名/手机号",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "ceb58d2f-07d1-4c2a-b94e-dcc1c41d33b7",
+              "name": "CZYMC",
+              "describe": "操作员名称",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "548c9933-9d9d-4ba3-a595-e18db920bb94",
+              "name": "DLMM",
+              "describe": "登录密码",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "7dd96834-5129-4f05-aa00-e8460e81b205",
+              "name": "DLMM0",
+              "describe": "登录密码二次确认",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "dd517109-1d58-47c8-9d62-c4708c3c44e7",
+              "name": "SJ",
+              "describe": "手机号",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "787597ea-a45e-405a-8cf2-ba8246b6670e",
+              "name": "XTJS",
+              "describe": "用户角色，固定值，从平台中获取，用的是角色id",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "39dbc4f6-bd50-4943-bba7-1cce1519c47f",
+              "name": "XTYHLX",
+              "describe": "账号类型，0为前端用户，1为后端用户，2为前后端口共用",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "91f125a8-f090-4215-aa40-20711ef19a7a",
+              "name": "QYSH",
+              "describe": "所属企业的纳税人识别号",
+              "leave": 2,
+              "isbt": "是"
+            }
+          ]
+        },
+        {
+          "id": "c341cc1a-b1ed-4409-bfab-080ed4636dac",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "f150a30a-9cba-4535-9e2d-eb88c510e900",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1,
+          "children": []
+        },
+        {
+          "id": "a0ce2436-785a-47b9-a8ca-e0a658dc90e1",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "803b88f2-be4d-4d1b-aceb-52b28a1b2541",
+          "name": "CZYID",
+          "describe": "成功创建操作员的平台唯一ID",
+          "leave": 1
+        }
+      ],
+      "parameterInstance": "DATA=[eyJDWllETSI6IjEzODAwMDA1Njc4IiwiQ1pZTUMiOiJtaWNoYWVsMSIsIkRMTU0iOiJtaWNoYWVsMUBwc3ciLCJETE1NMCI6Im1pY2hhZWwxQHBzdyIsIlNKIjoiMTM4MDAwMDU2NzgiLCJYVEpTIjoiZTRjZWU0YTc3ZWJjNDI2ZWE0MGQ1ODc1NGFlYjcwNTEiLCJYVFlITFgiOiIwIn0=]",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"注册成功\",     \"CZYID\": \"demo_czyid\" }"
+    }
+  },
+  {
+    "id": "2969bf6b7bc74f43aac1fb581c0fc6d3",
+    "type": "1",
+    "title": "修改票帮手平台的账号的状态、角色、名称等",
+    "data": {
+      "sort": "3",
+      "type": [
+        1
+      ],
+      "path": "/NEWKP/YHXX/YHXG",
+      "title": "修改票帮手平台的账号的状态、角色、名称等",
+      "parameterInstance": "czyid=36afc07e9b0d41cb836c3aaf493d7847&xtyhlx=0&czymc=michael1&xtjs=e4cee4a77ebc426ea40d58754aeb7051&state=0",
+      "requestParameters": [
+        {
+          "id": "14649db3-b772-4ec3-9232-f0b160008c49",
+          "name": "czyid",
+          "describe": "成功创建操作员的平台唯一ID",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "89cc468c-e290-418a-b3f0-9b004b603fea",
+          "name": "czymc",
+          "describe": "操作员名称",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "2f2eae6a-3f89-46da-9774-505b3d10529a",
+          "name": "state",
+          "describe": "0为停用；1为启用; （当密码5次错误后，会变更为0）",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "a3d2165d-dda6-46be-829e-6a8087626bb3",
+          "name": "xtjs",
+          "describe": "用户角色，固定值，从平台中获取",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "ba85463b-de0a-43c2-993c-c4e72cabb72d",
+          "name": "xtyhlx",
+          "describe": "账号类型，0为前端用户，1为后端用户，2为前后端口共用",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "82b7dee4-70de-402e-8568-990924bf1d0f",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "bc79d497-c151-4ac4-9204-eb8ca7b7b33e",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "fe4fc36e-4061-4e5d-99c5-13fa770a55a5",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ],
+      "responseExample": "{    \"Result\": \"1\",    \"Message\": \"修改成功\"  }"
+    }
+  },
+  {
+    "id": "0dcf67a314c14fa48b70ae3b9c70269d",
+    "type": "1",
+    "title": "查询终端列表",
+    "data": {
+      "sort": "4",
+      "type": [
+        1
+      ],
+      "title": "查询终端列表",
+      "path": "/NEWKP/TERM/LIST",
+      "requestParameters": [
+        {
+          "id": "25a5f3bb-baf7-42fa-bd70-8f7b56238ebb",
+          "name": "cxqysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "0c5fe867-c34c-4983-ad75-1379e99bb258",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "parameterInstance": "无",
+      "responseExample": "{     \"total\": 1,     \"rows\": [         {             \"nsrmc\": \"长沙美食食品科技有限公司\",             \"qysh\": \"REDACTED_TAXNO\",             \"nsrsbh\": \"91430123MA4L2956X6\",             \"zdbh\": \"1\",             \"zdlx\": \"100\",             \"spid\": \"d8f239a49ce14123b732d70d69\",             \"kpr\": \".\",             \"skr\": \".\",             \"fhr\": \".\",             \"ssdq\": \"湖南\",             \"dqdm\": \"4300\",             \"dzdh\": \".\",             \"yhzh\": \".\",             \"hdwz\": \"\",             \"hdfs\": \"\",             \"hdcs\": \"\",             \"sjgx\": \"\",             \"deviceid\": \"TBKPSERVER\",             \"deviceid1\": \"\",             \"tbjz\": \"0\",             \"hl\": \"\",             \"dymm\": \"\",             \"kpzt\": \"\",             \"jldw\": \"\",             \"flbm\": \"\",             \"bz\": \"\",             \"plsh\": \"\",             \"cphb\": \"0\",             \"zzkpxe\": \"\",             \"pzkpxe\": \"\",             \"dpkpxe\": \"\",             \"dzkpxe\": \"\",             \"zzye\": \"\",             \"pzye\": \"\",             \"dzye\": \"\",             \"dpye\": \"\",             \"zzydje\": \"\",             \"zzjdje\": \"\",             \"pzydje\": \"\",             \"pzjdje\": \"\",             \"dzydje\": \"\",             \"dzjdje\": \"\",             \"dpydje\": \"\",             \"dpjdje\": \"\",             \"yjtz\": \"\",             \"lxkp\": \"1\",             \"cphb1\": \"0\",             \"dbts\": \"\",             \"khdm\": \"\",             \"zdyzd1\": \"\",             \"zdyzd2\": \"\",             \"zdyzd3\": \"\",             \"zdyzd4\": \"\",             \"zdyzd5\": \"\",             \"fjxx\": \"\",             \"wlxh\": \"\",             \"jgzt\": \"\",             \"hsdjws\": \"2\",             \"bhsdjws\": \"8\",             \"cpslws\": \"8\",             \"updatetime\": \"2024-01-31 10:43:23\",             \"dx\": \"\",             \"dxmb\": \"\",             \"dxfjxx\": \"\",             \"hgcpdm\": \"\",             \"csfs\": \"\",             \"cffs\": \"\",             \"cphb_djzd\": \"\",             \"cphb_djws\": \"2\",             \"dzswjyh\": \"\",             \"dzswjmm\": \"\",             \"dzswjyh_jx\": \"\",             \"dzswjmm_jx\": \"\",             \"realqysh\": \"\",             \"xtfw\": \"\",             \"fj_dzswj_yh\": \"\",             \"fj_dzswj_mm\": \"\",             \"jxfj_dzswj_yh\": \"\",             \"jxfj_dzswj_mm\": \"\",             \"fobcf\": \"\",             \"zdhc\": \"\",             \"hpzt\": \"0\",             \"khsj\": \"REDACTED_MOBILE\",             \"yjfs\": \"\",             \"issendsms\": \"\",             \"redirect_url\": \"\",             \"kpcscs\": \"10\",             \"rzgk\": \"\",             \"hdwz_login\": \"\",             \"hdfs_login\": \"\",             \"hdcs_login\": \"\",             \"sjgx_login\": \"\",             \"hdsq\": \"\",             \"hdsq_login\": \"\",             \"yjmbly\": \"\",             \"yjmbbt\": \"\",             \"yjfjmc\": \"\",             \"yjsmtp\": \"\",             \"sfxsxfzh\": \"\",             \"sfxsgfzh\": \"\",             \"hsbz\": \"\",             \"pxfs\": \"\",             \"isshare\": \"\",             \"online\": \"在线\",             \"lxsx\": \"\",             \"kpjh\": \"0\",             \"dqrq\": \"20240218\",             \"dzfp\": {                 \"HasBuyInv\": \"\",                 \"HasRepData\": \"\",                 \"HasRetInv\": \"\",                 \"InvoiceLimit\": \"\",                 \"IsLockTime\": \"\",                 \"LastRepDate\": \"\",                 \"LockedDate\": \"\",                 \"MonthAmoutTotal\": \"\",                 \"NextRepDate\": \"\",                 \"OffLineAmoutLeft\": \"\",                 \"OffLineAmoutLimit\": \"\",                 \"IsRepDone\": \"\",                 \"IsRepTime\": \"\",                 \"MonthAmoutReturnTotal\": \"\",                 \"Rate\": \"\"             },             \"ptfp\": {                 \"HasBuyInv\": \"\",                 \"HasRepData\": \"\",                 \"HasRetInv\": \"\",                 \"InvoiceLimit\": \"\",                 \"IsLockTime\": \"\",                 \"LastRepDate\": \"\",                 \"LockedDate\": \"\",                 \"MonthAmoutTotal\": \"\",                 \"NextRepDate\": \"\",                 \"OffLineAmoutLeft\": \"\",                 \"OffLineAmoutLimit\": \"\",                 \"IsRepDone\": \"\",                 \"IsRepTime\": \"\",                 \"MonthAmoutReturnTotal\": \"\",                 \"Rate\": \"\"             },             \"zyfp\": {                 \"HasBuyInv\": \"\",                 \"HasRepData\": \"\",                 \"HasRetInv\": \"\",                 \"InvoiceLimit\": \"\",                 \"IsLockTime\": \"\",                 \"LastRepDate\": \"\",                 \"LockedDate\": \"\",                 \"MonthAmoutTotal\": \"\",                 \"NextRepDate\": \"\",                 \"OffLineAmoutLeft\": \"\",                 \"OffLineAmoutLimit\": \"\",                 \"IsRepDone\": \"\",                 \"IsRepTime\": \"\",                 \"MonthAmoutReturnTotal\": \"\",                 \"Rate\": \"\"             },             \"zydz\": {                 \"HasBuyInv\": \"\",                 \"HasRepData\": \"\",                 \"HasRetInv\": \"\",                 \"InvoiceLimit\": \"\",                 \"IsLockTime\": \"\",                 \"LastRepDate\": \"\",                 \"LockedDate\": \"\",                 \"MonthAmoutTotal\": \"\",                 \"NextRepDate\": \"\",                 \"OffLineAmoutLeft\": \"\",                 \"OffLineAmoutLimit\": \"\",                 \"IsRepDone\": \"\",                 \"IsRepTime\": \"\",                 \"MonthAmoutReturnTotal\": \"\",                 \"Rate\": \"\"             },             \"scjzrq\": \"\",             \"zgswjg\": \"\",             \"FlbmVer\": \"39.0\",             \"LockedDate\": \"\",             \"TaxOver\": \"否\",             \"fplx\": \"026,007,004,028,020,021\",             \"gx\": \"0\"         }     ],     \"Result\": \"1\",     \"Message\": \"SUCESS\" }",
+      "codeExample": [],
+      "messageData": [
+        {
+          "id": "73c31f34-d6f0-4c1a-b5a7-4b4a433d68bf",
+          "name": "nsrsmc",
+          "describe": "企业的名称",
+          "leave": 1
+        },
+        {
+          "id": "6847a4c5-d6d9-4939-af8d-e4228bab2ab3",
+          "name": "nsrsbh",
+          "describe": "企业的税号",
+          "leave": 1
+        },
+        {
+          "id": "117d05d2-5e89-4549-852e-9be40d9b5287",
+          "name": "zdbh",
+          "describe": "终端的编号",
+          "leave": 1
+        },
+        {
+          "id": "618398f3-16c9-4cf6-afb1-1a31c0197d0e",
+          "name": "zdlx",
+          "describe": "终端的类型:  QDFP： 数电, LEQIE：乐企",
+          "leave": 1
+        },
+        {
+          "id": "41706309-1eee-4db3-950a-89e1c260f0a2",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1
+        },
+        {
+          "id": "4f951f21-ad53-4a6b-94fd-f90dfb80a4f0",
+          "name": "kpr",
+          "describe": "开票人",
+          "leave": 1
+        },
+        {
+          "id": "3a102a3f-eccd-4ebd-a613-fc0cb78af93a",
+          "name": "fhr",
+          "describe": "复核人",
+          "leave": 1
+        },
+        {
+          "id": "1d259653-86e9-420b-bacc-21d2c65d5655",
+          "name": "skr",
+          "describe": "收款人",
+          "leave": 1
+        },
+        {
+          "id": "df738896-677a-40f7-9254-240a1b61788a",
+          "name": "ssdq",
+          "describe": "所在地区名称",
+          "leave": 1
+        },
+        {
+          "id": "fcf00a1e-9ca3-4f09-ae71-3e4261aab9c0",
+          "name": "dqdm",
+          "describe": "所在地区代码",
+          "leave": 1
+        },
+        {
+          "id": "607f8be2-b9d9-4942-85ad-2f06d8593fc3",
+          "name": "dzdh",
+          "describe": "地址电话",
+          "leave": 1
+        },
+        {
+          "id": "d6415cf7-e237-48a9-9a19-e12c8f79c3d2",
+          "name": "yhzh",
+          "describe": "银行账号",
+          "leave": 1
+        },
+        {
+          "id": "9247dc17-3cbd-477c-b207-a5fe816adb1e",
+          "name": "deviceid",
+          "describe": "机柜ID",
+          "leave": 1
+        },
+        {
+          "id": "05b35d03-be10-49a9-97f8-097c7119cbac",
+          "name": "online",
+          "describe": "在线状态",
+          "leave": 1
+        },
+        {
+          "id": "dd250ad3-170f-4921-93c1-d6851dcdbc46",
+          "name": "lxsx",
+          "describe": "离线时限",
+          "leave": 1
+        },
+        {
+          "id": "32e6ae94-aa0a-4344-98df-1ce0c268fdcb",
+          "name": "kpjh",
+          "describe": "对应开票机号",
+          "leave": 1
+        },
+        {
+          "id": "df7f12a5-62b5-46c8-8fb8-76def950e64c",
+          "name": "dqrq",
+          "describe": "有效使用截止日期",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "e6bde580f1944dc385a71f473e696975",
+    "type": "1",
+    "title": "注册终端",
+    "data": {
+      "sort": "5",
+      "title": "注册终端",
+      "type": [
+        1
+      ],
+      "path": "/NEWKP/TERM/REGISTRY",
+      "parameterInstance": "qymc =示例公司&qysh =REDACTED_TAXNO_IDCARD&ssdq =343434&zdbh =499012341234&zdlx=2&fhr=&kpr=&skr=&dzdh=&yhzh=",
+      "responseExample": "{  \"Result\": \"1\",  \"Code\": \"\",  \"Message\": \"\",      \"spid\":\"\"  }",
+      "requestParameters": [
+        {
+          "id": "5bc5d140-b30b-4f89-843c-4f6fbf8fe926",
+          "name": "qymc",
+          "describe": "企业的名称",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "0f73d67e-c92f-4223-9047-9acc5eb2be40",
+          "name": "qysh",
+          "describe": "企业的税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "2399eed9-0d2a-4450-a8fb-4a96666304b1",
+          "name": "ssdq",
+          "describe": "所属省份",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "a3dda1bf-6e6f-4978-b329-4b781a589a44",
+          "name": "zdbh",
+          "describe": "终端的编号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "6646d841-204f-4856-8867-de0fc5659b22",
+          "name": "zdlx",
+          "describe": "终端的类型:   8(数电) 10(乐企) ",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "273083b4-1993-4d5b-9a31-68e4f6be6cf3",
+          "name": "fhr",
+          "describe": "复核人",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "689d8fc9-dc83-4d8d-b1ba-14d11adc2ccf",
+          "name": "skr",
+          "describe": "收款人",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "b3bfc521-8be1-447e-87ca-bfd47fce788e",
+          "name": "kpr",
+          "describe": "开票人",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "2f64db7b-1261-4595-8741-4e857bd47153",
+          "name": "dzdh",
+          "describe": "地址电话",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "af10fba9-7bc5-44e1-a5a9-1386f02b13bb",
+          "name": "yhzh",
+          "describe": "银行账号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "8646a69e-dd88-49a5-bddf-f2f714f7d460",
+          "name": "zclx",
+          "describe": "注册类型 0 试用 1正式",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "76d5b670-57a5-4c4b-a8c3-a5a0c1261110",
+          "name": "qylx",
+          "describe": "企业类型 0 企业自己开票 1 供应商开票",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "cb2082f0-b00b-4134-9480-c0f2aa2ba858",
+          "name": "khsh",
+          "describe": "供应商开票时，下游客户的客户税号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "0efced5c-0884-47dc-84c6-a50eb0d50c2c",
+          "name": "configid",
+          "describe": "配置id，由服务商进行提供",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "27a86063-09a3-4a01-89db-e86f81ef54c6",
+          "name": "dzswjyh",
+          "describe": "电子税务局账号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "33acb65f-911a-4548-a2bf-e7f5a29a1aed",
+          "name": "dzswjmm",
+          "describe": "电子税务局密码",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "91dd5bbb-d34a-46e2-b16a-cf0c60aa4003",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "bb93117e-4956-4733-8bf4-14f28295de15",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "c0756769-533f-46ac-af7d-fa104a79c12d",
+          "name": "Code",
+          "describe": "代码",
+          "leave": 1
+        },
+        {
+          "id": "b3344280-f5e6-4e1f-9370-3a42ed37d8e9",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "67ca45ac-4105-4d48-b97b-bc2c4488e3bb",
+          "name": "spid",
+          "describe": "终端ID",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "a1593c2d26e443bfa4edca5396b6bce4",
+    "type": "1",
+    "title": "修改终端信息",
+    "data": {
+      "sort": "6",
+      "type": [
+        1
+      ],
+      "title": "修改终端信息",
+      "path": "/NEWKP/TERM/UpdateJBXX",
+      "requestParameters": [
+        {
+          "id": "fabfae1d-9ba7-4b1e-a2d8-72af6648929f",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "b2f06a6c-e702-4562-868d-e335101798a3",
+          "name": "zdlx",
+          "describe": "终端的类型:   8(数电) 10(乐企) ",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "09fb4f93-6cec-40f5-9fad-f03e599bd18b",
+          "name": "fjh",
+          "describe": "终端编号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "5338c56a-5517-4f2b-a9f4-a6e476f899c1",
+          "name": "fjxx",
+          "describe": "附加信息",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "32606d31-e3c1-404d-9f3c-742b2731e73b",
+          "name": "nsrmc",
+          "describe": "公司名称",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "5298a0fb-c17d-4f5a-b4e6-08ff41e75ad2",
+          "name": "dzswjyh",
+          "describe": "电子税务局登陆账号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "ca50e432-5bf7-4ced-a7f2-5860650d2959",
+          "name": "dzswjmm",
+          "describe": "电子税务局登陆密码",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "957e31ba-d2f3-4ee2-8ed5-f5bc66c3dff2",
+          "name": "dzswjyh_jx",
+          "describe": "电子税务局进项登陆账号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "955561b8-8628-48bc-a0e9-77cbf538231d",
+          "name": "dzswjmm_jx",
+          "describe": "电子税务局进项登陆密码",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "4af85c40-f98e-429a-b398-442ef95e1dd0",
+          "name": "xtfw",
+          "describe": "进项服务",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "ebfbc58f-56b0-4b57-a9a6-32b0341c8621",
+          "name": "dq",
+          "describe": "地区",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "f887901f-d5cf-404b-a343-6d7594a2a3df",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "5fb1d554-6c73-4d1e-82a8-31e40fffea9c",
+          "name": "kpyh",
+          "describe": "银行账号,银行与账号之前用 空格",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "52ba23d0-da59-43a0-b736-27bc8cc6c32d",
+          "name": "kpdz",
+          "describe": "地址电话 地址与电话之前用空格",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "eb1eed53-668d-49c9-bfb6-ccd1ef63a1fc",
+          "name": "skr",
+          "describe": "收款人",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "363d8c76-2c64-4db2-9b26-7793b43b7d71",
+          "name": "fhr",
+          "describe": "复核人",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "bf12001e-425a-4385-acee-d2cfaa7ff6b3",
+          "name": "kpr",
+          "describe": "开票人",
+          "leave": 1,
+          "isbt": "否"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "7869970a-3fb5-45a7-85c5-e2383989bc2a",
+          "name": "Message",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "2e6014ae-cfaa-450c-8730-7cc77ba205f3",
+          "name": "Result",
+          "describe": "消息",
+          "leave": 1
+        }
+      ],
+      "parameterInstance": "spid=a070ffa9846e4128af71fc7496a0bd90&zdlx=4&fjh=0&fjxx=&nsrmc=110000999999001&dzswjyh=&dzswjmm=&dzswjyh_jx=&dzswjmm_jx=&fplx=&xtfw=1&lx=0",
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"修改成功\"}",
+      "illustrate": "只需要传想更新的字段就行，不需要更新的字段，不要传节点过来"
+    }
+  },
+  {
+    "id": "2850ca4617a04fbfbfc9d1267ce62ad2",
+    "type": "1",
+    "title": "查询税控终端信息",
+    "data": {
+      "sort": "7",
+      "title": "查询税控终端信息",
+      "path": "/NEWKP/TERM/INFO",
+      "type": [
+        1
+      ],
+      "parameterInstance": "spid=",
+      "requestParameters": [
+        {
+          "id": "3b5de4ff-9816-48ad-bb0f-badda2d81c70",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "c8311cce-6e02-4425-83b8-d7a318a1f02b",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{     \"total\": 1,     \"rows\": [         {             \"nsrmc\": \"110000999999001\",             \"qysh\": \"REDACTED_TAXNO\",             \"nsrsbh\": \"110000999999001\",             \"zdbh\": \"0\",             \"zdlx\": \"4\",             \"spid\": \"a070ffa9846e4128af71fc7496a0bd90\",             \"kpr\": \"\",             \"skr\": \"\",             \"fhr\": \"\",             \"ssdq\": \"福建\",             \"dqdm\": \"3500\",             \"dzdh\": \"\",             \"yhzh\": \"\",             \"hdwz\": \"\",             \"hdfs\": \"\",             \"hdcs\": \"\",             \"sjgx\": \"\",             \"deviceid\": \"28E78838A0F64B3C9B49FB62D10237F6\",             \"deviceid1\": \"\",             \"tbjz\": \"0\",             \"hl\": \"\",             \"dymm\": \"\",             \"kpzt\": \"\",             \"jldw\": \"\",             \"flbm\": \"\",             \"bz\": \"\",             \"plsh\": \"\",             \"cphb\": \"0\",             \"zzkpxe\": \"\",             \"pzkpxe\": \"\",             \"dpkpxe\": \"\",             \"dzkpxe\": \"\",             \"zzye\": \"\",             \"pzye\": \"\",             \"dzye\": \"\",             \"dpye\": \"\",             \"zzydje\": \"\",             \"zzjdje\": \"\",             \"pzydje\": \"\",             \"pzjdje\": \"\",             \"dzydje\": \"\",             \"dzjdje\": \"\",             \"dpydje\": \"\",             \"dpjdje\": \"\",             \"yjtz\": \"\",             \"lxkp\": \"\",             \"cphb1\": \"0\",             \"dbts\": \"\",             \"khdm\": \"\",             \"zdyzd1\": \"\",             \"zdyzd2\": \"\",             \"zdyzd3\": \"\",             \"zdyzd4\": \"\",             \"zdyzd5\": \"\",             \"fjxx\": \"\",             \"wlxh\": \"\",             \"jgzt\": \"\",             \"hsdjws\": \"2\",             \"bhsdjws\": \"8\",             \"cpslws\": \"8\",             \"updatetime\": \"2024-02-18 12:06:32\",             \"dx\": \"\",             \"dxmb\": \"\",             \"dxfjxx\": \"\",             \"hgcpdm\": \"\",             \"csfs\": \"\",             \"cffs\": \"\",             \"cphb_djzd\": \"\",             \"cphb_djws\": \"2\",             \"dzswjyh\": \"\",             \"dzswjmm\": \"\",             \"dzswjyh_jx\": \"\",             \"dzswjmm_jx\": \"\",             \"realqysh\": \"\",             \"xtfw\": \"1\",             \"fj_dzswj_yh\": \"\",             \"fj_dzswj_mm\": \"\",             \"jxfj_dzswj_yh\": \"\",             \"jxfj_dzswj_mm\": \"\",             \"fobcf\": \"\",             \"zdhc\": \"1\",             \"hpzt\": \"0\",             \"khsj\": \"\",             \"yjfs\": \"\",             \"issendsms\": \"\",             \"redirect_url\": \"\",             \"kpcscs\": \"10\",             \"rzgk\": \"\",             \"hdwz_login\": \"\",             \"hdfs_login\": \"\",             \"hdcs_login\": \"\",             \"sjgx_login\": \"\",             \"hdsq\": \"\",             \"hdsq_login\": \"\",             \"yjmbly\": \"\",             \"yjmbbt\": \"\",             \"yjfjmc\": \"\",             \"yjsmtp\": \"\",             \"sfxsxfzh\": \"\",             \"sfxsgfzh\": \"\",             \"hsbz\": \"\",             \"pxfs\": \"\",             \"isshare\": \"\",             \"online\": \"不在线\",             \"lxsx\": \"\",             \"kpjh\": \"\",             \"dqrq\": \"\",             \"dzfp\": {},             \"ptfp\": {},             \"zyfp\": {},             \"zydz\": {},             \"qdzp\": \"{}\",             \"qdpp\": \"{}\",             \"fplx\": \"\",             \"scjzrq\": \"\",             \"zgswjg\": \"\",             \"FlbmVer\": \"\",             \"LockedDate\": \"\",             \"TaxOver\": \"\"         }     ],     \"code\": \"001\",     \"Result\": \"1\",     \"Message\": \"SUCESS\" }",
+      "messageData": [
+        {
+          "id": "07ad9fbb-2e16-405d-966c-577fa8a23faa",
+          "name": "nsrsmc",
+          "describe": "企业的名称",
+          "leave": 1
+        },
+        {
+          "id": "ab2e4a4e-65a1-47f1-bc7e-8c543d8e4603",
+          "name": "nsrsbh",
+          "describe": "企业的税号",
+          "leave": 1
+        },
+        {
+          "id": "2d784b05-12ea-431f-9159-5d1af384af42",
+          "name": "zdbh",
+          "describe": "终端的编号",
+          "leave": 1
+        },
+        {
+          "id": "a603c36a-e3f9-4b1b-9e22-ffb21eb7af90",
+          "name": "zdlx",
+          "describe": "终端的类型0: 未知类型2: 税控盘4: 金税盘6: 税务 UKey，8全电发票，01托管百旺，02托管ukey（全电发票可以直接在平台上增加发票种类，也可以单独一个终端类型）",
+          "leave": 1
+        },
+        {
+          "id": "4f167206-aae3-49af-a13c-04d3bf6a2121",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1
+        },
+        {
+          "id": "f4d264ed-8a1c-49b5-8062-e38516173aee",
+          "name": "kpr",
+          "describe": "开票人",
+          "leave": 1
+        },
+        {
+          "id": "c4c102ee-190a-43dc-88a6-c30209d4e4c2",
+          "name": "fhr",
+          "describe": "复核人",
+          "leave": 1
+        },
+        {
+          "id": "daa366f1-3b69-49d7-80e8-298deeab53c5",
+          "name": "skr",
+          "describe": "收款人",
+          "leave": 1
+        },
+        {
+          "id": "aa8bc086-613a-4a42-b0b5-4dc27079c13b",
+          "name": "ssdq",
+          "describe": "所在地区名称",
+          "leave": 1
+        },
+        {
+          "id": "ebdb8583-53b5-47e8-8d9c-b0179401c201",
+          "name": "dqdm",
+          "describe": "所在地区代码",
+          "leave": 1
+        },
+        {
+          "id": "08020cf3-8a5a-4a3f-9bf0-bf4600eae75f",
+          "name": "dzdh",
+          "describe": "地址电话",
+          "leave": 1
+        },
+        {
+          "id": "34937c84-40fa-4a12-9933-19cf1d923011",
+          "name": "yhzh",
+          "describe": "银行账号",
+          "leave": 1
+        },
+        {
+          "id": "e8046169-e3e7-40b7-b14f-28b910f6963f",
+          "name": "deviceid",
+          "describe": "机柜ID",
+          "leave": 1
+        },
+        {
+          "id": "a1b3fcce-1b0e-4ccc-8e19-aad665699791",
+          "name": "online",
+          "describe": "在线状态",
+          "leave": 1
+        },
+        {
+          "id": "f4aee25c-178c-445e-a9e4-d0cc910a19bc",
+          "name": "lxsx",
+          "describe": "离线时限",
+          "leave": 1
+        },
+        {
+          "id": "8461cc1e-68d2-4f7b-bddb-2be9f7d91508",
+          "name": "kpjh",
+          "describe": "对应开票机号",
+          "leave": 1
+        },
+        {
+          "id": "70c38d3e-e29b-41be-90a1-171509658052",
+          "name": "dqrq",
+          "describe": "税盘日期",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "23f84c364b834073bec776a2ca27715f",
+    "type": "1",
+    "title": "获取终端ID",
+    "data": {
+      "sort": "8",
+      "type": [
+        1
+      ],
+      "title": "获取终端ID",
+      "path": "/NEWKP/TERM/SPINFO",
+      "parameterInstance": "qysh=REDACTED_TAXNO_IDCARD&zdbh=499012341234",
+      "responseExample": "{     \"Result\": \"1\",     \"Code\": \"000\",     \"Message\": \"成功\",     \"spid\": \"bb40ac25193e4c7aa3bbc1bf82f3dd\",     \"zdlx\": \"QDFP\" }",
+      "requestParameters": [
+        {
+          "id": "e728f283-0540-46ba-b7f0-f5117c5854e1",
+          "name": "qysh",
+          "describe": "企业的税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "2d2c5ccc-0bbb-4983-b6ee-d5a5e573c8af",
+          "name": "zdbh",
+          "describe": "终端的编号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "0550f4c9-5794-49f0-a841-b0ccf76a2962",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "8dea5349-9718-4645-8341-cacd786659dc",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "ea7c329a-3271-4759-9323-70e1ea185830",
+          "name": "Code",
+          "describe": "代码",
+          "leave": 1
+        },
+        {
+          "id": "af4cdf0d-9eae-484b-81e4-28466f15da2f",
+          "name": "Message",
+          "describe": "信息",
+          "leave": 1
+        },
+        {
+          "id": "18967808-0e45-41f0-849c-76a9618bfa8a",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1
+        },
+        {
+          "id": "22d2c91c-5c65-4f9c-9f91-a26631c306b3",
+          "name": "zdlx",
+          "describe": "终端类型",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "921cee0c56374bdda350df51a3c94fc2",
+    "type": "1",
+    "title": "按名称查税号(额外付费)1",
+    "data": {
+      "sort": "9",
+      "type": [
+        1
+      ],
+      "title": "按名称查税号(额外付费)1",
+      "path": "/NEWKP/JCZL/QYJBXXCX",
+      "requestParameters": [
+        {
+          "id": "03372cb7-71f7-46a4-9b5e-8a8af17eeb09",
+          "name": "mc",
+          "describe": "公司名称",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e9247bad-f99d-4a05-bd6d-f2c283700bbd",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{   \"Result\": \"1\",   \"Message\": \"成功\",   \"List\": [     {       \"nsrsbh\": \"91440101MA59LCK170\",       \"nsrmc\": \"广州税航信息科技有限公司\"     },     {       \"nsrsbh\": \"91440106MA9YC1RK8H\",       \"nsrmc\": \"广州税小航企业服务有限公司\"     },     {       \"nsrsbh\": \"91440101MA9XNED341\",       \"nsrmc\": \"税税佳（广州）控股有限公司\"     },     {       \"nsrsbh\": \"91440101MA9W2U777W\",       \"nsrmc\": \"广州税税佳科技服务有限公司\"     },     {       \"nsrsbh\": \"91440112MABQWQJK0M\",       \"nsrmc\": \"广州税税佳企业管理有限公司\"     },     {       \"nsrsbh\": \"91530102MABRBPQB5R\",       \"nsrmc\": \"云南税航财务管理有限公司\"     },     {       \"nsrsbh\": \"91460000MACFJTAQ17\",       \"nsrmc\": \"海南税航科技有限公司\"     },     {       \"nsrsbh\": \"91460000MACH6QLK51\",       \"nsrmc\": \"海口航税电子科技有限公司\"     },     {       \"nsrsbh\": \"REDACTED_IDCARD\",       \"nsrmc\": \"城阳区航税电脑服务中心\"     },     {       \"nsrsbh\": \"91370602MA3UGBM82W\",       \"nsrmc\": \"烟台税航企业管理有限公司\"     }   ] }",
+      "parameterInstance": "mc=",
+      "messageData": [
+        {
+          "id": "5265e71f-e3b2-45a1-b7cb-d29e997be6a5",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "37e73016-9bd9-4604-88d4-a3d965594525",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "29b6342f-f8e0-4540-8fc9-b2e5ef93a6d3",
+          "name": "KHZLList",
+          "describe": "内容",
+          "leave": 1,
+          "children": [
+            {
+              "id": "671d1c80-2bb8-47c7-83b8-e4957eb1d418",
+              "name": "nsrmc",
+              "describe": "公司名称",
+              "leave": 2
+            },
+            {
+              "id": "2874e8b5-bb9e-4744-a980-be712888ebe3",
+              "name": "nsrsbh",
+              "describe": "公司代码",
+              "leave": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "7a707909322949d4b5d985ca6f2300f0",
+    "type": "1",
+    "title": "智能编码(额外付费)",
+    "data": {
+      "sort": "11",
+      "type": [
+        1
+      ],
+      "title": "智能编码(额外付费)",
+      "path": "/NEWKP/JCZL/ZNBM",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"成功\",     \"FLBMList\": [         {             \"BM\": \"1010303010000000000\",             \"MC\": \"生奶\",             \"SLV\": \"0.09\",             \"ZZSTSGL\": \"\",                       \"BMJC\": \"畜禽产品\",                   \"LCOUNT\": \"0\"         }     ] }",
+      "parameterInstance": "cpmc=牛奶",
+      "requestParameters": [
+        {
+          "id": "969ef25d-c5a2-4272-a9f5-e9f1e1d649d9",
+          "name": "cpmc",
+          "describe": "产品名称",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e986f3ed-bf5b-46f7-a56f-88a9a58219e1",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "c477fa04-280c-4f85-9ffe-db71c276c51b",
+          "name": "ver",
+          "describe": "固定用2",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "ff833d6b-e2c9-47c9-85d8-89cb329ce46e",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "90ff9ff2-67f4-4e24-95c1-e93aa1a9daed",
+          "name": "Message",
+          "describe": "信息",
+          "leave": 1
+        },
+        {
+          "id": "db7c1f7f-9ae7-4cdb-aa74-4199821cbead",
+          "name": "FLBMList",
+          "describe": "分类编码明细",
+          "leave": 1,
+          "children": [
+            {
+              "id": "259ada90-da8b-4832-a732-5fd4c19f8489",
+              "name": "BM",
+              "describe": "税收分类编码",
+              "leave": 2
+            },
+            {
+              "id": "7d639797-8c24-4091-a80a-dd56a1b1ff1c",
+              "name": "MC",
+              "describe": "产品名称",
+              "leave": 2
+            },
+            {
+              "id": "68c8385b-8af9-4a6d-9c81-ba4aa12d3079",
+              "name": "SLV",
+              "describe": "税率",
+              "leave": 2
+            },
+            {
+              "id": "8e234209-d3a7-44c3-95a7-decac393e94c",
+              "name": "BMJC",
+              "describe": "产品简称",
+              "leave": 2
+            },
+            {
+              "id": "a5746f73-1779-4d6f-a84e-faac763c00f5",
+              "name": "ZZSTSGL",
+              "describe": "税收优惠类型",
+              "leave": 2
+            },
+            {
+              "id": "fae5939e-cb02-4142-b068-720bc3eb07e1",
+              "name": "matchedDegree",
+              "describe": "匹配度",
+              "leave": 2
+            }
+          ],
+          "zflx": "list"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f116479a342f424bba55db859ec6292a",
+    "type": "1",
+    "title": "电商回传(注意，不含淘系）",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "16",
+      "title": "电商回传(注意，不含淘系）",
+      "path": "/NEWKP/DSKP/ERPHX",
+      "requestParameters": [
+        {
+          "id": "e4abd945-12c0-4fe7-ac11-e1bd3e6686ee",
+          "name": "ptlx",
+          "describe": "平台类型",
+          "leave": 1
+        },
+        {
+          "id": "cd50d827-85e3-40dc-b89b-eba6833cb09c",
+          "name": "ddh",
+          "describe": "订单号",
+          "leave": 1
+        },
+        {
+          "id": "3069d347-9fcd-458d-ac61-d5798cc0df99",
+          "name": "dpid",
+          "describe": "店铺id",
+          "leave": 1
+        },
+        {
+          "id": "48474dd7-eeda-4e7e-95e8-e131042714c6",
+          "name": "fphm",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "49baeebe-ca5f-43e3-a8a3-077a6e8f3349",
+          "name": "kprq",
+          "describe": "开票日期",
+          "leave": 1
+        },
+        {
+          "id": "cd75542a-0445-48e4-b75d-606a52523a09",
+          "name": "hjje",
+          "describe": "不含税金额",
+          "leave": 1
+        },
+        {
+          "id": "78081ddb-f010-4738-81b8-b678c94f92cd",
+          "name": "hjse",
+          "describe": "税额",
+          "leave": 1
+        },
+        {
+          "id": "4f1c3bc6-2322-43e4-9717-8b6b3be61d3e",
+          "name": "pdfurl",
+          "describe": "pdf下载网址",
+          "leave": 1
+        },
+        {
+          "id": "9b6036d9-6571-4daf-9808-059d044c8e14",
+          "name": "xmlurl",
+          "describe": "xml下载网址",
+          "leave": 1
+        },
+        {
+          "id": "724dccdb-66cf-42c3-a4f8-2cfc86212705",
+          "name": "mx",
+          "describe": "明细",
+          "leave": 1,
+          "zflx": "list",
+          "children": [
+            {
+              "id": "6add51d4-540a-470e-b4d8-d3451d1229d6",
+              "name": "cpmc",
+              "describe": "产品名称",
+              "leave": 2
+            },
+            {
+              "id": "c203b524-e341-43cf-bc44-0a52d25092d5",
+              "name": "cpxh",
+              "describe": "产品型号",
+              "leave": 2
+            },
+            {
+              "id": "1d21253c-973e-4984-a24b-5c97f2b12dc7",
+              "name": "cpsl",
+              "describe": "数量",
+              "leave": 2
+            },
+            {
+              "id": "7b21e117-f16a-46e7-bf9d-970063568c1b",
+              "name": "bhsje",
+              "describe": "不含税金额",
+              "leave": 2
+            },
+            {
+              "id": "a72d7346-36ba-4fe7-8dac-2624c88cbdc5",
+              "name": "se",
+              "describe": "税额",
+              "leave": 2
+            },
+            {
+              "id": "73003622-9681-4f8b-8850-2ba12ee09051",
+              "name": "sl",
+              "describe": "税率",
+              "leave": 2
+            },
+            {
+              "id": "bf2df4e6-9a35-4382-a3b8-a565cdd19ca0",
+              "name": "flbm",
+              "describe": "分类编码",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "db148d5b-1476-4a73-b120-bfec73f0c5ea",
+          "name": "fpzl",
+          "describe": "发票种类",
+          "leave": 1
+        },
+        {
+          "id": "65aa35f4-dda2-42bd-86fc-d1985a6ce2ef",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1
+        },
+        {
+          "id": "d0bed7bc-1099-4d5f-b8eb-e13d3418d3d8",
+          "name": "qymc",
+          "describe": "企业名称",
+          "leave": 1
+        },
+        {
+          "id": "0f180dca-48c2-4801-ade9-b1d6c021bd7c",
+          "name": "khsh",
+          "describe": "客户税号",
+          "leave": 1
+        },
+        {
+          "id": "ec61a63e-daa5-41a7-88f3-23bcd09b8c73",
+          "name": "khmc",
+          "describe": "客户名称",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "2d757098e0f348eaa28d660d1f03abda",
+    "type": "1",
+    "title": "企业税务信息查询",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "17",
+      "title": "企业税务信息查询",
+      "path": "/NEWKP/term/JBXX",
+      "requestParameters": [
+        {
+          "id": "38c4296a-9062-4b75-b139-fe93549f1383",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1
+        },
+        {
+          "id": "07d2670d-256a-46a1-b191-c93bec5093eb",
+          "name": "token",
+          "describe": "token",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "f07886e6-a012-4e01-a9ac-fff8c3fe29fb",
+          "name": "JBXX",
+          "describe": "基本信息",
+          "leave": 1,
+          "children": [
+            {
+              "id": "3f12ec17-cd19-47d1-b8bd-758783bece8b",
+              "name": "nsrsbh‌",
+              "describe": "纳税人识别号",
+              "leave": 2
+            },
+            {
+              "id": "ebe47d72-0972-4c02-a56c-a19bd2051857",
+              "name": "nsrmc",
+              "describe": "纳税人名称",
+              "leave": 2
+            },
+            {
+              "id": "e2a2c2e6-dd69-4a1b-b929-05e06432b0e0",
+              "name": "tyshxydm‌",
+              "describe": "统一社会信用代码",
+              "leave": 2
+            },
+            {
+              "id": "be0e4184-033a-44f1-9dfb-f2fd3fb2b0b6",
+              "name": "nsrxydj‌",
+              "describe": "纳税人信用等级",
+              "leave": 2
+            },
+            {
+              "id": "5d8018bc-74a6-4dbd-9434-e665310c9f78",
+              "name": "kjzdzzDm",
+              "describe": "会计制度代码",
+              "leave": 2
+            },
+            {
+              "id": "00de5239-d625-4e70-9e06-01738bb03754",
+              "name": "kjzdzzmc",
+              "describe": "会计制度名称",
+              "leave": 2
+            },
+            {
+              "id": "457441b1-24bb-4260-a17c-ef76695a768a",
+              "name": "nsrzg",
+              "describe": "纳税人资格",
+              "leave": 2
+            },
+            {
+              "id": "0188ead6-fe09-42fe-929e-a55ae9c36127",
+              "name": "nsrzgmc",
+              "describe": "纳税人资格名称",
+              "leave": 2
+            },
+            {
+              "id": "557ad050-9b04-4a3a-8eb9-0fe9b8854c83",
+              "name": "sfckqy‌",
+              "describe": "是否出口企业",
+              "leave": 2
+            },
+            {
+              "id": "945a5112-3c87-4f31-af5e-b70802ee5718",
+              "name": "zgswjDm",
+              "describe": "主管税务机关代码",
+              "leave": 2
+            },
+            {
+              "id": "ec66a40d-bd03-4cf0-90eb-7376be5d2961",
+              "name": "zgswjmc‌",
+              "describe": "主管税务机关名称",
+              "leave": 2
+            },
+            {
+              "id": "db626a78-94fd-4e60-80d8-88bd8e9269f3",
+              "name": "loginUserName",
+              "describe": "登录用户名",
+              "leave": 2
+            },
+            {
+              "id": "f27cd7c2-87ae-4186-91f4-3a6b5cb932c1",
+              "name": "loginUserIdentity‌",
+              "describe": "登录用户身份",
+              "leave": 2
+            },
+            {
+              "id": "4a0f752c-4e3d-46e8-ab9b-8b987e1b0c7b",
+              "name": "lastLoginTime",
+              "describe": "最后登录时间",
+              "leave": 2
+            },
+            {
+              "id": "fb9e74e3-5eac-4b69-9207-39834f515729",
+              "name": "shxydm",
+              "describe": "社会信用代码",
+              "leave": 2
+            },
+            {
+              "id": "6727d594-00c3-4c8d-b787-9bc8f2e77e8d",
+              "name": "nsrztDm",
+              "describe": "纳税人状态代码",
+              "leave": 2
+            },
+            {
+              "id": "e2298e93-9cc7-4025-b5b1-346572d8c643",
+              "name": "nsrzt‌",
+              "describe": "纳税人状态",
+              "leave": 2
+            },
+            {
+              "id": "4ff98f48-7b80-4e63-bd00-31f9d9d7f790",
+              "name": "swdjrq‌",
+              "describe": "税务登记日期",
+              "leave": 2
+            },
+            {
+              "id": "66248038-0856-4ff9-9722-47e515a550b8",
+              "name": "djzclxDm",
+              "describe": "登记注册类型代码",
+              "leave": 2
+            },
+            {
+              "id": "0f50bde9-a5fa-48f3-8b25-a8f6daf65aa4",
+              "name": "djzclx",
+              "describe": "登记注册类型",
+              "leave": 2
+            },
+            {
+              "id": "025116c6-555e-464d-94f5-7a159e973331",
+              "name": "zzjgDm",
+              "describe": "组织机构代码",
+              "leave": 2
+            },
+            {
+              "id": "820d2abe-30d0-4e75-9e8b-79671e5de5ec",
+              "name": "hyDm‌",
+              "describe": "行业代码",
+              "leave": 2
+            },
+            {
+              "id": "2f9bd66a-7d25-496a-90a7-41d94ca97bca",
+              "name": "hydl‌",
+              "describe": "行业大类",
+              "leave": 2
+            },
+            {
+              "id": "a9352d87-f722-4ecc-a526-2e833be5a883",
+              "name": "zhymxhy",
+              "describe": "主营业务行业",
+              "leave": 2
+            },
+            {
+              "id": "6a300cf5-308d-47b7-be4a-48cd8096e96a",
+              "name": "nsxypddj‌",
+              "describe": "纳税人信用评价等级",
+              "leave": 2
+            },
+            {
+              "id": "eacecab8-2e12-4126-943f-89590b957cd0",
+              "name": "pdnd‌",
+              "describe": "评价年度",
+              "leave": 2
+            },
+            {
+              "id": "40c2d944-6bb1-4668-9858-ae237fa9f659",
+              "name": "kyslrq‌",
+              "describe": "开业日期",
+              "leave": 2
+            },
+            {
+              "id": "b801324f-5be9-4068-b783-5a72ae0a5ef9",
+              "name": "zcxs‌",
+              "describe": "注册地址",
+              "leave": 2
+            },
+            {
+              "id": "0ed5b920-b20f-4a0d-93fb-37151ca139bf",
+              "name": "zzsqylxDm",
+              "describe": "组织所属区域类型代码",
+              "leave": 2
+            },
+            {
+              "id": "4f808911-1861-412c-bb83-8a5f7b5f3886",
+              "name": "zzsqylx‌",
+              "describe": "组织所属区域类型",
+              "leave": 2
+            },
+            {
+              "id": "4542b2c5-63f2-4269-9a36-edc034935c5b",
+              "name": "qygmDm",
+              "describe": "企业规模代码",
+              "leave": 2
+            },
+            {
+              "id": "d44af702-984c-4d04-ac1b-6c52c7e8ad10",
+              "name": "qygm",
+              "describe": "企业规模",
+              "leave": 2
+            },
+            {
+              "id": "46aa9189-52ff-41fb-9892-9352f3fb876e",
+              "name": "sfcktsqy‌",
+              "describe": "是否出口退税企业",
+              "leave": 2
+            },
+            {
+              "id": "d9a3f8cc-5ca3-4030-8bae-9bd2fee0ffb5",
+              "name": "sffdqybnsr‌",
+              "describe": "是否非独立核算纳税人",
+              "leave": 2
+            },
+            {
+              "id": "d70b67cc-66ed-4f30-ae7e-0705c1ece6ea",
+              "name": "sfqhjt",
+              "describe": "是否欠税",
+              "leave": 2
+            },
+            {
+              "id": "8a4ecb1d-fb47-4757-acbb-49110a810a08",
+              "name": "sffylzz",
+              "describe": "是否非营利组织",
+              "leave": 2
+            },
+            {
+              "id": "5bd7bd7c-6883-4945-ab59-10fb2e46a321",
+              "name": "kjzdzz",
+              "describe": "会计制度",
+              "leave": 2
+            },
+            {
+              "id": "8639ca36-4269-448e-911d-8f9421f3928e",
+              "name": "hsrj",
+              "describe": "核算日期",
+              "leave": 2
+            },
+            {
+              "id": "b8c72228-2de2-4849-967c-7ff0a0f99f86",
+              "name": "yhzh‌",
+              "describe": "银行账号",
+              "leave": 2
+            },
+            {
+              "id": "d66c134e-3541-4c8a-9b6b-8be51f12d96f",
+              "name": "zgswjMc‌",
+              "describe": "主管税务机关名称",
+              "leave": 2
+            },
+            {
+              "id": "eb6bcb55-5018-426b-bc3e-85a6a69c967e",
+              "name": "ssglyDm",
+              "describe": "所属管理区域代码",
+              "leave": 2
+            },
+            {
+              "id": "084228e9-8d1b-4850-b52f-0decdbf86284",
+              "name": "ssglyXm",
+              "describe": "所属管理区域名称",
+              "leave": 2
+            },
+            {
+              "id": "ebc9a170-bd1b-435a-96e8-61d7dae8fb57",
+              "name": "zgswskfjDm",
+              "describe": "主管税务机关所代码",
+              "leave": 2
+            },
+            {
+              "id": "1b77c33d-cc10-4ba1-bc64-b191682e67a5",
+              "name": "zgswskfjMc‌",
+              "describe": "主管税务机关所名称",
+              "leave": 2
+            },
+            {
+              "id": "c3941b8d-604b-4f31-8256-95cd980e752c",
+              "name": "qybz",
+              "describe": "企业性质",
+              "leave": 2
+            },
+            {
+              "id": "c98d1b2f-d0c8-4ac7-b195-75cdbe7d857e",
+              "name": "kqyccsdjztbz‌",
+              "describe": "是否跨区域经营登记状态标志",
+              "leave": 2
+            },
+            {
+              "id": "898900a9-2870-40f8-9429-a74ba4850bf0",
+              "name": "sfshow‌",
+              "describe": "是否显示",
+              "leave": 2
+            },
+            {
+              "id": "57c7ff8b-fcc6-490a-85f8-8589b76878dd",
+              "name": "zcdz",
+              "describe": "注册地址",
+              "leave": 2
+            },
+            {
+              "id": "1be4656c-f743-4be5-8222-fb16aef8cc84",
+              "name": "zcdlxdh‌",
+              "describe": "注册地联系电话",
+              "leave": 2
+            },
+            {
+              "id": "e969b688-1ce5-494c-a9f3-732b900b74a3",
+              "name": "zcdyzbm‌",
+              "describe": "注册地邮政编码",
+              "leave": 2
+            },
+            {
+              "id": "7e6aa765-2e40-4ed8-affb-1e2f153e534d",
+              "name": "scjydz‌",
+              "describe": "生产经营地址",
+              "leave": 2
+            },
+            {
+              "id": "0a4c9836-dee8-4c3f-a750-02edee6624eb",
+              "name": "scjydlxdh",
+              "describe": "生产经营地联系电话",
+              "leave": 2
+            },
+            {
+              "id": "f224a4b6-d251-46ed-a86f-75571e828f68",
+              "name": "scjydyzbm",
+              "describe": "生产经营地邮政编码",
+              "leave": 2
+            },
+            {
+              "id": "1071a367-0383-412f-98c4-1f8d079ab6b6",
+              "name": "zczb‌",
+              "describe": "注册资本",
+              "leave": 2
+            },
+            {
+              "id": "801c9c4d-5b6b-497f-9618-97fc3c27d1bf",
+              "name": "tzze‌",
+              "describe": "投资总额",
+              "leave": 2
+            },
+            {
+              "id": "028e93ca-133f-4595-a95e-2d251e3b7c6f",
+              "name": "hsfsDm",
+              "describe": "核算方式代码",
+              "leave": 2
+            },
+            {
+              "id": "5a69a5b6-b93d-4011-a2f7-d58ce98e5237",
+              "name": "hsfs",
+              "describe": "核算方式",
+              "leave": 2
+            },
+            {
+              "id": "7fbf011a-e6c6-4c3a-835b-15c5d6b53829",
+              "name": "cyrs‌",
+              "describe": "从业人数",
+              "leave": 2
+            },
+            {
+              "id": "99369d4c-5a7d-46bc-a204-85de50ed9ef8",
+              "name": "wjcyrs",
+              "describe": "外籍从业人数",
+              "leave": 2
+            },
+            {
+              "id": "74e20555-2ec9-4b8f-9b1e-0c1e610d712c",
+              "name": "hhrs",
+              "describe": "人数",
+              "leave": 2
+            },
+            {
+              "id": "eab00302-860d-4ce3-8a82-176f8d8ec3a0",
+              "name": "ggrs",
+              "describe": "人数",
+              "leave": 2
+            },
+            {
+              "id": "9b7727f3-6e27-4772-a9c3-ba2a53fc6b7c",
+              "name": "gdgrs",
+              "describe": "人数",
+              "leave": 2
+            },
+            {
+              "id": "c6c08b3c-3bd7-4106-82b1-71267fdeed4c",
+              "name": "jyfw‌",
+              "describe": "经营范围",
+              "leave": 2
+            },
+            {
+              "id": "13ba43c1-5516-4356-9bd4-c91de0324058",
+              "name": "hbszDm",
+              "describe": "货币种类代码",
+              "leave": 2
+            },
+            {
+              "id": "73139f5c-00a0-4ef2-b3a7-a5ba68529048",
+              "name": "hbszMc‌",
+              "describe": "货币种类名称",
+              "leave": 2
+            },
+            {
+              "id": "064778e6-ffc0-4a6d-a62a-8ac73e72007b",
+              "name": "fddbrxm",
+              "describe": "法定代表人姓名",
+              "leave": 2
+            },
+            {
+              "id": "d1a82944-f7f7-491f-8a78-fe01a6534226",
+              "name": "fddbrsfzjlxDm‌",
+              "describe": "法定代表人身份证件类型代码",
+              "leave": 2
+            },
+            {
+              "id": "fd561a09-8a8a-4f91-81e2-93aa8e617f73",
+              "name": "fddbrsfzjlx‌",
+              "describe": "法定代表人身份证件类型",
+              "leave": 2
+            },
+            {
+              "id": "4ae54c50-f50f-4c7d-849a-340e0545ee57",
+              "name": "fddbrsfzjhm‌",
+              "describe": "法定代表人身份证件号码",
+              "leave": 2
+            },
+            {
+              "id": "e744ce27-72c5-45f7-a9e9-c6d1e3e69e04",
+              "name": "fddbrgddh‌",
+              "describe": "法定代表人固定电话",
+              "leave": 2
+            },
+            {
+              "id": "eb7e8abd-5ea1-448e-8870-b77ba0f8ee7d",
+              "name": "fddbryddh‌",
+              "describe": "法定代表人移动电话",
+              "leave": 2
+            },
+            {
+              "id": "a88fa6c1-3b59-4333-9c2c-d08920208ed4",
+              "name": "fddbrdzxx‌",
+              "describe": "法定代表人电子邮箱",
+              "leave": 2
+            },
+            {
+              "id": "9c4f5db3-53ad-44a5-a34d-95ff72857e5d",
+              "name": "cwfzrxm‌",
+              "describe": "财务负责人姓名",
+              "leave": 2
+            },
+            {
+              "id": "05d14886-2e55-4d78-86f5-45165ad8d176",
+              "name": "cwfzrsfzjzlDm‌",
+              "describe": "财务负责人身份证件类型代码",
+              "leave": 2
+            },
+            {
+              "id": "dbe14f28-ca38-4211-beae-52bbc15ed016",
+              "name": "cwfzrsfzjzl‌",
+              "describe": "财务负责人身份证件类型",
+              "leave": 2
+            },
+            {
+              "id": "8ae15f96-41b5-4bee-9f55-f03ae7a4ad1a",
+              "name": "cwfzrsfzjhm‌",
+              "describe": "财务负责人身份证件号码",
+              "leave": 2
+            },
+            {
+              "id": "446c1457-f905-448c-9226-18527af0d880",
+              "name": "cwfzrgddh‌",
+              "describe": "财务负责人固定电话",
+              "leave": 2
+            },
+            {
+              "id": "6c66ead4-b4f7-45e9-9125-aa925d570c5a",
+              "name": "cwfzryddh‌",
+              "describe": "财务负责人移动电话",
+              "leave": 2
+            },
+            {
+              "id": "aae22019-e610-453b-b537-89cd6e5d5be6",
+              "name": "cwfzrdzxx‌",
+              "describe": "财务负责人电子邮箱",
+              "leave": 2
+            },
+            {
+              "id": "0e0cfbe5-a638-48f9-8148-e3c8724803cc",
+              "name": "bsrxm‌",
+              "describe": "办税人姓名",
+              "leave": 2
+            },
+            {
+              "id": "253ec8af-a50c-4248-9f2a-c91a68ec951c",
+              "name": "bsrsfzjzlDm‌",
+              "describe": "办税人身份证件类型代码",
+              "leave": 2
+            },
+            {
+              "id": "4d952566-3a67-4432-9ed0-6948e97e2b7f",
+              "name": "bsrsfzjzl‌",
+              "describe": "办税人身份证件类型",
+              "leave": 2
+            },
+            {
+              "id": "cba1daa5-b582-44a8-9aa8-9ad6609cb92f",
+              "name": "bsrsfzjhm‌",
+              "describe": "办税人身份证件号码",
+              "leave": 2
+            },
+            {
+              "id": "3bfb3225-79d4-446d-b8ef-cbffe24a0ca0",
+              "name": "bsrgddh‌",
+              "describe": "办税人固定电话",
+              "leave": 2
+            },
+            {
+              "id": "95b65306-224a-42e8-9ffc-10d0eda1a11e",
+              "name": "bsryddh‌",
+              "describe": "办税人移动电话",
+              "leave": 2
+            },
+            {
+              "id": "207d6ada-6a6d-4a11-9bbc-3ce126a87e68",
+              "name": "bsrdzxx‌",
+              "describe": "办税人电子邮箱",
+              "leave": 2
+            },
+            {
+              "id": "80056f89-d3b6-4eec-a8dc-07056a69cc8c",
+              "name": "flag",
+              "describe": "标志信息（flag）相关‌",
+              "leave": 2,
+              "children": [
+                {
+                  "id": "b2b271f1-d04c-4d2d-be06-f8928a707fe0",
+                  "name": "mzbqm",
+                  "describe": "标志编码",
+                  "leave": 3
+                },
+                {
+                  "id": "15ada0e1-bf75-47fd-9908-dac4636344b3",
+                  "name": "bqsqq",
+                  "describe": "标志申请日期",
+                  "leave": 3
+                },
+                {
+                  "id": "3333bd9a-3896-410f-be4d-88ba6b54bcc3",
+                  "name": "bqsqz‌",
+                  "describe": "标志申请终止日期",
+                  "leave": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8b61c280-0e89-4e9c-9cb0-610057ac6cd4",
+          "name": "GLQY",
+          "describe": "关联企业（GLQY）相关‌",
+          "leave": 1,
+          "children": [
+            {
+              "id": "299e828d-38fa-4ae5-b9a6-40b6659fb098",
+              "name": "nsrsbh",
+              "describe": "纳税人识别号",
+              "leave": 2
+            },
+            {
+              "id": "789bebfa-bde1-41da-9828-c34f9eadb8ae",
+              "name": "nsrmc",
+              "describe": "纳税人名称",
+              "leave": 2
+            },
+            {
+              "id": "40e26c6a-f639-4d99-badd-62400083f692",
+              "name": "zgswjDm",
+              "describe": "主管税务机关代码",
+              "leave": 2
+            },
+            {
+              "id": "d10d71db-66aa-4438-955b-38d669743b91",
+              "name": "zgswjMc",
+              "describe": "主管税务机关名称",
+              "leave": 2
+            },
+            {
+              "id": "8f2b085e-e4c6-4929-94ad-7c5ed28d944b",
+              "name": "nsrztDm",
+              "describe": "纳税人状态代码",
+              "leave": 2
+            },
+            {
+              "id": "5149a5d9-e5b7-4c02-abad-b01edd276290",
+              "name": "nsrztMc",
+              "describe": "纳税人状态名称",
+              "leave": 2
+            },
+            {
+              "id": "a69d5a93-942e-4004-93f6-dd22274d7618",
+              "name": "djrq",
+              "describe": "登记日期",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "1c0b8292-bedd-4441-8cb8-c5bb2922a986",
+          "name": "TZXX",
+          "describe": "投资信息（TZXX）相关‌",
+          "leave": 1,
+          "children": [
+            {
+              "id": "22134cba-ca5a-4f8b-b3a4-d2913fbc8447",
+              "name": "tzfxx‌",
+              "describe": "投资方信息",
+              "leave": 2
+            },
+            {
+              "id": "7b85f298-0d89-4c14-8cd2-7ba135b79baa",
+              "name": "tzfhhhrmc",
+              "describe": "投资方或合伙人名称",
+              "leave": 2
+            },
+            {
+              "id": "e699943d-a5f8-45b6-b365-825a10471cc6",
+              "name": "tzfjjxzDm",
+              "describe": "投资方经济性质代码",
+              "leave": 2
+            },
+            {
+              "id": "7abd83be-38b5-4ddf-91dd-779fe0013076",
+              "name": "tzfjjxz",
+              "describe": "投资方经济性质",
+              "leave": 2
+            },
+            {
+              "id": "77f37d8b-36be-46ad-b9c4-bd022676096c",
+              "name": "tzzb",
+              "describe": "投资资本",
+              "leave": 2
+            },
+            {
+              "id": "cd8d13aa-135a-4073-bef3-419533c2dfa9",
+              "name": "tzbl",
+              "describe": "投资比例",
+              "leave": 2
+            },
+            {
+              "id": "5420eda1-08c5-45fd-8c0b-4c316d5476c9",
+              "name": "tzfhhhrzjzlDm‌",
+              "describe": "投资方或合伙人证件种类代码",
+              "leave": 2
+            },
+            {
+              "id": "3e0fa2fa-fca2-4556-a52a-edcf9466fd67",
+              "name": "tzfhhhrzjzl‌",
+              "describe": "投资方或合伙人证件种类",
+              "leave": 2
+            },
+            {
+              "id": "8e6aa6d7-dc67-4962-a4ff-eaaa083f46fa",
+              "name": "tzfhhhrzjhm",
+              "describe": "投资方或合伙人证件号码",
+              "leave": 2
+            },
+            {
+              "id": "cf598d2c-33e2-449b-8a92-7f64a379344b",
+              "name": "gjhdqszDm",
+              "describe": "国家或地区代码",
+              "leave": 2
+            },
+            {
+              "id": "dd778b5c-f52c-4430-a774-3db892d9fe95",
+              "name": "gjhdqsz‌",
+              "describe": "国家或地区",
+              "leave": 2
+            },
+            {
+              "id": "4b5e4c2c-5bab-49b6-a78c-7320c44ed5dd",
+              "name": "dz",
+              "describe": "地址",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "05ee5a9d-43c1-4d7f-9a76-782941f27a8c",
+          "name": "SFRDXX",
+          "describe": "税（费）种认定信息（SFRDXX）相关‌",
+          "leave": 1,
+          "children": [
+            {
+              "id": "dd151153-4785-4831-9574-aafb21bb1879",
+              "name": "zsxmDm‌",
+              "describe": "征收项目代码",
+              "leave": 2
+            },
+            {
+              "id": "c875fb2a-0d44-408d-a293-a6ad7aa903f3",
+              "name": "zsxmMc",
+              "describe": "征收项目名称",
+              "leave": 2
+            },
+            {
+              "id": "0e7223f8-9650-4625-9ad4-bab0838a48b0",
+              "name": "zspmDm",
+              "describe": "征收品目代码",
+              "leave": 2
+            },
+            {
+              "id": "1c4aeab0-6db2-4e91-a6b4-e00a93aa9151",
+              "name": "zspmMc‌",
+              "describe": "征收品目名称",
+              "leave": 2
+            },
+            {
+              "id": "1774c943-a8b5-4ff5-a483-f3d072cf0cb9",
+              "name": "zszmDm",
+              "describe": "征收子目代码",
+              "leave": 2
+            },
+            {
+              "id": "219eb8c3-317c-4dc9-916e-4dfe24d467b4",
+              "name": "zszmMc",
+              "describe": "征收子目名称",
+              "leave": 2
+            },
+            {
+              "id": "ce914e7c-eca6-4a92-ae4d-eee82e8c6a16",
+              "name": "nsqxDm",
+              "describe": "纳税期限代码",
+              "leave": 2
+            },
+            {
+              "id": "cea16f94-4135-4a46-8e32-fede878cd192",
+              "name": "nsqx‌",
+              "describe": "纳税期限",
+              "leave": 2
+            },
+            {
+              "id": "609b0a51-1f2e-4615-9970-3c96a0400efe",
+              "name": "sbqxDm",
+              "describe": "申报期限代码",
+              "leave": 2
+            },
+            {
+              "id": "8eb57f21-617d-432c-97e2-78689bf7aeba",
+              "name": "sbqx",
+              "describe": "申报期限",
+              "leave": 2
+            },
+            {
+              "id": "82d6ed5f-6562-42a0-97a1-c605c84b8dea",
+              "name": "zslNum‌",
+              "describe": "征收率（数值）",
+              "leave": 2
+            },
+            {
+              "id": "187d4e18-ded7-4228-9a3a-4955e87f434c",
+              "name": "zsl‌",
+              "describe": "征收率",
+              "leave": 2
+            },
+            {
+              "id": "8468a6b5-888b-4d75-9a88-caae35c0616e",
+              "name": "slhdwse‌",
+              "describe": "税率或单位税额",
+              "leave": 2
+            },
+            {
+              "id": "8d2735bd-a38b-4e22-ad88-358675110380",
+              "name": "zfsbz",
+              "describe": "主附税标志",
+              "leave": 2
+            },
+            {
+              "id": "e97681f8-9cf9-435f-a506-1799a863a2ac",
+              "name": "zsdlfsDm",
+              "describe": "征收代理方式代码",
+              "leave": 2
+            },
+            {
+              "id": "838161ec-e87f-4984-adbb-26d3e22e310c",
+              "name": "zsdlfs‌",
+              "describe": "征收代理方式",
+              "leave": 2
+            },
+            {
+              "id": "5ce63af6-80b5-47ac-9907-0f349be142cc",
+              "name": "hymc‌",
+              "describe": "行业名称",
+              "leave": 2
+            },
+            {
+              "id": "dd2d3fa4-a64e-474b-82a5-46d8922bab3d",
+              "name": "jkqxDm",
+              "describe": "缴款期限代码",
+              "leave": 2
+            },
+            {
+              "id": "cd05fe22-2d66-4364-9f5a-89c219afd12d",
+              "name": "jkqx",
+              "describe": "缴款期限",
+              "leave": 2
+            },
+            {
+              "id": "5f48c5c9-f632-490e-8759-075485e60480",
+              "name": "rdyxqq‌",
+              "describe": "认定有效期起",
+              "leave": 2
+            },
+            {
+              "id": "7811a183-2a93-4ac6-a873-eae12c84bb2b",
+              "name": "rdyxqz‌",
+              "describe": "认定有效期止",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "fef872b3-2cc3-4174-9830-c8e71c02bc42",
+          "name": "ZGXX",
+          "describe": "资格信息（ZGXX）相关‌",
+          "leave": 1,
+          "children": [
+            {
+              "id": "e92c9350-a145-446d-baec-acf46122b930",
+              "name": "nsrzglxDm",
+              "describe": "纳税人资格类型代码",
+              "leave": 2
+            },
+            {
+              "id": "bb1d00f8-8472-496c-b807-57357772bfca",
+              "name": "nsrzglx",
+              "describe": "纳税人资格类型",
+              "leave": 2
+            },
+            {
+              "id": "521c8720-31e4-4a85-b72e-54355de65ba3",
+              "name": "yxqq",
+              "describe": "有效期起",
+              "leave": 2
+            },
+            {
+              "id": "78e512fe-5fd6-4720-9bd0-f03dc395bf15",
+              "name": "yxqz",
+              "describe": "有效期止",
+              "leave": 2
+            },
+            {
+              "id": "fb246ed2-1ab5-476b-b8c9-46d78f058be4",
+              "name": "zfbz",
+              "describe": "作废标志",
+              "leave": 2
+            },
+            {
+              "id": "bf0962e2-bf2f-4747-b0aa-7d90eec92bdd",
+              "name": "sjzzrq",
+              "describe": "实际终止日期",
+              "leave": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "6e2c2661b9504d088ad0af249bb4e426",
+    "type": "1",
+    "title": "文件临时存储",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "18",
+      "title": "文件临时存储",
+      "path": "/NEWKP/OTHER/SetOssData",
+      "requestParameters": [
+        {
+          "id": "fd928cf8-7eae-4dd2-b86f-ef34784013b1",
+          "name": "key",
+          "describe": "命名",
+          "leave": 1
+        },
+        {
+          "id": "3df4450e-0cee-4a72-87eb-661d5469dcae",
+          "name": "data",
+          "describe": "文件内容进行base64",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf772c4fa702438d992e4414e2e0090e",
+    "type": "1",
+    "title": "获取企业性质",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "19",
+      "title": "获取企业性质",
+      "path": "/NEWKP/OTHER/QYXZ",
+      "requestParameters": [
+        {
+          "id": "8f1f2cb3-53ba-4182-90f9-8f22abc49a95",
+          "name": "dq",
+          "describe": "地区代码",
+          "leave": 1
+        },
+        {
+          "id": "f47a00ee-f00f-45d1-a87b-fa8cddd5a69f",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "20bb78c0-c368-437d-a24d-658a8c86ab82",
+          "name": "Result",
+          "describe": "地区代码",
+          "leave": 1
+        },
+        {
+          "id": "750ae202-da6c-4b0d-91c1-d11acc782486",
+          "name": "Message",
+          "describe": "异常信息",
+          "leave": 1
+        },
+        {
+          "id": "8a7264e4-721a-4f4f-8095-7b47cce3ca4c",
+          "name": "QYMC",
+          "describe": "企业名称",
+          "leave": 1
+        },
+        {
+          "id": "9c42f11c-5f63-431c-a026-13721e75b0fc",
+          "name": "YXQS",
+          "describe": "有效期起",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "2b355dc288ab450d8714760ef983b5a1",
+    "type": "1",
+    "title": "获取手机(虚拟号)短信",
+    "data": {
+      "illustrate": "",
+      "path": "/NEWKP/OTHER/NEWSMS",
+      "sort": "20",
+      "type": [
+        "1"
+      ],
+      "requestParameters": [
+        {
+          "id": "49d87dca-6f0b-44df-889b-bca5e75f75ec",
+          "name": "sjh",
+          "describe": "手机号",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "title": "获取手机(虚拟号)短信",
+      "messageData": [
+        {
+          "id": "597390a4-d1fd-4d19-bba1-3ead4f5d7351",
+          "name": "Result",
+          "describe": "结果 0不成功 1成功",
+          "leave": 1
+        },
+        {
+          "id": "202369b0-d9c2-411c-a04b-e0de47367d6b",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "72e1b6ad-d635-41e8-9a79-4858ccdf2a93",
+          "name": "YZM",
+          "describe": "验证码",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "1c7d71bbd8794f7ab53bbbd7490f9dd4",
+    "type": "1",
+    "title": "检查人员是否可以进行实名1",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "21",
+      "title": "检查人员是否可以进行实名1",
+      "path": "/NEWKP/SJGL/IdCheck",
+      "requestParameters": [
+        {
+          "id": "3d6bf26e-b6ce-4265-a291-cdb2a7e8f21e",
+          "name": "sjh",
+          "describe": "虚拟号",
+          "leave": 1
+        },
+        {
+          "id": "e55fd9ef-281b-4584-8ed2-432633ea215f",
+          "name": "zjhm",
+          "describe": "身份证号",
+          "leave": 1
+        },
+        {
+          "id": "ddabad30-5eb5-43b4-94c2-25860d880e93",
+          "name": "xm",
+          "describe": "姓名",
+          "leave": 1
+        },
+        {
+          "id": "1859c1b6-622b-4c4d-9261-04e83d7589a5",
+          "name": "appkey",
+          "describe": "key 由服务商提供",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "492b34fa-dd4a-4f96-a210-7e3a193e7d25",
+          "name": "Result",
+          "describe": "1 获取成功 0 获取失败",
+          "leave": 1
+        },
+        {
+          "id": "cdc3dbd7-8c13-4e77-b91f-7a2a490d6833",
+          "name": "Message",
+          "describe": "信息",
+          "leave": 1
+        },
+        {
+          "id": "4d1cad02-0100-486e-af2e-ea1d45d5a694",
+          "name": "overLimit",
+          "describe": "是否可以办理实名 1 不可以办理 0 可以办理实名",
+          "leave": 1
+        }
+      ],
+      "illustrate": "messgae，返回黑名单用户，请更换绑定用户（之前手机卡有欠费，得去营业厅补交费） "
+    }
+  },
+  {
+    "id": "8273f64fd76a4178b03dd6d3519a4aba",
+    "type": "1",
+    "title": "扫脸认证实名手机号2",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "22",
+      "title": "扫脸认证实名手机号2",
+      "path": "/NEWKP/SJGL/home",
+      "requestParameters": [
+        {
+          "id": "27e53ddf-63de-4821-9e45-985895d79817",
+          "name": "sjh",
+          "describe": "虚拟号",
+          "leave": 1
+        },
+        {
+          "id": "fc0fd8ba-65a5-4ce1-ab18-a04a8c58274f",
+          "name": "appkey",
+          "describe": "key 由服务商提供",
+          "leave": 1
+        }
+      ],
+      "illustrate": "触发接口后，链接跳转运营商页面"
+    }
+  },
+  {
+    "id": "05bb66358b3e4fbdbab2a1353c5a1c38",
+    "type": "1",
+    "title": "注销虚拟号",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "23",
+      "title": "注销虚拟号",
+      "path": "NEWKP/SJGL/terminateApply",
+      "requestParameters": [
+        {
+          "id": "5e1f88f4-3eca-4430-9857-11a9ef63eb9a",
+          "name": "sjh",
+          "describe": "虚拟号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "07a0abc3-7068-4bea-ad17-140ef5e56057",
+          "name": "appkey",
+          "describe": "key 由服务商提供",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "0ce99790-f9e5-4e5c-b42b-0a4769bcd475",
+          "name": "Message",
+          "describe": "结果内容",
+          "leave": 1
+        }
+      ],
+      "illustrate": "注意：虚拟号第四个月才能注销！如返回：销户申请失败，号码使用不满足3个月"
+    }
+  },
+  {
+    "id": "f59fb61578dd4695aca2445286c8d46e",
+    "type": "1",
+    "title": "查询实名状态",
+    "data": {
+      "type": [
+        "1"
+      ],
+      "sort": "24",
+      "title": "查询实名状态",
+      "path": "/NEWKP/SJGL/CertCheck",
+      "requestParameters": [
+        {
+          "id": "e5786278-c0f8-47c5-9265-21ce3c17505e",
+          "name": "sjh",
+          "describe": "虚拟手机号码",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e88d8769-51dc-4949-bb3c-0365e36a57be",
+          "name": "appkey",
+          "describe": "key 由服务商提供",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "6bd09fa3-fbc1-47fd-9b00-39e98edc0a1a",
+          "name": "Result",
+          "describe": "1代表成功，0代表不成功",
+          "leave": 1
+        }
+      ]
+    }
+  }
+]

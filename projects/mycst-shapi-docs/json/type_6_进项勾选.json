@@ -1,0 +1,3521 @@
+[
+  {
+    "id": "e8ab315eef434f07afe97783c9415c31",
+    "type": "6",
+    "title": "获取发票夹发票",
+    "data": {
+      "sort": "1",
+      "type": [
+        6
+      ],
+      "title": "获取发票夹发票",
+      "path": "/NEWKP/JXFPAPI/JXMX",
+      "parameterInstance": "token=demo_value&qysh=[企业税号]&begintime=[更新时间起]&endtime=[更新时间止]&token=",
+      "requestParameters": [
+        {
+          "id": "26447f73-6386-439b-ad9d-179af7b22363",
+          "name": "begintime",
+          "describe": "数据更新时间，必需与kprq不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "e12f4c98-d70a-4dbd-85ab-e20b9000dc1f",
+          "name": "endtime",
+          "describe": "数据更新时间，必需与kprq不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "43c2f8bf-7d7c-4b3d-a03e-4f05d44b015b",
+          "name": "kprqq",
+          "describe": "开票日期起（与begintime不能同时出现）",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "a2741d80-1d7b-4643-ac84-d378ec8692a2",
+          "name": "kprqz",
+          "describe": "开票日期止（与begintime不能同时出现）",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "882b8c46-16d7-4691-bba9-63fd97339bfe",
+          "name": "pageindex",
+          "describe": "页数，从1开始",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "0822192b-b980-4467-8c01-2793245f0e43",
+          "name": "pagesize",
+          "describe": "页条数",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "ca333cc2-c84b-4470-bc3a-5b751b418273",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "6724c4de-4ea9-4d6c-bd57-847e6c5c6e7d",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "4b232e2f-34e6-4f6e-8b1a-7e28944bdfc5",
+          "name": "fphm",
+          "describe": "发票号码",
+          "leave": 1
+        },
+        {
+          "id": "e753afdb-3a53-4671-9765-2d1ee857e487",
+          "name": "xfmc",
+          "describe": "销方名称",
+          "leave": 1
+        },
+        {
+          "id": "2017d7cf-455e-4e99-ba21-d2f1b487b041",
+          "name": "fpzl",
+          "describe": "发票种类",
+          "leave": 1
+        },
+        {
+          "id": "69cf0a4c-35b3-429b-b98b-a2e51b0fbc30",
+          "name": "khmc",
+          "describe": "客户名称",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "7d680b61-ed93-44f4-a4b6-5e68a04bce81",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "72ea935e-080a-4270-9c0c-d5b2a7feabbf",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "7dc27700-9290-403d-a973-6a96ea438d5e",
+          "name": "total",
+          "describe": "内容",
+          "leave": 1
+        },
+        {
+          "id": "1a79b6e0-1420-4561-8a9d-adbe2a8c8603",
+          "name": "rows",
+          "describe": "列表",
+          "leave": 1,
+          "children": [
+            {
+              "id": "8faabcb8-d05a-4390-8fa3-4bc53606bc22",
+              "name": "FPZL",
+              "describe": "发票种类： 004纸质专票，007纸质普票，026电子普票，028电子专票， 020数电专票，021数电普票，022数电纸质专票，023数电纸质普票",
+              "leave": 2
+            },
+            {
+              "id": "f22d90a9-289c-4ad3-80ca-ee33a25d5b4b",
+              "name": "FPHM",
+              "describe": "发票号码",
+              "leave": 2
+            },
+            {
+              "id": "6f3f54d3-347c-4c59-934f-a8876ba3f1d2",
+              "name": "KPRQ",
+              "describe": "开票日期",
+              "leave": 2
+            },
+            {
+              "id": "cf858dfb-a57f-4f08-a230-3d9c06902bee",
+              "name": "KPJE",
+              "describe": "开票金额",
+              "leave": 2
+            },
+            {
+              "id": "57362cba-6354-4db2-9ca1-28df3eb89437",
+              "name": "KPSE",
+              "describe": "开票金额",
+              "leave": 2
+            },
+            {
+              "id": "4f520104-6829-4b7b-9673-e1605e13cf01",
+              "name": "JSHJ",
+              "describe": "税价合计",
+              "leave": 2
+            },
+            {
+              "id": "78c20855-cd92-4c0b-8d0e-caaa9169e3ce",
+              "name": "KHSH",
+              "describe": "客户税号",
+              "leave": 2
+            },
+            {
+              "id": "235dbada-bf1d-416e-ae9c-1839d6c177c4",
+              "name": "KHMC",
+              "describe": "客户名称",
+              "leave": 2
+            },
+            {
+              "id": "97b03165-194a-4690-a0dd-ad684a9f0f85",
+              "name": "KHDZ",
+              "describe": "客户地址",
+              "leave": 2
+            },
+            {
+              "id": "07fd668a-8070-4be3-b544-967a6ee49389",
+              "name": "KHKHYHZ",
+              "describe": "客户银行",
+              "leave": 2
+            },
+            {
+              "id": "f65ae19e-859f-4587-8cc0-e2037e7017ab",
+              "name": "XFSH",
+              "describe": "销方税号",
+              "leave": 2
+            },
+            {
+              "id": "e098e243-4459-4376-b692-851520a74012",
+              "name": "XFMC",
+              "describe": "销方名称",
+              "leave": 2
+            },
+            {
+              "id": "5caca82c-7f3e-4905-9d4d-8cbfc1ebc4ca",
+              "name": "XFDZ",
+              "describe": "销方地址",
+              "leave": 2
+            },
+            {
+              "id": "94a1cd98-430a-4020-8d8d-04b8a875c777",
+              "name": "XFYHZH",
+              "describe": "销方银行",
+              "leave": 2
+            },
+            {
+              "id": "3852def1-4b54-4a66-8738-33fe66814505",
+              "name": "BZ",
+              "describe": "发票备注",
+              "leave": 2
+            },
+            {
+              "id": "72f59d97-c46f-4a1c-bf50-5243309f3672",
+              "name": "JQBH",
+              "describe": "机器编号",
+              "leave": 2
+            },
+            {
+              "id": "a5e1c62f-8ea3-4708-810e-ce4c11d0ba00",
+              "name": "JYM",
+              "describe": "校验码",
+              "leave": 2
+            },
+            {
+              "id": "ec55782c-9011-460c-9763-f4adfb7bf43d",
+              "name": "DEPARTURE_STATION",
+              "describe": "火车票 出发站",
+              "leave": 2
+            },
+            {
+              "id": "b819ce3a-b408-4308-837c-f53bc584f6e9",
+              "name": "TRAIN_NUMBER",
+              "describe": "火车票 车次",
+              "leave": 2
+            },
+            {
+              "id": "59d8eddf-fccf-4119-9ae4-24c47e2db4a8",
+              "name": "ARRIVAL_STATION",
+              "describe": "火车票 到达站",
+              "leave": 2
+            },
+            {
+              "id": "357de8db-1fba-41f0-b88d-46004787530a",
+              "name": "BOARDING_TIME",
+              "describe": "出租车 上车时间",
+              "leave": 2
+            },
+            {
+              "id": "a9bc8d0f-af8b-4e43-a5d0-bc2b3d536923",
+              "name": "LANDING_TIME",
+              "describe": "出租车 下车时间",
+              "leave": 2
+            },
+            {
+              "id": "e8d7448d-0003-4018-abd3-f1243bf9f1e9",
+              "name": "FARE",
+              "describe": "行程单 票价",
+              "leave": 2
+            },
+            {
+              "id": "fa143ca9-344a-4e04-8857-26a71e112a29",
+              "name": "FUEL_SURCHARGE",
+              "describe": "行程单 燃油附加费",
+              "leave": 2
+            },
+            {
+              "id": "b929cc7c-1c9b-42fe-8d10-474665c799e9",
+              "name": "ISSUED_BY",
+              "describe": "行程单 填开单位",
+              "leave": 2
+            },
+            {
+              "id": "f12e5a35-875a-49de-bb10-ad8a643e817a",
+              "name": "CIVIL_AVIATION_FUND",
+              "describe": "行程制单 民航发展基金",
+              "leave": 2
+            },
+            {
+              "id": "b6347ba3-1130-4eef-b0f0-d86db43ac68b",
+              "name": "FLIGHT_FROM",
+              "describe": "行程单 出发站",
+              "leave": 2
+            },
+            {
+              "id": "7381b623-be14-46e6-a7a7-46a2a068c5dc",
+              "name": "FLIGHT_TO",
+              "describe": "行程单 到达站",
+              "leave": 2
+            },
+            {
+              "id": "5a4aac88-f13b-4294-90c3-22e3564f2456",
+              "name": "FLIGHT_NUMBER",
+              "describe": "行程单 航班号",
+              "leave": 2
+            },
+            {
+              "id": "9f2914d2-c430-4e77-a9c6-0311ee3ce976",
+              "name": "SEAT_CLASS",
+              "describe": "行程单 座位等级",
+              "leave": 2
+            },
+            {
+              "id": "17ff12c2-a8da-41f7-8c72-a8a7e3818faa",
+              "name": "FLIGHT_TIME",
+              "describe": "行程单 航班时间",
+              "leave": 2
+            },
+            {
+              "id": "08f3920c-ab64-4333-a99f-6335ffd04323",
+              "name": "FARE_BASIS",
+              "describe": "行程单 客票级别",
+              "leave": 2
+            },
+            {
+              "id": "b544747c-43c4-46d5-8145-0b0bd9bf36cd",
+              "name": "INSURANCE",
+              "describe": "行程单 保险费",
+              "leave": 2
+            },
+            {
+              "id": "f0339778-f383-46a1-a14e-02b10b335853",
+              "name": "FLIGHT_DATE",
+              "describe": "行程单 航班日期",
+              "leave": 2
+            },
+            {
+              "id": "9d14b894-1e73-4ac4-9263-263c147f26dc",
+              "name": "OTHER_TAXES",
+              "describe": "行程单 其它税费",
+              "leave": 2
+            },
+            {
+              "id": "4a37584b-d524-4a1c-a124-1f63125e3402",
+              "name": "XYM",
+              "describe": "校验码",
+              "leave": 2
+            },
+            {
+              "id": "23882e20-3d8b-4ed1-aaf4-2743c3f7f3df",
+              "name": "SHRRMC",
+              "describe": "审核人名称",
+              "leave": 2
+            },
+            {
+              "id": "540418b6-51f7-4250-b540-f15b7d32f5da",
+              "name": "GXRRMC",
+              "describe": "勾选人名称",
+              "leave": 2
+            },
+            {
+              "id": "0de2b287-9ce5-4aab-b434-6d6e8164d751",
+              "name": "FPZT",
+              "describe": "发票状态0 正常 1作废 2被红冲-部份 3被红冲-全额",
+              "leave": 2
+            },
+            {
+              "id": "7098c512-3bca-4758-9079-c7d62d30cbfa",
+              "name": "JLSJ",
+              "describe": "记录时间",
+              "leave": 2
+            },
+            {
+              "id": "5f816a5c-7267-4f43-a0ae-dee3e7534064",
+              "name": "MXDQ",
+              "describe": "是否有明细0没有1有",
+              "leave": 2
+            },
+            {
+              "id": "c35570af-dfc2-4b87-aabd-69f33a9e04eb",
+              "name": "GXBZ",
+              "describe": "勾选标记 0末勾选 1已选 2选中",
+              "leave": 2
+            },
+            {
+              "id": "be389699-0d86-43bf-8a4c-9289b4dcc748",
+              "name": "SJURL_PDF",
+              "describe": "电子税务局PDF下载链接",
+              "leave": 2
+            },
+            {
+              "id": "3eb0e88e-3dd4-4e2b-ade9-6d5ba35084a2",
+              "name": "SJURL_OFD",
+              "describe": "电子税务局OFD下载链接",
+              "leave": 2
+            },
+            {
+              "id": "8a4bd68b-5220-4a9c-ace8-ff0735dec8c6",
+              "name": "SJURL_XML",
+              "describe": "电子税务局XML下载链接",
+              "leave": 2
+            },
+            {
+              "id": "41a9be5e-4375-4083-8b7f-815b66048e33",
+              "name": "GXSJ",
+              "describe": "勾选时间",
+              "leave": 2
+            },
+            {
+              "id": "93e50331-65ac-402f-b272-0b24c508bb8c",
+              "name": "RZBZ",
+              "describe": "认证标记 0末认证 1已认证",
+              "leave": 2
+            },
+            {
+              "id": "600c6088-520e-4224-957f-4ca91481fc12",
+              "name": "SHBZ",
+              "describe": "审核标志",
+              "leave": 2
+            },
+            {
+              "id": "ef05efaa-8b18-4fbf-a38d-10baedba8993",
+              "name": "RZSSY",
+              "describe": "认证所属期",
+              "leave": 2
+            },
+            {
+              "id": "7f64c4eb-adc0-4f59-9c93-4f9fb05702ee",
+              "name": "UPDATETIME",
+              "describe": "更新时间",
+              "leave": 2
+            },
+            {
+              "id": "7f43613f-b472-4d04-9838-86789d5d572f",
+              "name": "FPMW",
+              "describe": "发票密文",
+              "leave": 2
+            },
+            {
+              "id": "c5343d2e-d037-48dd-bfee-6d7c2587bf57",
+              "name": "KPR",
+              "describe": "开票人",
+              "leave": 2
+            },
+            {
+              "id": "ce1477dd-e23b-4409-81e8-e6b36c1c311c",
+              "name": "SKR",
+              "describe": "收款人",
+              "leave": 2
+            },
+            {
+              "id": "0da54a60-52c0-4108-a044-5a72d1052127",
+              "name": "FHR",
+              "describe": "复核人",
+              "leave": 2
+            },
+            {
+              "id": "e99a4d2a-99ba-4d1e-880d-2eca9a4a2521",
+              "name": "JDHM",
+              "describe": "机动车号码",
+              "leave": 2
+            },
+            {
+              "id": "bec30611-9667-4c7c-b060-72bf75068ff7",
+              "name": "PC",
+              "describe": "批次",
+              "leave": 2
+            },
+            {
+              "id": "9e6d6375-a1ac-4fc2-a376-8d30436b16fb",
+              "name": "KDKSE",
+              "describe": "可抵扣税额",
+              "leave": 2
+            },
+            {
+              "id": "a5c43924-3607-4b73-a1c2-52df53761d1a",
+              "name": "YT",
+              "describe": "用途",
+              "leave": 2
+            },
+            {
+              "id": "5ddef4f7-6053-47d7-96d8-99c3ff67db6b",
+              "name": "TSBZ",
+              "describe": "退税标记",
+              "leave": 2
+            },
+            {
+              "id": "91a60d8e-0d90-47b8-afc5-3f542fad2fd5",
+              "name": "RZDQ",
+              "describe": "可认证或已认证数据",
+              "leave": 2
+            },
+            {
+              "id": "45315e43-845b-45f0-b8ac-a9e9bdff48eb",
+              "name": "GLFPHM",
+              "describe": "数电纸票里的数电号码",
+              "leave": 2
+            },
+            {
+              "id": "4e57fca4-6583-455f-b13a-6254d9ba306d",
+              "name": "MXLIST",
+              "describe": "明细列表",
+              "leave": 2,
+              "children": [
+                {
+                  "id": "3e6ceec9-3684-4f6a-b454-bf8e139ebab0",
+                  "name": "MXXH",
+                  "describe": "序号",
+                  "leave": 3
+                },
+                {
+                  "id": "f71598ef-51fa-4212-9139-db8cc1925cd8",
+                  "name": "CPMC",
+                  "describe": "产品名称",
+                  "leave": 3
+                },
+                {
+                  "id": "7deb33bc-d6d1-4658-9d1c-5ca0aa09c3d4",
+                  "name": "CPXH",
+                  "describe": "产品型号",
+                  "leave": 3
+                },
+                {
+                  "id": "6fe07fee-d80e-468c-965d-670077433895",
+                  "name": "CPDW",
+                  "describe": "产品单位",
+                  "leave": 3
+                },
+                {
+                  "id": "5f9c16fa-f488-4bb5-a687-bc8ba2ac3b45",
+                  "name": "CPSL",
+                  "describe": "产品数量",
+                  "leave": 3
+                },
+                {
+                  "id": "e882eeae-5e1b-4baa-ae58-c782927f10fb",
+                  "name": "CPDJ",
+                  "describe": "产品单价",
+                  "leave": 3
+                },
+                {
+                  "id": "b91d3fdd-f73a-45b8-ae57-7a4fc408a0af",
+                  "name": "BHSJE",
+                  "describe": "不含税金额",
+                  "leave": 3
+                },
+                {
+                  "id": "cb455799-3b85-4a6c-ad07-0f74a7066468",
+                  "name": "SL",
+                  "describe": "税率",
+                  "leave": 3
+                },
+                {
+                  "id": "ba8b32c0-5176-48c1-b595-d845edc14288",
+                  "name": "SE",
+                  "describe": "税额",
+                  "leave": 3
+                },
+                {
+                  "id": "9739d619-455b-41c9-8d82-127264981ffa",
+                  "name": "HSJE",
+                  "describe": "含税金额",
+                  "leave": 3
+                },
+                {
+                  "id": "33cf3843-3e29-4447-be84-981a97b0805e",
+                  "name": "FLBM",
+                  "describe": "税收分类编码",
+                  "leave": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"成功\",     \"total\": 1,     \"rows\": [         {             \"FPZL\": \"020\",             \"FPID\": \"c72e8f1d11aa4dea884200a1c72ea1c9\",             \"FPDM\": \"244420000000\",             \"FPHM\": \"50670311\",             \"KPRQ\": \"2024-02-01\",             \"KPJE\": \"12844.04\",             \"KPSE\": \"1155.96\",             \"JSHJ\": 14000,             \"KHSH\": \"REDACTED_TAXNO\",             \"KHMC\": \"鹤山实业发展有限公司\",             \"KHDZ\": \"\",             \"KHKHYHZ\": \"\",             \"XFSH\": \"91440MA4UYGRM2U\",             \"XFMC\": \"佛山市设备安装工程有限公司\",             \"XFDZ\": \"\",             \"XFYHZH\": \"\",             \"BZ\": \"\",             \"JQBH\": \"\",             \"JYM\": \"24442000000050670311\",             \"DEPARTURE_STATION\": \"\",             \"TRAIN_NUMBER\": \"\",             \"ARRIVAL_STATION\": \"\",             \"BOARDING_TIME\": \"\",             \"LANDING_TIME\": \"\",             \"FARE\": \"\",             \"FUEL_SURCHARGE\": \"\",             \"ISSUED_BY\": \"\",             \"CIVIL_AVIATION_FUND\": \"\",             \"FLIGHT_FROM\": \"\",             \"FLIGHT_TO\": \"\",             \"FLIGHT_NUMBER\": \"\",             \"SEAT_CLASS\": \"\",             \"FLIGHT_TIME\": \"\",             \"FARE_BASIS\": \"\",             \"INSURANCE\": \"\",             \"FLIGHT_DATE\": \"\",             \"OTHER_TAXES\": \"\",             \"XYM\": \"24442000000050670311\",             \"SHRRMC\": \"\",             \"GXRRMC\": \"\",             \"FPZT\": \"0\",             \"JLSJ\": \"2024-02-01 13:35:12\",             \"MXDQ\": \"1\",             \"GXBZ\": \"\",             \"SJURL_PDF\": \"https://dppt.guangdong.chinatax.gov.cn:8443/kpfw/fpjfzz/v1/exportDzfpwjEwm?Wjgs=PDF\\u0026Jym=456\\u0026Fphm=14442000000050670311\\u0026Czsj=1708846321356\\u0026Kprq=20240201101921\",             \"SJURL_OFD\": \"https://dppt.guangdong.chinatax.gov.cn:8443/kpfw/fpjfzz/v1/exportDzfpwjEwm?Wjgs=OFD\\u0026Jym=456\\u0026Fphm=14442000000050670311\\u0026Czsj=1708846321356\\u0026Kprq=20240201101921\",             \"SJURL_XML\": \"https://dppt.guangdong.chinatax.gov.cn:8443/kpfw/fpjfzz/v1/exportDzfpwjEwm?Wjgs=XML\\u0026Jym=456\\u0026Fphm=14442000000050670311\\u0026Czsj=1708846321356\\u0026Kprq=20240201101921\",             \"GXSJ\": \"\",             \"RZBZ\": \"\",             \"SHBZ\": \"\",             \"RZSSY\": \"\",             \"UPDATETIME\": \"2024-02-06 11:55:22\",             \"FPMW\": \"\",             \"KPR\": \"钱晓\",             \"SKR\": \"\",             \"FHR\": \"\",             \"JDHM\": \"\",             \"PC\": \"f0bc978d7b6340cc9d5143a903f95bd7\",             \"KDKSE\": \"1155.96\",             \"YT\": \"\",             \"TSBZ\": \"\",             \"RZDQ\": \"1\",             \"GLFPHM\": \"\",             \"SJLY\": \"勾选服务和税务证书\",             \"MXLIST\": [                {                     \"MXXH\": \"1\",                     \"CPMC\": \"*运输服务*客运服务费\",                     \"CPXH\": \"无\",                     \"CPDW\": \"次\",                     \"CPSL\": \"1\",                     \"CPDJ\": \"24.65\",                     \"BHSJE\": \"24.65\",                     \"SL\": \"3\",                     \"SE\": \"0.74\",                     \"HSJE\": \"25.39\",                     \"FLBM\": \"3010101020203000000\"                 }]         }     ] }"
+    }
+  },
+  {
+    "id": "6c99c07cc343495fb3180819df295d88",
+    "type": "6",
+    "title": "发票预勾选（只提交到勾选中）",
+    "data": {
+      "sort": "2",
+      "type": [
+        6
+      ],
+      "title": "发票预勾选（只提交到勾选中）",
+      "path": "/NEWKP/JXFP/FPRZ",
+      "parameterInstance": "qysh=[企业税号]&fphm=[发票号码] &token=",
+      "responseExample": "{     \"ErrList\": [],     \"SucessList\": [         {             \"FPHM\": \"24442000000050670311\",             \"ErrMsg\": \"成功。\",             \"Message\": \"成功。\"         }     ],     \"Result\": \"1\",     \"Message\": \"成功\" }",
+      "requestParameters": [
+        {
+          "id": "8d59a6d9-cd46-4fc6-843c-2affaa01406c",
+          "name": "fphm",
+          "describe": "发票号，如果有多个发票号，用|",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e1e69698-e6a4-4b8b-8f3f-98b940d7bd82",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "93a589a0-592c-4922-9fab-c6629727d39f",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "86d757c5-3ef2-4e7f-a94d-666b11b7103a",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "ccbbe7ec-7dc4-4d44-b82f-7fc57a7a00d3",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "6e47f6d9d0fd4f11b6cfc35313154902",
+    "type": "6",
+    "title": "发票勾选",
+    "data": {
+      "sort": "3",
+      "type": [
+        6
+      ],
+      "title": "发票勾选",
+      "path": "/NEWKP/JXFP/SJRZ",
+      "parameterInstance": "qysh=[企业税号]&data=[需要认证的报文]&rzlx=",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"成功\",     \"Lsh\": \"eecbd06d-d73a-4e3e-82ba-e0193e87\",     \"Code\": \"\",     \"SuccessCount\": \"1\",     \"FailCount\": \"0\",     \"Hjse\": \"221238.94\",     \"Gxfs\": \"1\",     \"Cxgxfs\": \"0\",     \"GxHjse\": \"28761.06\",     \"CxgxHjse\": \"0\" }",
+      "requestParameters": [
+        {
+          "id": "585b9b72-aaeb-4e71-ad27-6e3e81e43e79",
+          "name": "qysh",
+          "describe": "企业税号，与终端 id不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "9293aaa0-aa35-4d87-a73e-d05979c0478e",
+          "name": "data",
+          "describe": "如果传值，需将认证报文进行base64，如果没传值，就取发票预勾选中的数据进行认证",
+          "leave": 1,
+          "isbt": "否",
+          "children": [
+            {
+              "id": "471e6416-e3e7-4b78-b939-33ce3d8f107b",
+              "name": "SFDK",
+              "describe": "类型dkgx,bdkgx:是否勾选 Y 需要勾选 N不需要勾选",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "c1ee7322-0af1-4f62-9f98-b4815bda4aa8",
+              "name": "FPZL",
+              "describe": "类型dkgx,bdkgx,cwrz,xgmgjcyp:发票种类： 004纸质专票，007纸质普票，026电子普票，028电子专票， 020数电专票，021数电普票，022数电纸质专票，023数电纸质普票",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "2d1ce8df-b6cf-4cdb-9424-8bdff4f88efd",
+              "name": "FPHM",
+              "describe": "类型dkgx,bdkgx,cwrz,xgmgjcyp:发票号码(数电纸质发票时，此值为纸质的发票号)",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "3121b2b8-b17d-4785-81cb-7f0f155023f6",
+              "name": "KPRQ",
+              "describe": "类型dkgx,bdkgx,cwrz,xgmgjcyp:开票日期",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "32fabe70-c7b8-471f-8cc5-07a5b125a140",
+              "name": "KPJE",
+              "describe": "类型dkgx,bdkgx,cwrz,xgmgjcyp:开票金额（不含税金额）",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "2afcd411-f17d-4e8e-b2c2-d659647ab12e",
+              "name": "KPSE",
+              "describe": "类型dkgx,bdkgx,cwrz,xgmgjcyp:开票税额",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "813038e1-9174-4acf-afad-3a855c0f9f25",
+              "name": "KDKSE",
+              "describe": "类型dkgx,bdkgx:可抵扣税额",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "cf027691-bdff-4de1-99c1-deb5250fbd56",
+              "name": "XFSH",
+              "describe": "类型dkgx,bdkgx:销方税号",
+              "leave": 2,
+              "isbt": "否"
+            },
+            {
+              "id": "57b9b945-502d-4969-b055-115c2e176abb",
+              "name": "FPZLMC",
+              "describe": "类型dkgx,bdkgx:发票种类名称：数电票（增值税专用发票） 数电票（普通发票） 数电纸质发票（增值税专用发票） 数电纸质发票（普通发票） 数电票（机动车销售统一发票） 数电纸质发票（机动车销售统一发票） 数电票（航空运输电子客票行程单） 数电票（铁路电子客票） 机动车销售统一发票 增值税专用发票 增值税普通发票 增值税电子专用发票 增值税电子普通发票 道路通行费电子普通发票 数电票（通行费发票）",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "43b4e954-967c-44e0-8289-43440475dc64",
+              "name": "XFMC",
+              "describe": "类型bdkgx:销方名称",
+              "leave": 2,
+              "isbt": "否"
+            },
+            {
+              "id": "fa3e330b-6e69-400e-a445-bb5ce6db61c0",
+              "name": "BDKYY",
+              "describe": "类型bdkgx:不抵扣原因",
+              "leave": 2,
+              "isbt": "否"
+            },
+            {
+              "id": "a5d69f50-f6ef-4d82-87b8-01ecfbae1a51",
+              "name": "QDFPHM",
+              "describe": "类型dkgx,bdkgx,cwrz,xgmgjcyp:数电纸质发票时的数电发票号",
+              "leave": 2,
+              "isbt": "否"
+            },
+            {
+              "id": "e59884bb-1929-4b40-94d0-213df5856d88",
+              "name": "RZYT",
+              "describe": "类型cwrz:入账用途",
+              "leave": 2,
+              "isbt": "否"
+            },
+            {
+              "id": "59cbe666-8571-418b-8410-6682b9c9bf06",
+              "name": "YCLLX",
+              "describe": "类型xgmgjcyp:预处理类型*",
+              "leave": 2,
+              "isbt": "否"
+            },
+            {
+              "id": "0f274aac-67b6-4113-9898-086423fda319",
+              "name": "QYSH",
+              "describe": "类型:dkgx 购方税号",
+              "leave": 2,
+              "isbt": "是"
+            }
+          ],
+          "zflx": "认证报文字符串"
+        },
+        {
+          "id": "4b6fd21e-2238-4e00-9967-c66d484d450f",
+          "name": "rzlx",
+          "describe": "认证类型 dkgx(抵扣勾选),bdkgx(不抵扣勾选) xgmgjcyp 小规模处购进农产品 tsgx(退税勾选）",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "9c576597-956b-45ea-8ba9-66f1a7e4c897",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "f3e4ae67-02b0-4333-976b-15602b8d5610",
+          "name": "spid",
+          "describe": "终端id 与qysh不能同时 为空",
+          "leave": 1,
+          "isbt": "否"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "34c016fc-8b61-47d7-a1f5-3743e3715144",
+          "name": "Result",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "e609542a-bbe3-4493-aca3-3bafaf961477",
+          "name": "Message",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "22313730-1f62-4305-a9f3-8e97b309a7ea",
+          "name": "successCount",
+          "describe": "成功数量",
+          "leave": 1
+        },
+        {
+          "id": "1a6a783d-3bfe-4ef7-aea0-70f96bd121e4",
+          "name": "failCount",
+          "describe": "失败数量",
+          "leave": 1
+        },
+        {
+          "id": "e6df147c-69c8-42c7-8427-d861fe83acd9",
+          "name": "ErrList",
+          "describe": "错误列表",
+          "leave": 1,
+          "children": [
+            {
+              "id": "1fa9b806-fe53-4cee-a4c2-0b15481d32cc",
+              "name": "qysh",
+              "describe": "纳税人识别号",
+              "leave": 2
+            },
+            {
+              "id": "be202a87-e3de-4d0e-bd8d-c4766a74fcbf",
+              "name": "ms",
+              "describe": "描述信息",
+              "leave": 2
+            },
+            {
+              "id": "13079378-15de-4b21-87db-b2a52a4b5ab8",
+              "name": "yxzmbh",
+              "describe": "转内销证明编号",
+              "leave": 2
+            },
+            {
+              "id": "f3de25a3-8382-4f0c-8008-98a6cc9e0460",
+              "name": "qdfphm",
+              "describe": "数电票号码",
+              "leave": 2
+            },
+            {
+              "id": "5a3232b2-a393-4e0c-812f-eb384a150c79",
+              "name": "fpdm",
+              "describe": "发票代码",
+              "leave": 2
+            },
+            {
+              "id": "f847331d-34d8-4cea-a664-eaf52df46dca",
+              "name": "fphm",
+              "describe": "发票号码",
+              "leave": 2
+            },
+            {
+              "id": "86028dc0-95bc-4594-8d30-c6b327f40d9f",
+              "name": "jkshm",
+              "describe": "缴款书号码",
+              "leave": 2
+            },
+            {
+              "id": "43073375-61de-4d5f-9a32-11df24976298",
+              "name": "skssq",
+              "describe": "税款所属期",
+              "leave": 2
+            },
+            {
+              "id": "66162307-50f1-47d6-8e43-a19c36580e61",
+              "name": "gxyt",
+              "describe": "勾选用途",
+              "leave": 2
+            },
+            {
+              "id": "97bac33d-1270-4791-9f6f-76af3489d6c9",
+              "name": "fplx",
+              "describe": "发票类型",
+              "leave": 2
+            },
+            {
+              "id": "48258be8-6d0c-403f-b305-28af7b94ba77",
+              "name": "czlx",
+              "describe": "操作状态",
+              "leave": 2
+            },
+            {
+              "id": "a9f50b9b-543d-448a-b47a-d0e690c48720",
+              "name": "lsh",
+              "describe": "流水号",
+              "leave": 2
+            },
+            {
+              "id": "0927ed17-cea2-4706-9b86-e65484a52edf",
+              "name": "kprq",
+              "describe": "开票日期",
+              "leave": 2
+            },
+            {
+              "id": "4c057fa8-c55f-4857-9bda-6dd0974e47b3",
+              "name": "dkdjpzh",
+              "describe": "代扣代缴完税凭证号",
+              "leave": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "7149d607fd624518a0b75d36e38baad7",
+    "type": "3,6",
+    "title": "电子税务局登陆调用",
+    "data": {
+      "sort": "3",
+      "type": [
+        3,
+        6
+      ],
+      "title": "电子税务局登陆调用",
+      "parameterInstance": "spid=&dzswjyh=&dzswjmm=&dlfs=",
+      "path": "/NEWKP/TERM/LOGIN",
+      "requestParameters": [
+        {
+          "id": "22a75c60-5162-42a7-a153-c27da3bad67e",
+          "name": "spid",
+          "describe": "终端ID,跟qysh必需传1个",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "f80ad0b7-e1d0-42f6-91a0-34299d325a76",
+          "name": "dzswjyh",
+          "describe": "电子税务局账号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "4d6caa96-77ab-4720-a47d-26758e6d6c1e",
+          "name": "dzswjmm",
+          "describe": "电子税务局密码",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "a056971c-d537-41eb-8e1a-d4e496cc5439",
+          "name": "dlfs",
+          "describe": " 2，输入短信模式，4、二维码扫脸登陆 5、电子营业执照登陆（上海地区）10、自然人登陆",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "799cef3a-2b56-4309-acdf-b81dbc4975a9",
+          "name": "isshare",
+          "describe": "固定用1 ",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "2cd98c11-df8b-478b-a62a-412fb642c59c",
+          "name": "qysh",
+          "describe": "企业税号,跟spid必需传1个",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "9777e623-3dfc-49d5-93cd-5d43495917b9",
+          "name": "token",
+          "describe": "登陆的token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "4e2a8e23-f337-4efe-8ece-9f1cc74ce752",
+          "name": "sflx",
+          "describe": "身份类型：01 法定代表人  02 财务负责人 03 办税员 04 涉税服务人员 05 管理员  06 出口退税人员  07 领票人  08 社保经办人  09 开票员  10 销售人员  99 其他人员  31 行政办事员",
+          "leave": 1,
+          "isbt": "否"
+        }
+      ],
+      "illustrate": "",
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"正常登陆\"}",
+      "messageData": [
+        {
+          "id": "b8653986-82fa-484e-af27-2eaad5394b2a",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "b4073de7-af1e-4d95-95eb-ef3d8e7b9e48",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "ef5a1c98-c58f-4613-885f-5df582bd2d67",
+          "name": "ISSMS",
+          "describe": "是否需要传入验证码 0 不需要 1需要",
+          "leave": 1
+        },
+        {
+          "id": "26034775-726b-42d5-a3af-0f2a0861b2c2",
+          "name": "PHONE",
+          "describe": "手机号",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "0955934da1a249f195eb52622bab362c",
+    "type": "6",
+    "title": "同步全量发票",
+    "data": {
+      "sort": "4",
+      "type": [
+        6
+      ],
+      "title": "同步全量发票",
+      "path": "/NEWKP/JXFP/QLFP",
+      "parameterInstance": "qysh=&qsrq=&jzrq=&fpzl=&pageindex=&token=",
+      "requestParameters": [
+        {
+          "id": "b57a12b2-6d99-44a7-806a-b6e262e4f586",
+          "name": "qysh",
+          "describe": "企业税号,与spid不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "c5cfee89-e07a-44a7-9879-1515862a8dd6",
+          "name": "qsrq",
+          "describe": "起始日期",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "96e801c0-5d2f-4780-89b0-44a5e5875a33",
+          "name": "jzrq",
+          "describe": "截止日期",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "ff7b9c95-3cdd-4088-aaac-401fc95857f9",
+          "name": "fpzl",
+          "describe": "发票种类： 004纸质专票，007纸质普票，026电子普票，028电子专票， 020数电专票，021数电普票，022数电纸质专票，023数电纸质普票",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "db31d961-b8f5-4fff-843e-a0cae526f992",
+          "name": "pageindex",
+          "describe": "页码，从1开始算起，每页数（pagesize)固定是100，如果返回中total超过100,需要进行分页",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "7e801fbb-5e4f-4c5c-a182-f80263f85033",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "994b1ea0-efb4-4f6a-a685-acdcf351f4c3",
+          "name": "mxtb",
+          "describe": "空、获取版式url  6、不获取版式url",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "ad08fd28-2a08-44d6-ae6f-9241504fbd83",
+          "name": "fphm",
+          "describe": "发票号码",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "b28a883d-6e91-49d0-b4f3-b570605401f1",
+          "name": "spid",
+          "describe": "终端id，与qysh不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "5424e5a6-adc8-41b2-8c51-77914179cd1e",
+          "name": "ver",
+          "describe": "固定用3",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{   \"Result\": \"1\",   \"Message\": \"成功\",   \"ID\": \"1f7f1073a8b64641b5a9a2ad5b48294e\",   \"Data\": \"eyJSZXN1bHQiOiIxIiwiTWVzc2FnZSI6IuS/ruWkjeWujOaIkCIsIkRRIjoiMzUwMCIsImRhdGEiOnsicGFnZU51bWJlciI6MSwicGFnZVNpemUiOjEwMCwidG90YWwiOjYsImxpc3QiOlt7ImdqYnEiOiIyIiwiZnBobSI6IjI2OTQ3MDAwMDAwMDAxNjk5NTM2IiwienpmcGhtIjoiIiwienpmcERtIjoiIiwiZnBseURtIjoiMiIsImZwbHhEbSI6IjgyIiwiZnBwekRtIjoiMDIiLCJmcGtqZnhseERtIjoiMDEiLCJ0ZHlzbHhEbSI6IjA5IiwiZnB6dERtIjoiMDEiLCJzZmx6ZnAiOiJZIiwieHNmbnNyc2JoIjoiOTEzNTAyMDBNQThUUEZCSDQ5IiwieHNmbWMiOiLljqbpl6jmtbfosZrlh7rmuLjnlYXooYznp5HmioDmnInpmZDlhazlj7giLCJnbWZuc3JzYmgiOiI5MTM1MDYwMzc2NDA2NTYwNUYiLCJnbWZtYyI6IuiBmuWWhOWggu+8iOemj+W7uu+8ieWMu+iNr+mbhuWbouaciemZkOWFrOWPuCIsImtwcnEiOiIyMDI2LTAxLTAxIDE5OjQzOjQwIiwiaGpqZSI6MjAzLjg4LCJoanNlIjo2LjEyLCJ4c2Zzc2pzd2pnRG0iOiIxMzUwMjAwMDAwMCIsImdtZnNzanN3amdEbSI6IjEzNTAwMDAwMDAwIiwiZ21mc3Nqc3dqZ21jIjoi5Zu95a6256iO5Yqh5oC75bGA56aP5bu655yB56iO5Yqh5bGAIiwiZnBramZzRG0iOiI1Iiwia3ByIjoi5rKI6JW05Y2OIiwianNoaiI6MjEwLCJnbWZ6cnJieiI6Ik4iLCJ0ZHlzbHhtYyI6IuaXheWuoui/kOi+k+acjeWKoeWPkeelqCJ9XX0sInBhZ2VOdW1iZXIiOiIxIiwicGFnZVNpemUiOiIxMDAiLCJ0b3RhbCI6IjYiLCJwZGZzcWpnIjoiMCIsInBkZnNxbHNoIjoiIiwicGRmc3FycSI6IjIwMjYtMDQtMDIiLCJkYXRhaW5jbHVkZWRldGFpbCI6W3siRlBaTCI6IjAyMSIsIkZQRE0iOiIyNjk0NzAwMDAwMDAiLCJGUEhNIjoiMDE2OTk1MzYiLCJISkpFIjoiMjAzLjg4IiwiSEpTRSI6IjYuMTIiLCJaRkJaIjoiMCIsIk1XIjoiIiwiR0ZTSCI6IjkxMzUwNjAzNzY0MDY1NjA1RiIsIkdGTUMiOiLogZrlloTloILvvIjnpo/lu7rvvInljLvoja/pm4blm6LmnInpmZDlhazlj7giLCJYRlNIIjoiOTEzNTAyMDBNQThUUEZCSDQ5IiwiWEZNQyI6IuWOpumXqOa1t+ixmuWHuua4uOeVheihjOenkeaKgOaciemZkOWFrOWPuCIsIkdGRFpESCI6IiIsIkdGWUhaSCI6IiIsIkJaIjoiIiwiS1BSIjoi5rKI6JW05Y2OIiwiU0tSIjoiIiwiRkhSIjoiIiwiWEZZSFpIIjoiIiwiWEZEWkRIIjoiIiwiS1BSUSI6IjIwMjYtMDEtMDEgMTk6NDM6NDAiLCJKWU0iOiJYMTk0MzQwMDBINDk3QkM3IiwiSlFCSCI6IiIsIkNRWkgiOiIiLCJDUEgiOiIiLCJZWFNGWkgiOiIiLCJDRkQiOiIiLCJEREQiOiIiLCJESiI6IiIsIkpUR0pMWCI6IiIsIkxLWE0iOiIiLCJDWVIiOiIiLCJIQkgiOiIiLCJSUSI6IiIsIlNKIjoiIiwiQ1hDQyI6IiIsIkNYRVdNIjoiaHR0cHM6Ly9kcHB0LmZ1amlhbi5jaGluYXRheC5nb3YuY246ODQ0My92LzJfMjY5NDcwMDAwMDAwMDE2OTk1MzZfMjAyNjAxMDExOTQzNDAwMEg0OTdCQzciLCJTSlVSTF9QREYiOiJodHRwczovL2RwcHQuZnVqaWFuLmNoaW5hdGF4Lmdvdi5jbjo4NDQzL2twZncvZnBqZnp6L3YxL2V4cG9ydER6ZnB3akV3bT9XamdzPVBERiZKeW09N0JDNyZGcGhtPTI2OTQ3MDAwMDAwMDAxNjk5NTM2JkN6c2o9MTc3NTExNjA2NzQwNCZLcHJxPTIwMjYwMTAxMTk0MzQwIiwiU0pVUkxfT0ZEIjoiaHR0cHM6Ly9kcHB0LmZ1amlhbi5jaGluYXRheC5nb3YuY246ODQ0My9rcGZ3L2ZwamZ6ei92MS9leHBvcnREemZwd2pFd20/V2pncz1PRkQmSnltPTdCQzcmRnBobT0yNjk0NzAwMDAwMDAwMTY5OTUzNiZDenNqPTE3NzUxMTYwNjc0MDQmS3BycT0yMDI2MDEwMTE5NDM0MCIsIlNKVVJMX1hNTCI6Imh0dHBzOi8vZHBwdC5mdWppYW4uY2hpbmF0YXguZ292LmNuOjg0NDMva3Bmdy9mcGpmenovdjEvZXhwb3J0RHpmcHdqRXdtP1dqZ3M9WE1MJkp5bT03QkM3JkZwaG09MjY5NDcwMDAwMDAwMDE2OTk1MzYmQ3pzaj0xNzc1MTE2MDY3NDA0JktwcnE9MjAyNjAxMDExOTQzNDAiLCJTSlVSTCI6Imh0dHBzOi8vZHBwdC5mdWppYW4uY2hpbmF0YXguZ292LmNuOjg0NDN2LzJfMjY5NDcwMDAwMDAwMDE2OTk1MzZfMjAyNjAxMDExOTQzNDAwMEg0OTdCQzciLCJRREJaIjoiMCIsIlpTRlMiOiLml4XlrqLov5DovpPmnI3liqHlj5HnpagiLCJKREhNIjoiIiwiRlhESiI6Iuato+W4uCIsIkhaU0QiOiIiLCJRRFpaRlBITSI6IiIsIk1YIjpbeyJGUERNIjoiMjY5NDcwMDAwMDAwIiwiRlBITSI6IjAxNjk5NTM2IiwiU1BNQyI6Iirov5DovpPmnI3liqEq5a6i6L+Q5pyN5Yqh6LS5IiwiR0dYSCI6IiIsIkpMRFciOiIiLCJTTCI6IjEiLCJESiI6IjIwMy44ODM0OTUxNDU2MzExIiwiSkUiOiIyMDMuODgiLCJTTFYiOiIzIiwiU0UiOiI2LjEyIiwiRkxCTSI6IjMwMTAxMDEwMjAyMDMwMDAwMDAiLCJMU0xWQlMiOiIifV0sIlNMViI6IjMifV0sImV4Y2VsZGF0YSI6W119\" }",
+      "messageData": [
+        {
+          "id": "c04188f3-1a3f-4715-842e-99e3b1dc1a9f",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "15997b01-82ee-4673-ae49-a63dd482988a",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "f5cd9603-e94a-42b8-8f06-8dbf3c85a260",
+          "name": "Data",
+          "describe": "把数据的报文进行了base64,对这个字段进行 base64后即可得到节点",
+          "leave": 1,
+          "children": [
+            {
+              "id": "68931504-ad38-4899-ac4c-1bb8cc2d8979",
+              "name": "data",
+              "describe": "税务局侧列表报文",
+              "leave": 2
+            },
+            {
+              "id": "8092de25-d1d4-4c3a-99ef-d3a663e142c0",
+              "name": "dataincludedetail",
+              "describe": "转换后的报文",
+              "leave": 2,
+              "children": [
+                {
+                  "id": "a8bdae1c-c679-471d-a88f-61751230abbe",
+                  "name": "FPZL",
+                  "describe": "发票种类： 004纸质专票，007纸质普票，026电子普票，028电子专票， 020数电专票，021数电普票，022数电纸质专票，023数电纸质普票",
+                  "leave": 3
+                },
+                {
+                  "id": "ea915ded-c3ef-4ef5-a30a-ad888cd8b55e",
+                  "name": "FPDM",
+                  "describe": "类别代码",
+                  "leave": 3
+                },
+                {
+                  "id": "0c3cb267-c900-40fb-ab3d-ba0fdd700e67",
+                  "name": "FPHM",
+                  "describe": "发票号码",
+                  "leave": 3
+                },
+                {
+                  "id": "c2047e93-aedd-4af1-b96c-cc67b8b7588c",
+                  "name": "HJJE",
+                  "describe": "整张金额",
+                  "leave": 3
+                },
+                {
+                  "id": "90c304ed-23b0-4dda-9aac-fd6ab7fe7940",
+                  "name": "HJSE",
+                  "describe": "整张税额",
+                  "leave": 3
+                },
+                {
+                  "id": "1a58e2dd-8840-4c2a-b7c0-e8fb64db9eb2",
+                  "name": "ZFBZ",
+                  "describe": "作废标记 0 正常 1作废 2 部份红冲 3 全额红冲",
+                  "leave": 3
+                },
+                {
+                  "id": "1d0a90cd-2363-4694-8189-d0f8b32517a5",
+                  "name": "MW",
+                  "describe": "密文",
+                  "leave": 3
+                },
+                {
+                  "id": "a23318f5-cf12-480d-b4cc-81968eb1e1cc",
+                  "name": "GFSH",
+                  "describe": "购方税号",
+                  "leave": 3
+                },
+                {
+                  "id": "3b937866-8171-4fd9-9de0-69f4228c730a",
+                  "name": "GFMC",
+                  "describe": "购方名称",
+                  "leave": 3
+                },
+                {
+                  "id": "17c40319-596d-46ad-b290-93db4f1f8929",
+                  "name": "XFSH",
+                  "describe": "销方税号",
+                  "leave": 3
+                },
+                {
+                  "id": "41ed4342-5f34-4c3a-a665-2ea168a04f1f",
+                  "name": "XFMC",
+                  "describe": "销方名称",
+                  "leave": 3
+                },
+                {
+                  "id": "4f29459c-ee60-433e-8df1-c8b906acfd2c",
+                  "name": "GFDZDH",
+                  "describe": "购方地址电话",
+                  "leave": 3
+                },
+                {
+                  "id": "1f8de0fa-9d85-4c61-b2b7-e4c563b2e10b",
+                  "name": "GFYHZH",
+                  "describe": "购方银行账号",
+                  "leave": 3
+                },
+                {
+                  "id": "fd52815c-44bc-42a9-957b-c5253c9ae9d0",
+                  "name": "BZ",
+                  "describe": "备注",
+                  "leave": 3
+                },
+                {
+                  "id": "36d3210b-a642-43ae-a4c9-848eb466ddab",
+                  "name": "KPR",
+                  "describe": "开票人",
+                  "leave": 3
+                },
+                {
+                  "id": "95a55e89-414d-4e58-8367-525625f6e1db",
+                  "name": "SKR",
+                  "describe": "收款人",
+                  "leave": 3
+                },
+                {
+                  "id": "b25bc2fb-ce5b-4461-8013-9b45740d5dad",
+                  "name": "FHR",
+                  "describe": "复核人",
+                  "leave": 3
+                },
+                {
+                  "id": "510210fc-abb3-4560-831f-196ca5b73b11",
+                  "name": "XFYHZH",
+                  "describe": "销方银行账号",
+                  "leave": 3
+                },
+                {
+                  "id": "de86ecef-0a70-48be-ba87-b9d1cd9c6c85",
+                  "name": "XFDZDH",
+                  "describe": "销方地址电话",
+                  "leave": 3
+                },
+                {
+                  "id": "9bb478fd-3da5-4fd4-8666-f36318841225",
+                  "name": "KPRQ",
+                  "describe": "开票日期",
+                  "leave": 3
+                },
+                {
+                  "id": "8468a160-a371-454a-89ba-ed7fb4c445c4",
+                  "name": "JYM",
+                  "describe": "校验码",
+                  "leave": 3
+                },
+                {
+                  "id": "cd97b4cf-43a6-4943-a339-67f75f8a9062",
+                  "name": "CXEWM",
+                  "describe": "税局预览二维码",
+                  "leave": 3
+                },
+                {
+                  "id": "974eda6d-90cc-4608-9e0b-1f09fff13b39",
+                  "name": "QDBZ",
+                  "describe": "清单标记",
+                  "leave": 3
+                },
+                {
+                  "id": "70df1878-8d65-4549-97ce-531be20762c5",
+                  "name": "ZSFS",
+                  "describe": "特殊票种类型",
+                  "leave": 3
+                },
+                {
+                  "id": "65e140d5-5542-4a0e-9d49-be96bddd19d0",
+                  "name": "FXDJ",
+                  "describe": "风险等级",
+                  "leave": 3
+                },
+                {
+                  "id": "b2296638-f04c-4775-bb50-51aa9043a446",
+                  "name": "HZSD",
+                  "describe": "红字锁定",
+                  "leave": 3
+                },
+                {
+                  "id": "c83f729f-e5c7-46c1-bde6-cf9c433dfcae",
+                  "name": "QDZZFPHM",
+                  "describe": "全电纸质发票号",
+                  "leave": 3
+                },
+                {
+                  "id": "288218bc-9711-4206-97be-84d1b80aa205",
+                  "name": "MX",
+                  "describe": "明细",
+                  "leave": 3,
+                  "isbt": "list",
+                  "children": [
+                    {
+                      "id": "a9f35b27-009c-40ad-969d-6b5666016fc4",
+                      "name": "SPMC",
+                      "describe": "商品名称",
+                      "leave": 4
+                    },
+                    {
+                      "id": "904d8d82-6ebe-4975-8307-e97f3768264a",
+                      "name": "GGXH",
+                      "describe": "规格型号",
+                      "leave": 4
+                    },
+                    {
+                      "id": "3f8566ed-b86f-4011-8bff-b937d5219f81",
+                      "name": "JLDW",
+                      "describe": "计量单位",
+                      "leave": 4
+                    },
+                    {
+                      "id": "1ceeed95-d2d4-47c4-bc08-4aeb96b19bb1",
+                      "name": "SL",
+                      "describe": "数量",
+                      "leave": 4
+                    },
+                    {
+                      "id": "070a47d5-de43-4c0d-a84c-56243bc13ccf",
+                      "name": "DJ",
+                      "describe": "单价",
+                      "leave": 4
+                    },
+                    {
+                      "id": "e10def65-55a3-4c52-b12b-6fa705290574",
+                      "name": "JE",
+                      "describe": "金额",
+                      "leave": 4
+                    },
+                    {
+                      "id": "550de3fe-ae78-4374-8bba-61b5edeb9981",
+                      "name": "SLV",
+                      "describe": "税率",
+                      "leave": 4
+                    },
+                    {
+                      "id": "bc90924e-99ce-4ab9-8a0e-ffeae22443ef",
+                      "name": "SE",
+                      "describe": "税额",
+                      "leave": 4
+                    },
+                    {
+                      "id": "5eae26c1-3a16-4f27-9615-279407c3e53e",
+                      "name": "FLBM",
+                      "describe": "分类编码",
+                      "leave": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "49d5aeab-1743-4df2-bc2b-8d7d8b894ad5",
+                  "name": "SJURL_PDF",
+                  "describe": "税局pdf网址",
+                  "leave": 3
+                },
+                {
+                  "id": "e4a5439b-2d9e-493c-b4fb-0a10c95539da",
+                  "name": "SJURL_OFD",
+                  "describe": "税局ofd网址",
+                  "leave": 3
+                },
+                {
+                  "id": "74740c03-8732-446f-9e24-07eb3d69bf9f",
+                  "name": "SJURL_XML",
+                  "describe": "税局xml网址",
+                  "leave": 3
+                },
+                {
+                  "id": "8cf3613d-4b2d-42cf-af50-0edc92220a9e",
+                  "name": "JQBH",
+                  "describe": "机器编号（税盘发票）才有",
+                  "leave": 3
+                }
+              ],
+              "isbt": "list"
+            },
+            {
+              "id": "b2dda716-87b2-4328-b0f2-2bde4619c5d4",
+              "name": "pageNumber",
+              "describe": "当前页数",
+              "leave": 2
+            },
+            {
+              "id": "ecfffcab-dd31-4f00-9bdb-b7fd21b7498f",
+              "name": "pageSize",
+              "describe": "每页总行数",
+              "leave": 2
+            },
+            {
+              "id": "00aee8e7-ada1-46e5-b782-62013c86387b",
+              "name": "total",
+              "describe": "总查询行数",
+              "leave": 2
+            }
+          ],
+          "zflx": "object"
+        }
+      ],
+      "illustrate": ""
+    }
+  },
+  {
+    "id": "266512db43364f628020399be0f98957",
+    "type": "3,6",
+    "title": "登陆时设置验证码",
+    "data": {
+      "sort": "4",
+      "type": [
+        3,
+        6
+      ],
+      "title": "登陆时设置验证码",
+      "path": "/NEWKP/OTHER/SetSMS",
+      "requestParameters": [
+        {
+          "id": "8d540934-7d22-4d6b-be8e-6bacaa45bb3b",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e64fdceb-3455-4f92-b2f4-c31c3b413944",
+          "name": "yzm",
+          "describe": "验证码",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "681561fd-3de0-494a-be8b-74444c587299",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "aacd34ec-81e6-4906-9b1b-87c2013b164c",
+          "name": "Result",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "44c18878-77dd-4137-82fd-c8b4402d8c0f",
+          "name": "Message",
+          "describe": "",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "7809850e4c324fd7bee8e86a0f499d2b",
+    "type": "6",
+    "title": "同步勾选发票列表",
+    "data": {
+      "sort": "5",
+      "type": [
+        6
+      ],
+      "title": "同步勾选发票列表",
+      "path": "/NEWKP/JXFP/DKFPLB",
+      "parameterInstance": "qysh=[税号]&qsrq=&jzrq=&dklb=&pageindex=&lx=&token=",
+      "requestParameters": [
+        {
+          "id": "76f9ec7b-7111-4aa1-8a21-4788863314bb",
+          "name": "lx",
+          "describe": "勾选类型 dkgx(抵扣勾选),bdkgx(不抵扣勾选) lcpxs(自产农产品销售) xgmgjcyp（从小规模处购进农产品）hgjks(海关缴款书) ckts(出口退税)",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "2d8096b2-169f-4d03-abab-025e26bb98b4",
+          "name": "pageindex",
+          "describe": "只要有此值时，需要分页调用，每页是100行",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "fa0dab60-3275-49b2-b7c5-37446a44523b",
+          "name": "qsrq",
+          "describe": "起始日期，dklb=2时，按月进行获取数据 当dklb=3时，这个字段传入当前月份时间",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "2ddfc79a-3eed-49b5-8325-8d2e9877d136",
+          "name": "jzrq",
+          "describe": "截止日期",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "6adc42eb-9b16-4f99-a0b0-72deb5126434",
+          "name": "dklb",
+          "describe": "0 未勾选 1已勾选 2历史勾选  3当前属期勾选发票",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e8999472-bf16-466f-b2c0-8d25376e7e44",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "172141ee-2478-4c88-951d-412a46a851df",
+          "name": "spid",
+          "describe": "终端id，与企业税号不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "75fd2eb4-005e-4e78-bd62-5e5cd88cbff5",
+          "name": "qysh",
+          "describe": "企业税号，与终端id不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "df3e9a64-8389-4610-b877-34ec5bad710d",
+          "name": "ver",
+          "describe": "固定用 3",
+          "leave": 1
+        },
+        {
+          "id": "38882718-007f-44bd-b96d-57834254d507",
+          "name": "fphm",
+          "describe": "发票号码",
+          "leave": 1,
+          "isbt": "否"
+        }
+      ],
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"同步成功\",     \"ID\": \"1593089aa6c4420fbadbaf75305fd2f3\",     \"Data\": \"成功\" }",
+      "messageData": [
+        {
+          "id": "7015b972-ba50-4315-b468-de05fb77acbe",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "cca19bad-fbc4-4e6d-a066-7391762b597d",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "dbbaa346-c1b8-4570-858c-ae3c8e4a6eff",
+          "name": "rows",
+          "describe": "发票列表",
+          "leave": 1,
+          "children": [
+            {
+              "id": "f5dd9953-fd88-4e42-815d-fa74a18ebc42",
+              "name": "FPZL",
+              "describe": "发票种类",
+              "leave": 2
+            },
+            {
+              "id": "86d395f9-a3f0-48b7-a859-f8c604dd78a6",
+              "name": "FPDM",
+              "describe": "发票代码(数电票时为空)",
+              "leave": 2
+            },
+            {
+              "id": "3078bdbf-ac34-4d12-98f6-65b44e0013be",
+              "name": "FPHM",
+              "describe": "发票号码(数电纸票时，为纸票的号码",
+              "leave": 2
+            },
+            {
+              "id": "94b76c44-bc9f-4c15-aee5-d40a728baf89",
+              "name": "HJJE",
+              "describe": "合计金额",
+              "leave": 2
+            },
+            {
+              "id": "ef3de56e-a4cd-4935-b40c-6e8874d61239",
+              "name": "HJSE",
+              "describe": "合计税额",
+              "leave": 2
+            },
+            {
+              "id": "0cd6a210-42a8-4b53-87ba-d2f35a582718",
+              "name": "ZFBZ",
+              "describe": "作废标记",
+              "leave": 2
+            },
+            {
+              "id": "98be38e5-9bfc-4257-ae6b-a2d4cb29ffd6",
+              "name": "XFSH",
+              "describe": "销方税号",
+              "leave": 2
+            },
+            {
+              "id": "b11a5c0a-6d6e-45fe-bd80-374c27607aca",
+              "name": "XFMC",
+              "describe": "销方名称",
+              "leave": 2
+            },
+            {
+              "id": "20475c83-e2bc-4f98-a812-5a5708e7451d",
+              "name": "KPRQ",
+              "describe": "开票日期",
+              "leave": 2
+            },
+            {
+              "id": "a1c887a9-b65c-40dd-9389-9a670e90fc9d",
+              "name": "GXRQ",
+              "describe": "勾选日期",
+              "leave": 2
+            },
+            {
+              "id": "db94d2a9-9b36-443e-b537-5a11caf1547d",
+              "name": "KDKSE",
+              "describe": "可抵扣税额",
+              "leave": 2
+            },
+            {
+              "id": "48e929ad-05ae-43b4-a419-a9f3bb5ca3a3",
+              "name": "GFSH",
+              "describe": "购方税号",
+              "leave": 2
+            },
+            {
+              "id": "25a9cda5-9380-4e94-a04b-b398ec808396",
+              "name": "GXBZ",
+              "describe": "勾选标记 0 未勾选 1 已经勾选 2 历史勾选",
+              "leave": 2
+            },
+            {
+              "id": "fc7e7663-0946-441a-938e-ecac923f5e7f",
+              "name": "RZYF",
+              "describe": "所属月份yyyyMM",
+              "leave": 2
+            },
+            {
+              "id": "45f56014-b85d-494e-9729-7cb82dd56872",
+              "name": "FXDJ",
+              "describe": "风险等级",
+              "leave": 2
+            },
+            {
+              "id": "b64317d4-19ea-4ba1-a2ae-eeff9fae4a54",
+              "name": "HZSD",
+              "describe": "红字锁定",
+              "leave": 2
+            },
+            {
+              "id": "c776f27d-0695-4691-85dd-39061043dca6",
+              "name": "GLFPHM",
+              "describe": "数电纸票时，数电号码",
+              "leave": 2
+            }
+          ],
+          "zflx": "list"
+        },
+        {
+          "id": "d1c3bec3-6ed8-4331-be6c-0a20b4097f90",
+          "name": "total",
+          "describe": "总行数",
+          "leave": 1
+        },
+        {
+          "id": "32ddfdac-bbe3-4f32-b781-12db1e544809",
+          "name": "pagesize",
+          "describe": "每页数量",
+          "leave": 1
+        },
+        {
+          "id": "edc05aba-4ba6-4e60-ad7f-3a88887c52a5",
+          "name": "pageindex",
+          "describe": "当前页数",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "b9de6de784094517a64d971a73e25407",
+    "type": "6",
+    "title": "发票入账",
+    "data": {
+      "sort": "6",
+      "type": [
+        6
+      ],
+      "title": "发票入账",
+      "path": "/NEWKP/JXFP/CWRZ",
+      "parameterInstance": "FPZL=&FPHM=&QDFPHM=&KPRQ=&KPJE=&KPSE=&RZYT=",
+      "requestParameters": [
+        {
+          "id": "173d974f-500c-4b10-8b2d-db572db9e8fc",
+          "name": "spid",
+          "describe": "终端id(与企业税号不能同时为空)",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "af5045aa-a1dd-43a9-ba99-8e6f6b36a8cb",
+          "name": "qysh",
+          "describe": "企业税号(与终端id不能同时为空)",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "7b974f2f-3c4b-4bed-aff0-fb35c18b68d1",
+          "name": "data",
+          "describe": "如果传值，需将入账报文进行base64，如果没传值，就取发票预勾选中的数据进行认证",
+          "leave": 1,
+          "children": [
+            {
+              "id": "e4a0e0f8-f9ea-44e1-9aa2-d613e70e06a2",
+              "name": "QDFPHM",
+              "describe": "全电纸质发票号",
+              "leave": 2
+            },
+            {
+              "id": "80a3cb31-7fd9-452c-b67a-9e4929913a7e",
+              "name": "FPHM",
+              "describe": "发票号码",
+              "leave": 2
+            },
+            {
+              "id": "8b66d719-5375-4b2f-b5e9-f39fdb9caa7e",
+              "name": "FPZL",
+              "describe": "发票种类： 004纸质专票，007纸质普票，026电子普票，028电子专票， 020数电专票，021数电普票，022数电纸质专票，023数电纸质普票",
+              "leave": 2
+            },
+            {
+              "id": "d17758fa-923c-4148-bc09-c80204137dae",
+              "name": "KPRQ",
+              "describe": "开票日期",
+              "leave": 2
+            },
+            {
+              "id": "8bb1e996-1b9d-4819-9b5f-ce99f2f701ba",
+              "name": "KPJE",
+              "describe": "不含税金额",
+              "leave": 2
+            },
+            {
+              "id": "7869792d-1f92-4668-9eaa-8b01dbf8c79a",
+              "name": "KPSE",
+              "describe": "税额",
+              "leave": 2
+            },
+            {
+              "id": "18bd75fd-0591-455c-b623-bd39ca19675a",
+              "name": "RZYT",
+              "describe": "入账用途：已入账（企业所得税税前扣除）或，已入账（企业所得税不扣除）",
+              "leave": 2
+            }
+          ],
+          "zflx": "入账报文进行base64",
+          "isbt": "是"
+        },
+        {
+          "id": "de5313bb-5802-4ba8-951d-6ec4855bc6b1",
+          "name": "token",
+          "describe": "",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"成功\"}",
+      "messageData": [
+        {
+          "id": "7650f6b1-e6c4-4d4a-8a39-44f53658a21a",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "2edcc772-3d9c-45dc-adae-fc05849a087d",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "38b09f218e7f4d2ba1572b3579fe45c2",
+    "type": "6",
+    "title": "发票入账调整",
+    "data": {
+      "sort": "7",
+      "type": 6,
+      "title": "发票入账调整",
+      "path": "/NEWKP/JXFP/CWRZTZ",
+      "parameterInstance": "qysh=[税号]&fphm=[发票号]&yrzzl=[原入账用途 02已入账（税前扣除） 03、已入账（不扣除）]&kprq=[开票日期]&rzzl=[入账用途  02已入账（税前扣除） 03、已入账（不扣除）]",
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"成功\"}",
+      "requestParameters": [
+        {
+          "id": "74629047-93c7-470f-9831-5c276c637cb1",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "4e2a91c5-c338-4895-8ebb-a3a1259e687c",
+          "name": "fphm",
+          "describe": "18位或20位发票号，税控发票需将代码和号码并起来",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "0ae04481-df38-46d4-95d6-c00fd1685bdb",
+          "name": "kprq",
+          "describe": "开票日期",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "dbb0624b-3d83-478e-a58d-3e1a967639f6",
+          "name": "rzzl",
+          "describe": "入账用途02 所得税税前扣除 03 所得税税前不扣除 06 入账撤消",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "9d97456d-6c14-4e05-854d-8dcc67e57abe",
+          "name": "yrzzl",
+          "describe": "原入账用途02 所得税税前扣除 03 所得税税前不扣除 06 入账撤消",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "7ba57a76-9b40-4234-95e2-829544725d36",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "fab14682-1035-452d-b446-ef361c8d8841",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "270cbb85-625e-48af-998e-72825023998a",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "bd97956b8f92460a81ac51072a7a5595",
+    "type": "6",
+    "title": "获取所属期",
+    "data": {
+      "sort": "8",
+      "type": [
+        6
+      ],
+      "title": "获取所属期",
+      "path": "/NEWKP/JXFPAPI/SSQ",
+      "parameterInstance": "qysh=",
+      "requestParameters": [
+        {
+          "id": "4ef74af6-e541-41c7-b8c4-1e31969e9953",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "9fba914e-10d7-4b50-9d19-ae7817c6d078",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"成功\",\"SSQ\":\"202305\"}",
+      "messageData": [
+        {
+          "id": "af41a32f-cb04-4e04-8630-a4f81260c398",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "3d9720a4-56b8-4a02-9d72-7b92d46108d5",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "29ce58b6-c1c5-4005-b8a6-d3b229485cc9",
+          "name": "SSQ",
+          "describe": "所属期",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "d8bb0eab37e74bed8784e9f9e2896c80",
+    "type": "6",
+    "title": "统计申请",
+    "data": {
+      "sort": "9",
+      "type": [
+        6
+      ],
+      "title": "统计申请",
+      "path": "/NEWKP/JXFP/SQTJ",
+      "parameterInstance": "qysh=&token=",
+      "requestParameters": [
+        {
+          "id": "3170b476-f85e-4e6e-bede-56c6570b5319",
+          "name": "qysh",
+          "describe": "企业税号 与spid不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "33575c7c-c281-4893-bd2a-d362e7dae161",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "f99b25f3-8c0e-4836-a815-d96163f3f84a",
+          "name": "spid",
+          "describe": "终端id 与qysh不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        }
+      ],
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"成功\"}",
+      "messageData": [
+        {
+          "id": "7e01b346-171b-43cc-9f7e-0083bd0a030a",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "a5f9fb21-2480-4830-ab69-672e880a6bdf",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "62623448997e4cf6acd7ca3a9a24baa7",
+    "type": "6",
+    "title": "撤消申请",
+    "data": {
+      "sort": "10",
+      "type": 6,
+      "title": "撤消申请",
+      "path": "/NEWKP/JXFP/SQQX",
+      "parameterInstance": "qysh=[税号]&token=",
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"成功\"}",
+      "requestParameters": [
+        {
+          "id": "1af4cfda-8601-46b6-b9ef-b9625b8e8755",
+          "name": "qysh",
+          "describe": "税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "6ba0b8ce-5a24-4dcb-b406-792db34bcbd7",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "46713976-ee12-475f-904e-a41438c3f256",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "545bfaea-19d2-41d6-ab16-0f5014ff4488",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "7d9cf5a234b94985b74920bd29e604ef",
+    "type": "6",
+    "title": "确认”申请统计“",
+    "data": {
+      "type": [
+        6
+      ],
+      "sort": "10",
+      "title": "确认”申请统计“",
+      "path": "/NEWKP/JXFP/QRSQTJ",
+      "requestParameters": [
+        {
+          "id": "7a798c74-6867-443d-8ddc-a01b580201f3",
+          "name": "qysh",
+          "describe": "企业税号(与spid不能同时为空)",
+          "leave": 1
+        },
+        {
+          "id": "c5a8b0c4-3909-42a7-9a0b-db366eaa68b3",
+          "name": "spid",
+          "describe": "终端id(与企业税号不能同时为空)",
+          "leave": 1
+        },
+        {
+          "id": "f2cda0c5-57ca-42dc-b74f-9af18fc510d6",
+          "name": "token",
+          "describe": "",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "58711a25-089a-4add-aa04-b4b18450d06f",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "0dae6a15-b3a3-4aba-b6b1-93ff63d5ae75",
+          "name": "Message",
+          "describe": "信息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "e5405d5bf1eb442f8ee16d573b78c86a",
+    "type": "6",
+    "title": "申请查询",
+    "data": {
+      "sort": "11",
+      "type": [
+        6
+      ],
+      "title": "申请查询",
+      "path": "/NEWKP/JXFP/SQCX",
+      "parameterInstance": "qysh=&token=",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"成功\",     \"drzfpsl\": \"N\",     \"sbqx\": \"06\",     \"cxtj\": \"N\",     \"yrzcount\": \"N\",     \"tjzt\": \"0\",     \"cxcs\": \"10\",     \"skssq2\": \"202402\",     \"skssq\": \"202402\",     \"jgbs\": \"03\" }",
+      "illustrate": "说明：返回值中有很多字段，需要对一下电局所展示的内容。",
+      "requestParameters": [
+        {
+          "id": "39c6d7b1-c854-4f51-a958-800fe3d5b89e",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "7b4548e0-167f-445b-a5cd-9526ef015e27",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "e4913d40-29f4-4e79-9833-4712dfe96749",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "26ebe679-b4ee-4cae-a753-a3bd2a11c7f5",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "cd679c34-8966-43cc-b142-2cc00ccf10ac",
+          "name": "tjzt",
+          "describe": "统计状态 0 未申请统计 1 已经申请统计",
+          "leave": 1
+        },
+        {
+          "id": "a1bac369-1270-4412-abb0-b3d855d5be55",
+          "name": "dktjxx",
+          "describe": "抵扣统计信息",
+          "leave": 1,
+          "zflx": "list",
+          "children": [
+            {
+              "id": "c1c58e39-5177-48ed-a97f-e095542bfbf2",
+              "name": "fplx",
+              "describe": "发票类型（电局本身的发票类型）",
+              "leave": 2
+            },
+            {
+              "id": "2a334dda-4c48-4526-bfe9-a709ffde1267",
+              "name": "hjfs",
+              "describe": "合计份数 ",
+              "leave": 2
+            },
+            {
+              "id": "6f196dd7-e3ed-4518-bcd5-9547382ac0dd",
+              "name": "sehj",
+              "describe": "税额合计",
+              "leave": 2
+            },
+            {
+              "id": "25eef9bb-a661-4cf1-868a-30fbe6df73d8",
+              "name": "hjje",
+              "describe": "金额合计",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "560dcb88-df5f-4801-9a09-dfb0f88c3ad6",
+          "name": "jxdkhz",
+          "describe": "进项抵扣汇总",
+          "leave": 1,
+          "zflx": "list"
+        },
+        {
+          "id": "1824b1da-1a1c-40cb-9a3b-257fc033b745",
+          "name": "ncptjxx",
+          "describe": "农产品统计信息",
+          "leave": 1,
+          "zflx": "list"
+        },
+        {
+          "id": "00d5bd02-c94f-4e9b-a89b-3f1fc4259389",
+          "name": "skssq",
+          "describe": "税款所属期",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "bb93f1a8d2674b6fb615cfbd7113bfb2",
+    "type": "6",
+    "title": "入账查询",
+    "data": {
+      "sort": "12",
+      "type": [
+        6
+      ],
+      "title": "入账查询",
+      "path": "/NEWKP/JXFP/RZCX",
+      "parameterInstance": "qysh=[税号]&kprqq=[开票日期起]&kprqz=[开票日期止]&rzzl=[入账用途 01 未入账 02已入账（税前扣除） 03、已入账（不扣除）06、入账撤消]&pageindex=[页码]&fphm=[发票号]",
+      "requestParameters": [
+        {
+          "id": "351f9bfe-720a-42e8-a6d5-8202618e21d9",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "8a2fb13f-909b-47ff-9781-a170606c368b",
+          "name": "kprqq",
+          "describe": "开票日期起",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "0008e950-69e9-42c6-817c-508a4daf0625",
+          "name": "kprqz",
+          "describe": "开票日期止",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "36aabf8d-83db-4782-9acf-13416228b040",
+          "name": "fphm",
+          "describe": "发票号",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "701a824c-5ba8-41dc-a337-aa72ebb96e76",
+          "name": "rzzl",
+          "describe": "入账用途01 未入账 02 所得税税前扣除 03 所得税不扣除 06 入账撤消",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "5256bc0a-17cd-4bde-9c5f-3c46b61c3173",
+          "name": "pageindex",
+          "describe": "页码从1开始算起，每页50",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "67dc8a00-33ba-41e3-ac7f-c4e7adfdfa2d",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{     \"Result\": \"\",     \"Message\": \"成功\",     \"pageNumber\": \"1\",     \"pageSize\": \"50\",     \"total\": \"1\",     \"list\": [         {             \"zhbz\": \"N\",             \"gmfnsrsbh\": \"914407007398839729\",             \"zzfpDm\": \"\",             \"kprq\": \"2024-02-01 09:40:06\",             \"fphm\": \"24442000000050558884\",             \"zzfphm\": \"\",             \"xsfnsrsbh\": \"91440784MA512MBK1R\",             \"xsfmc\": \"广州市时代物业管理有限公司鹤山市分公司\",             \"je\": \"4707.63\",             \"se\": \"321.2\",             \"fprzztDm\": \"00\",             \"fpfxdjDm\": \"01\",             \"fpfxdjmc\": \"正常\",             \"fplxDm\": \"82\",             \"fplxmc\": \"数电票（普通发票）\",             \"fpkjztDm\": \"0\",             \"fpkjztmc\": \"正常\",             \"fppzDm\": \"02\",             \"fplyDm\": \"2\"         }     ] }",
+      "illustrate": "说明：返回值中有很多字段，需要对一下电局所展示的内容。",
+      "messageData": [
+        {
+          "id": "83b8a75f-c460-4e4f-a854-c2af9a08503c",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "21fb54b1-d7d3-4874-8c98-e046df3bbbfa",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "bab29b52-24fe-4d8d-9972-4dd8c5aa7ce0",
+          "name": "pageNumber",
+          "describe": "条数",
+          "leave": 1
+        },
+        {
+          "id": "d228926a-f863-4cf6-8088-4bbfa7b3c3ca",
+          "name": "pageSize",
+          "describe": "页面",
+          "leave": 1
+        },
+        {
+          "id": "f9049594-543e-4b16-a67f-20c7a9cca088",
+          "name": "total",
+          "describe": "内容",
+          "leave": 1,
+          "children": []
+        },
+        {
+          "id": "080486fa-1c8a-4c86-93f4-2f631cccc0db",
+          "name": "list",
+          "describe": "列表",
+          "leave": 1,
+          "children": [
+            {
+              "id": "329b3b3c-8577-42a7-b5d4-8f86ef93c09f",
+              "name": "zhbz",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "1e331b01-c3c3-4b5a-8ebf-835e9a5db79a",
+              "name": "gmfnsrsbh",
+              "describe": "购方税号",
+              "leave": 2
+            },
+            {
+              "id": "da23c6c7-26e2-477e-9621-e8498730c72c",
+              "name": "zzfpDm",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "1d88f23b-00f8-4393-af28-23a7a1f27c0c",
+              "name": "zzfphm",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "16611481-3d5a-4c30-9ac7-b82b4d485aff",
+              "name": "kprq",
+              "describe": "开票日期",
+              "leave": 2
+            },
+            {
+              "id": "4069adc2-26c5-4949-bba8-644f5136f533",
+              "name": "fphm",
+              "describe": "发票号码",
+              "leave": 2
+            },
+            {
+              "id": "99890313-4ebd-43e8-9b90-22b2e41fdc36",
+              "name": "xsfnsrsbh",
+              "describe": "销方税号",
+              "leave": 2
+            },
+            {
+              "id": "e740c654-dbe7-4be3-909c-a42ebbe64459",
+              "name": "xsfmc",
+              "describe": "销方名称",
+              "leave": 2
+            },
+            {
+              "id": "bda458b8-f9ad-4e5b-88e7-f5ddcab6c13a",
+              "name": "je",
+              "describe": "金额",
+              "leave": 2
+            },
+            {
+              "id": "82906733-ed51-495f-8063-f09da0d68f70",
+              "name": "se",
+              "describe": "税额",
+              "leave": 2
+            },
+            {
+              "id": "16fcf757-632a-41b6-9a8e-16950acdba39",
+              "name": "fprzztDm",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "5a22fee0-d067-44aa-a539-74125cf94dbb",
+              "name": "fpfxdjDm",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "6444bd34-8c83-4dab-bc2f-2a9c1ed5db00",
+              "name": "fpfxdjmc",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "d73d0a1f-cff0-48be-bbac-1687d6578f13",
+              "name": "fplxDm",
+              "describe": "发票类型代码",
+              "leave": 2
+            },
+            {
+              "id": "30c8bab5-9dff-457d-b19e-abea13f1516b",
+              "name": "fplxmc",
+              "describe": "发票类型名称",
+              "leave": 2
+            },
+            {
+              "id": "2f320bf7-ca78-4c31-b561-f1dae4e71a37",
+              "name": "fpkjztDm",
+              "describe": "发票开具状态代码",
+              "leave": 2
+            },
+            {
+              "id": "02713491-11ba-46f8-bf65-13b5f75e740e",
+              "name": "fpkjztmc",
+              "describe": "发票开具状态名称",
+              "leave": 2
+            },
+            {
+              "id": "54fb9450-afd1-463f-9c39-60e764b8e75a",
+              "name": "fppzDm",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "2a4ed0b2-5ee8-4355-ae19-da01030507b8",
+              "name": "fplyDm",
+              "describe": "",
+              "leave": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "947e5e3853274215b0e63075fe6121df",
+    "type": "6",
+    "title": "发票状态查询",
+    "data": {
+      "sort": "13",
+      "type": [
+        6
+      ],
+      "title": "发票状态查询",
+      "path": "/NEWKP/JXFP/FPZTCX",
+      "parameterInstance": "qysh=[税号]&fphm=[发票号]&kprq=[开票日期]&token=",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"成功\",     \"zZSYT_DM\": \"ZZ07\",     \"zzsytmc\": \"已抵扣\",     \"xFS_SKSSQ\": \"\",     \"xfsytmc\": \"未使用\",     \"zZS_SKSSQ\": \"202406\",     \"xFSYT_DM\": \"XF00\",     \"code\": \"200\",     \"ycfpbsmc\": \"正常\",     \"yCFPBS_DM\": \"\",     \"message\": \"\",     \"fxlx\": \"01\",     \"fpkjfxlxmc\": \"正常\",     \"fprzztDm\": \"00\",     \"fprzztmc\": \"未入账\",     \"lrrq\": \"--\",     \"fpxzcs\": \"0\",     \"rzsj\": \"--\",     \"gjbq\": \"1\",     \"fphm\": \"24942000000023495123\",     \"zzfphm\": \"\",     \"zzfpDm\": \"\",     \"fplyDm\": \"2\",     \"fplxDm\": \"81\",     \"fppzDm\": \"01\",     \"fpztDm\": \"01\",     \"sflzfp\": \"Y\",     \"kpfnsrsbh\": \"913502006120201234\",     \"xsfnsrsbh\": \"913502006120201234\",     \"xsfmc\": \"某（中国）有限公司\",     \"gmfnsrsbh\": \"914301006850271234\",     \"gmfmc\": \"某医药有限公司\",     \"kprq\": \"2024-06-06 11:59:02\",     \"hjje\": \"3153.06\",     \"hjse\": \"409.9\",     \"xsfssjswjgDm\": \"REDACTED_MOBILE\",     \"gmfssjswjgDm\": \"REDACTED_MOBILE\",     \"fpkjfsDm\": \"1\",     \"kpr\": \"开票员\",     \"jshj\": \"3562.96\",     \"gmfzrrbz\": \"N\",     \"tdyslxmc\": \"\",     \"xsfssjswjgmc\": \"国家税务总局厦门市税务局\",     \"ypzt\": \"{\\r\\n  \\\"zZSYT_DM\\\": \\\"ZZ07\\\",\\r\\n  \\\"zzsytmc\\\": \\\"已抵扣\\\",\\r\\n  \\\"xFS_SKSSQ\\\": \\\"\\\",\\r\\n  \\\"xfsytmc\\\": \\\"未使用\\\",\\r\\n  \\\"zZS_SKSSQ\\\": \\\"202406\\\",\\r\\n  \\\"xFSYT_DM\\\": \\\"XF00\\\",\\r\\n  \\\"code\\\": \\\"200\\\",\\r\\n  \\\"ycfpbsmc\\\": \\\"正常\\\",\\r\\n  \\\"yCFPBS_DM\\\": \\\"\\\",\\r\\n  \\\"message\\\": \\\"\\\",\\r\\n  \\\"fxlx\\\": \\\"01\\\",\\r\\n  \\\"fpkjfxlxmc\\\": \\\"正常\\\"\\r\\n}\",     \"ztxx\": \"{\\r\\n  \\\"fprzztDm\\\": \\\"00\\\",\\r\\n  \\\"fprzztmc\\\": \\\"未入账\\\",\\r\\n  \\\"lrrq\\\": \\\"--\\\",\\r\\n  \\\"fpxzcs\\\": \\\"0\\\",\\r\\n  \\\"rzsj\\\": \\\"--\\\"\\r\\n}\",     \"jbxx\": \"{\\r\\n  \\\"gjbq\\\": \\\"1\\\",\\r\\n  \\\"fphm\\\": \\\"24942000000023491234\\\",\\r\\n  \\\"zzfphm\\\": \\\"\\\",\\r\\n  \\\"zzfpDm\\\": \\\"\\\",\\r\\n  \\\"fplyDm\\\": \\\"2\\\",\\r\\n  \\\"fplxDm\\\": \\\"81\\\",\\r\\n  \\\"fppzDm\\\": \\\"01\\\",\\r\\n  \\\"fpztDm\\\": \\\"01\\\",\\r\\n  \\\"sflzfp\\\": \\\"Y\\\",\\r\\n  \\\"kpfnsrsbh\\\": \\\"913502006120201234\\\",\\r\\n  \\\"xsfnsrsbh\\\": \\\"913502006120201234\\\",\\r\\n  \\\"xsfmc\\\": \\\"某（中国）有限公司\\\",\\r\\n  \\\"gmfnsrsbh\\\": \\\"914301006850271234\\\",\\r\\n  \\\"gmfmc\\\": \\\"某医药有限公司\\\",\\r\\n  \\\"kprq\\\": \\\"2024-06-06 11:59:02\\\",\\r\\n  \\\"hjje\\\": 3153.06,\\r\\n  \\\"hjse\\\": 409.9,\\r\\n  \\\"xsfssjswjgDm\\\": \\\"REDACTED_MOBILE\\\",\\r\\n  \\\"gmfssjswjgDm\\\": \\\"REDACTED_MOBILE\\\",\\r\\n  \\\"fpkjfsDm\\\": \\\"1\\\",\\r\\n  \\\"kpr\\\": \\\"开票员\\\",\\r\\n  \\\"jshj\\\": 3562.96,\\r\\n  \\\"gmfzrrbz\\\": \\\"N\\\",\\r\\n  \\\"tdyslxmc\\\": \\\"\\\",\\r\\n  \\\"xsfssjswjgmc\\\": \\\"国家税务总局厦门市税务局\\\"\\r\\n}\" }",
+      "illustrate": "说明：返回值中有很多字段，需要对一下电局所展示的内容。",
+      "requestParameters": [
+        {
+          "id": "cc0c1d66-16a8-463a-9159-f26a3622b868",
+          "name": "qysh",
+          "describe": "企业税号，与spid不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "c3d1ec10-025f-4f73-96e5-cf74f0bb0a88",
+          "name": "fphm",
+          "describe": "发票号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "a227a4e3-7767-4a28-a907-eaf63c0cc902",
+          "name": "kprq",
+          "describe": "开票日期（格式：yyyy-mm-dd）",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "cfad909d-f8bd-44f0-b413-8877354c5bb3",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "a1c198d7-6e10-4ce0-8a73-07bf36b8a904",
+          "name": "spid",
+          "describe": "终端id ,与qysh不能同时为空",
+          "leave": 1,
+          "isbt": "否"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "8b3155c3-e502-43f9-bbe9-004ccd91ae00",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "8efb2f58-bf1b-4cc5-8eb0-b54b2c107f32",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "e35979af-07a9-41a4-8771-a04944af1c9f",
+          "name": "zzsytmc",
+          "describe": "增值税用途标签",
+          "leave": 1
+        },
+        {
+          "id": "89ca83b7-97ea-4871-812d-ebb127c04f07",
+          "name": "xFS_SKSSQ",
+          "describe": "消费税勾选属期",
+          "leave": 1
+        },
+        {
+          "id": "eb7dbdbe-7bb1-49b4-9c14-ae95e339adf4",
+          "name": "xfsytmc",
+          "describe": "消费税用途标签",
+          "leave": 1
+        },
+        {
+          "id": "4f4031cd-8c73-46ae-aeae-af5ac34353ce",
+          "name": "zZS_SKSSQ",
+          "describe": "增值税勾选属期",
+          "leave": 1
+        },
+        {
+          "id": "e659b771-3d39-468a-8d34-0416f94dc85c",
+          "name": "fpkjfxlxmc",
+          "describe": "发票风险等级",
+          "leave": 1
+        },
+        {
+          "id": "fc3ed976-28e4-44a0-b00c-30655799ad98",
+          "name": "fprzztmc",
+          "describe": "发票入账状态",
+          "leave": 1
+        },
+        {
+          "id": "b1eaa2f0-79e8-4c16-b2ad-f1cc587b5d31",
+          "name": "rzsj",
+          "describe": "发票入账时间",
+          "leave": 1
+        },
+        {
+          "id": "95a10789-6249-48b9-bd6c-892b5d0f6bfb",
+          "name": "fpztDm",
+          "describe": "发票状态代码01-正常 02-已作废 03-已红冲-全额 04-已红冲-部分",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "04d162eb97fe4b5881430205d71c9463",
+    "type": "6",
+    "title": "\"统计确认\"取消",
+    "data": {
+      "type": [
+        6
+      ],
+      "sort": "16",
+      "path": "/NEWKP/JXFP/QRSQTJQX",
+      "title": "\"统计确认\"取消",
+      "requestParameters": [
+        {
+          "id": "08df136e-6e91-4f16-baba-696961180978",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1
+        },
+        {
+          "id": "f6852daa-2bc8-41f2-a89a-bae9d65c093e",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "40a611ea-7436-438a-84db-32579f14a608",
+          "name": "Result",
+          "describe": "开票结果",
+          "leave": 1
+        },
+        {
+          "id": "cd318087-a5aa-48eb-94ca-cb89ce69971b",
+          "name": "Message",
+          "describe": "信息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "4f731a18c04641e3b8d86dbb0f149d1a",
+    "type": "6",
+    "title": "(抽取平台)发票认证",
+    "data": {
+      "sort": "18",
+      "type": [
+        6
+      ],
+      "title": "(抽取平台)发票认证",
+      "path": "/api/jcsk",
+      "requestParameters": [
+        {
+          "id": "43952720-846f-45aa-8058-1cdd6f4a161c",
+          "name": "lx",
+          "describe": "类型  固定值  sjrz",
+          "leave": 1,
+          "isbt": "是",
+          "zflx": "字符"
+        },
+        {
+          "id": "866d7ff4-bbba-43d4-99dc-3dc42e2c4a13",
+          "name": "token",
+          "describe": "授权token",
+          "leave": 1,
+          "isbt": "是",
+          "zflx": "字符"
+        },
+        {
+          "id": "1e8994db-80f8-4bbf-a421-abff6a820848",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1,
+          "isbt": "是",
+          "zflx": "字符"
+        },
+        {
+          "id": "3dbd1740-f5fc-48bd-8474-10618d376c86",
+          "name": "id",
+          "describe": "认证申请id",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "17118222-e0fd-449c-a27c-016a81a2c41e",
+          "name": "rzlx",
+          "describe": "类型 0 抵扣勾选  1 不抵扣勾选 2 小规模处购进农产品 3 发票入账",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "1d56399a-28dc-4c95-ab03-b7d30f7585ec",
+          "name": "list",
+          "describe": "发票数据列表",
+          "leave": 1,
+          "isbt": "是",
+          "children": [
+            {
+              "id": "cbf9c195-bc74-4612-a5ce-99ba0171fae6",
+              "name": "sfdk",
+              "describe": "是否抵扣",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "f7d91020-af8d-4509-8f55-bcea7ef0f6fa",
+              "name": "fphm",
+              "describe": "发票号码",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "04f3515a-96d6-4bc0-b315-04fe7e036533",
+              "name": "qdfphm",
+              "describe": "全电发票号（全电纸质发票号时必需）",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "48f1979c-1129-4542-bc01-303f3455cd82",
+              "name": "kpje",
+              "describe": "开票金额",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "ebf5f551-aec6-44f9-91cd-fe2b61f50c96",
+              "name": "kpse",
+              "describe": "开票税额",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "09c05c89-19ac-460e-ab8f-e7f892f3d008",
+              "name": "kdkse",
+              "describe": "抵扣税额",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "d462bc44-f62f-4d14-afe4-f52a942f10ee",
+              "name": "xfsh",
+              "describe": "销方税号",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "6f7e9b77-a8a0-4aa7-b34e-1a820d98f540",
+              "name": "xfmc",
+              "describe": "销方名称",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "d38df071-0b64-4bd3-8103-95ece3a51952",
+              "name": "bdkyy",
+              "describe": "不抵扣原因",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "a77f435c-d529-44cb-b97b-c5d509673b26",
+              "name": "rzyt",
+              "describe": "入账用途",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "22ad99d9-c473-4f56-8e4f-b576a402a4a1",
+              "name": "ycllx",
+              "describe": "预处理类型*",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "22ebaa47-a806-4bb8-a51c-5ea17a469cc2",
+              "name": "qysh",
+              "describe": "购方税号",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "b785b711-cf3c-4772-8352-821ae20e32af",
+              "name": "kprq",
+              "describe": "开票日期",
+              "leave": 2,
+              "isbt": "是"
+            },
+            {
+              "id": "41bebee0-d37f-4143-a0f4-3bad29831b61",
+              "name": "fpzl",
+              "describe": "发票种类",
+              "leave": 2,
+              "isbt": "是"
+            }
+          ],
+          "zflx": "list"
+        }
+      ],
+      "messageData": [
+        {
+          "id": "a9cb42b9-72c5-4133-ac54-1d3b0127fdec",
+          "name": "Result",
+          "describe": "新增结果",
+          "leave": 1
+        },
+        {
+          "id": "64f40232-fd20-4f0f-a1c8-ad92ac601482",
+          "name": "Message",
+          "describe": "结果信息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "b95bec7ee8a548ab9c7a56aaa310bb8e",
+    "type": "6",
+    "title": "(抽取平台)发票认证结果",
+    "data": {
+      "sort": "19",
+      "type": [
+        6
+      ],
+      "title": "(抽取平台)发票认证结果",
+      "path": "/api/jcsk",
+      "requestParameters": [
+        {
+          "id": "bfdee68b-ddc8-47f5-923a-9abc76e0771b",
+          "name": "lx",
+          "describe": "类型 用固定值 rzjg",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "bfb8f5ee-5795-4dfa-a792-c91862c56fb3",
+          "name": "token",
+          "describe": "授权token",
+          "leave": 1
+        },
+        {
+          "id": "e64bea5a-7e8c-4a14-982a-060a1f31ab58",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1
+        },
+        {
+          "id": "af4904d8-87d7-4e22-863c-8486825c14f8",
+          "name": "id",
+          "describe": "申请的id",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "644364ef-3414-48ee-bf06-971caafc5ff0",
+          "name": "Result",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "bc636ffe-57c6-4d52-921f-00065106cf4e",
+          "name": "Message",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "93f2640f-3b53-474f-b99a-a2ef310ff897",
+          "name": "total",
+          "describe": "返回结果行数",
+          "leave": 1
+        },
+        {
+          "id": "64f2d109-c1a3-48fb-8709-eb5c9e388397",
+          "name": "rows",
+          "describe": "结果行",
+          "leave": 1,
+          "zflx": "list",
+          "children": [
+            {
+              "id": "94c2140b-2b69-4e5c-ad2c-d0136b725fb2",
+              "name": "FPZL",
+              "describe": "发票种类",
+              "leave": 2
+            },
+            {
+              "id": "85cd5275-6dc7-41a0-beed-2a4d34cb5f26",
+              "name": "FPHM",
+              "describe": "发票号码",
+              "leave": 2
+            },
+            {
+              "id": "349b9ae3-e215-4379-b804-e73f3b74ca73",
+              "name": "QDFPHM",
+              "describe": "数电发票号",
+              "leave": 2
+            },
+            {
+              "id": "3ce745a7-3ed0-499e-835d-3501eb88211f",
+              "name": "SFDK",
+              "describe": "是否抵扣",
+              "leave": 2
+            },
+            {
+              "id": "fa8355bb-d29a-4e44-b715-490df4dd879a",
+              "name": "KPJE",
+              "describe": "开票金额",
+              "leave": 2
+            },
+            {
+              "id": "5b87c3f1-a73a-4174-8cdf-aa5eaaeeae23",
+              "name": "KPSE",
+              "describe": "开票税额",
+              "leave": 2
+            },
+            {
+              "id": "f61fb641-b336-4f52-a7f2-4e6396d10257",
+              "name": "KDKSE",
+              "describe": "可抵扣税号",
+              "leave": 2
+            },
+            {
+              "id": "83043052-a82c-4722-8b07-69690fce0cd9",
+              "name": "XFSH",
+              "describe": "销方税号",
+              "leave": 2
+            },
+            {
+              "id": "a2a394b5-99c7-4817-ac8b-9c6a4828d077",
+              "name": "XFMC",
+              "describe": "销方名称",
+              "leave": 2
+            },
+            {
+              "id": "41644241-8790-4004-a6b4-a176fdcfa654",
+              "name": "BDKYY",
+              "describe": "不抵扣原因",
+              "leave": 2
+            },
+            {
+              "id": "8924290a-ea53-40d8-aa9e-e750b84ad175",
+              "name": "RZYT",
+              "describe": "认证用途",
+              "leave": 2
+            },
+            {
+              "id": "a4f05050-7e12-48db-9db0-0bd8a55aee92",
+              "name": "YCLLX",
+              "describe": "",
+              "leave": 2
+            },
+            {
+              "id": "a8cc39b2-dda2-4d87-b6f4-dacdb1a83102",
+              "name": "QYSH",
+              "describe": "购方税号",
+              "leave": 2
+            },
+            {
+              "id": "4e592499-d339-40ee-afd4-0cf7aa27e8cb",
+              "name": "RZJG",
+              "describe": "认证结果",
+              "leave": 2
+            },
+            {
+              "id": "8b55ddae-3493-4b03-a337-156b72a739e8",
+              "name": "RZJGXX",
+              "describe": "认证结果信息",
+              "leave": 2
+            }
+          ]
+        },
+        {
+          "id": "b2f614eb-f11a-47fd-8e81-3e56968db88d",
+          "name": "CLJG",
+          "describe": "处理结果",
+          "leave": 1
+        },
+        {
+          "id": "ff2d39bb-c749-4393-ba03-f5385ad85514",
+          "name": "CLSJ",
+          "describe": "处理时间",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "13035197b1724f518306b9da6955ef63",
+    "type": "3,6",
+    "title": "二维码登陆等待",
+    "data": {
+      "sort": "20",
+      "type": [
+        3,
+        6
+      ],
+      "title": "二维码登陆等待",
+      "path": "/NEWKP/TERM/EWMDD",
+      "parameterInstance": "spid=",
+      "requestParameters": [
+        {
+          "id": "e0395d29-5335-48e5-9876-af521f17c680",
+          "name": "spid",
+          "describe": "终端ID",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "95680b8e-fa09-43ad-a2ea-60eb624f7e83",
+          "name": "token",
+          "describe": "token",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "responseExample": "{\"Result\":\"1\",\"Message\":\"调用成功\"}",
+      "illustrate": "调用说明：一般流程是：调用完10的LOGIN（此接口返回二维码的img）后，将二维码展示给操作者，然后调用此接口进行等待扫码完成。",
+      "messageData": [
+        {
+          "id": "ab536a71-c4c9-4888-8c12-0ae83f938c47",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "52e4f2f0-12a2-4312-921e-40e95ee394e7",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "344a763faec8464092722925eb8e0638",
+    "type": "6",
+    "title": "(抽取平台)全量发票数据",
+    "data": {
+      "type": [
+        6
+      ],
+      "sort": "20",
+      "title": "(抽取平台)全量发票数据",
+      "path": "/api/jcsk",
+      "requestParameters": [
+        {
+          "id": "2dae6b60-b9cc-474c-bcce-1b87407ba665",
+          "name": "lx",
+          "describe": "类型，固值传 data",
+          "leave": 1,
+          "isbt": "是",
+          "zflx": "字符"
+        },
+        {
+          "id": "04861ba5-bce8-4db2-a4f6-b830945f6730",
+          "name": "sjlx",
+          "describe": "数据类型 1进项  2销项",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "e6c3b9ad-7953-460e-a062-e8ba2e37f20d",
+          "name": "kprqq",
+          "describe": "日期起",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "6d20571a-3f5c-40c9-8fda-6f9c33b737dd",
+          "name": "kprqz",
+          "describe": "日期止",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "909ae8a6-7163-45b9-a5a1-40e3118a6442",
+          "name": "fphm",
+          "describe": "发票号码",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "ee4e6e85-ef0a-4ba9-bfbc-218cd651f622",
+          "name": "pageindex",
+          "describe": "页码 从1开始",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "a6a100f7-13b3-49df-b424-9752c091fe3f",
+          "name": "pagesize",
+          "describe": "每页数",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "ae5f5ead-fe80-483e-8a73-ea3302fa0189",
+          "name": "fileDown",
+          "describe": "是否需要下载文件  0不需要 1需要",
+          "leave": 1,
+          "isbt": "否"
+        },
+        {
+          "id": "0a9ae03b-fb2e-470e-8959-fe58b352b65d",
+          "name": "token",
+          "describe": "授权token",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "df3d5563-d5c1-405e-97f0-04ff9cf1434d",
+          "name": "ver",
+          "describe": "固定用2",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "3ae652f6-8497-4773-bbab-dfddc6518650",
+          "name": "dfnsrsbh",
+          "describe": "税号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "9b572635-f730-41df-b227-f1740d818a85",
+          "name": "rqlx",
+          "describe": "日期类型 0 开票日期 1更新日期",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "39c6db38-a5d9-4ced-9f64-a7f750ead0ff",
+          "name": "Result",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "4c0f3de9-eaa3-4227-85ce-bff3a2dcf3a1",
+          "name": "Row",
+          "describe": "数据行",
+          "leave": 1,
+          "children": [
+            {
+              "id": "bbe49db3-7661-4405-8ebc-7dc7a3b13774",
+              "name": "FPHM",
+              "describe": "发票号码",
+              "leave": 2
+            },
+            {
+              "id": "825a1168-e5d0-449f-a083-d53ab526b25e",
+              "name": "SDFPHM",
+              "describe": "数电发票号",
+              "leave": 2
+            },
+            {
+              "id": "c514e89f-1252-4f31-b479-2a51c6b2c5dc",
+              "name": "XFSBH",
+              "describe": "销方税号",
+              "leave": 2
+            },
+            {
+              "id": "398f02d5-98a7-47b4-832e-27063c464538",
+              "name": "XFMC",
+              "describe": "销方名称",
+              "leave": 2
+            },
+            {
+              "id": "6ed485f9-0f94-4f6a-80dd-4f536c8768c5",
+              "name": "GFSBH",
+              "describe": "购方税号",
+              "leave": 2
+            },
+            {
+              "id": "b59953b6-b72f-4afa-8572-b3cc4dbd35de",
+              "name": "GMFMC",
+              "describe": "购方名称",
+              "leave": 2
+            },
+            {
+              "id": "3322f753-c46f-458b-a03c-26159487b639",
+              "name": "KPRQ",
+              "describe": "开票日期",
+              "leave": 2
+            },
+            {
+              "id": "ed92fe50-4c88-40a6-8d19-89e44f76e298",
+              "name": "JE",
+              "describe": "总不含税金额",
+              "leave": 2
+            },
+            {
+              "id": "ffb41e53-9d38-42ab-93a3-ffcc3abbfc4f",
+              "name": "SE",
+              "describe": "总税额",
+              "leave": 2
+            },
+            {
+              "id": "82fdf1d5-17c8-4aef-817e-249e98f6d33a",
+              "name": "FPLY",
+              "describe": "发票来源",
+              "leave": 2
+            },
+            {
+              "id": "be691d32-fdb1-43eb-8917-3392b517469d",
+              "name": "FPPZ",
+              "describe": "发票种类",
+              "leave": 2
+            },
+            {
+              "id": "877bb074-7afa-41ab-ab23-4cc7bfb6ee68",
+              "name": "FPZT",
+              "describe": "发票状态",
+              "leave": 2
+            },
+            {
+              "id": "8b7b7754-d192-48cd-bb5c-e2a4d3fdd2ec",
+              "name": "FPFXDJ",
+              "describe": "风险等级",
+              "leave": 2
+            },
+            {
+              "id": "be8689ec-61da-49be-99dc-ae0ceedae847",
+              "name": "KPR",
+              "describe": "开票人",
+              "leave": 2
+            },
+            {
+              "id": "254e066b-e302-4781-9c16-46776ba232b3",
+              "name": "BZ",
+              "describe": "备注",
+              "leave": 2
+            },
+            {
+              "id": "d6b3746d-d8f4-47d5-8929-0232dbfd5f6d",
+              "name": "SJURL",
+              "describe": "税务pdf url",
+              "leave": 2
+            },
+            {
+              "id": "db3e673f-91e1-47a1-a2e1-7b61e957d259",
+              "name": "GMFDZDH",
+              "describe": "购方地址电话",
+              "leave": 2
+            },
+            {
+              "id": "803a0a36-c259-4296-8366-47e9e09ab25b",
+              "name": "GMFYHZH",
+              "describe": "购方银行账号",
+              "leave": 2
+            },
+            {
+              "id": "c9e4706e-4c99-4be0-add7-8f237eebd159",
+              "name": "XFDZDH",
+              "describe": "销方地址电话",
+              "leave": 2
+            },
+            {
+              "id": "853565ca-e5e1-4df4-b633-8c72f06981f7",
+              "name": "XFYHZH",
+              "describe": "销方银行账号",
+              "leave": 2
+            },
+            {
+              "id": "31ac8719-14c5-49de-af25-84c84d144d82",
+              "name": "JYM",
+              "describe": "校验码",
+              "leave": 2
+            },
+            {
+              "id": "770b29c9-e002-4cde-a808-3cbda83a9b5e",
+              "name": "SSQ",
+              "describe": "认证所属期",
+              "leave": 2
+            },
+            {
+              "id": "caebd63d-5d12-43c5-8d64-42538c4237dc",
+              "name": "GXSJ",
+              "describe": "勾选时间",
+              "leave": 2
+            },
+            {
+              "id": "a1cf3b72-b2e3-414b-a365-1903888583a6",
+              "name": "GXZTDM",
+              "describe": "勾选状态代码",
+              "leave": 2
+            },
+            {
+              "id": "7737f617-ce65-4c0e-8c52-be8f2254a819",
+              "name": "YXDKSE",
+              "describe": "有效抵扣税额",
+              "leave": 2
+            },
+            {
+              "id": "496e0591-7c52-464a-b56b-cb142634104f",
+              "name": "TDYSLXMC",
+              "describe": "特定要素名称",
+              "leave": 2
+            },
+            {
+              "id": "1ef350fb-8a2e-4555-8328-94ebb557bb49",
+              "name": "MX",
+              "describe": "明细",
+              "leave": 2,
+              "children": [
+                {
+                  "id": "0b633741-b134-4ce2-9b29-2e5c3c18dab0",
+                  "name": "XH",
+                  "describe": "序号",
+                  "leave": 3
+                },
+                {
+                  "id": "540b2719-393b-4e01-9ba2-4a88f4d9235a",
+                  "name": "SSFLBM",
+                  "describe": "分类编码",
+                  "leave": 3
+                },
+                {
+                  "id": "01794ac9-207c-4d9e-b201-91b3e153d016",
+                  "name": "HWHYSLWMC",
+                  "describe": "货物名称",
+                  "leave": 3
+                },
+                {
+                  "id": "03b25ff3-b01d-46c0-87be-9cc7fa31c93a",
+                  "name": "GGXH",
+                  "describe": "规格型号",
+                  "leave": 3
+                },
+                {
+                  "id": "9268ce0b-8bd4-4a01-b6ac-7f6ad7073ebe",
+                  "name": "DW",
+                  "describe": "单位",
+                  "leave": 3
+                },
+                {
+                  "id": "f5a72206-977f-45c0-9db4-b81fbf3d9d51",
+                  "name": "SL",
+                  "describe": "数量",
+                  "leave": 3
+                },
+                {
+                  "id": "66ec8679-38ea-4a49-a7b3-7481af821254",
+                  "name": "DJ",
+                  "describe": "单价",
+                  "leave": 3
+                },
+                {
+                  "id": "1961dc59-76bb-4d85-8d17-cdbd3fdc4819",
+                  "name": "JE",
+                  "describe": "不含税金额",
+                  "leave": 3
+                },
+                {
+                  "id": "abc02747-8e4f-468e-8781-6750efbcedb5",
+                  "name": "SLV",
+                  "describe": "税率",
+                  "leave": 3
+                },
+                {
+                  "id": "4b26ed67-97bc-4aee-99a2-75c8b0d2c00a",
+                  "name": "SE",
+                  "describe": "税额",
+                  "leave": 3
+                }
+              ],
+              "zflx": "list"
+            }
+          ],
+          "zflx": "list"
+        },
+        {
+          "id": "173476fe-1826-4254-8cc9-2adb9cf788d1",
+          "name": "Message",
+          "describe": "",
+          "leave": 1
+        },
+        {
+          "id": "adc488e7-9690-4d61-93e9-23bc902e7cb6",
+          "name": "url",
+          "describe": "PDF下载链接",
+          "leave": 1
+        },
+        {
+          "id": "a24ca614-a187-492c-9b23-d7952b887194",
+          "name": " sjurl_pdf",
+          "describe": "税局PDF下载网址",
+          "leave": 1
+        },
+        {
+          "id": "76e10042-85e6-413b-b957-87d7123e4665",
+          "name": "sjurl_ofd",
+          "describe": "税局OFD下载网址",
+          "leave": 1
+        },
+        {
+          "id": "706edf19-d437-406c-b51a-4e7c80d55705",
+          "name": "sjurl_xml",
+          "describe": "税局XML下载网址",
+          "leave": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "337dafc823824938b5f2deefe74f64aa",
+    "type": "6",
+    "title": "(抽取平台)获取抽取平台token",
+    "data": {
+      "type": [
+        "6"
+      ],
+      "sort": "21",
+      "title": "(抽取平台)获取抽取平台token",
+      "path": "/api/jcsk",
+      "requestParameters": [
+        {
+          "id": "c9f11916-b4a3-4a13-95f9-8c24c276377e",
+          "name": "lx",
+          "describe": "固定传login",
+          "leave": 1,
+          "children": [],
+          "isbt": "是"
+        },
+        {
+          "id": "8edb3aca-ebf7-449c-91ec-54aaba8c1cb3",
+          "name": "UserName",
+          "describe": "抽取平台账号",
+          "leave": 1,
+          "isbt": "是"
+        },
+        {
+          "id": "ef24d4cd-4057-456d-ac37-eaf98c34a97f",
+          "name": "Password1",
+          "describe": "抽取平台密码",
+          "leave": 1,
+          "isbt": "是"
+        }
+      ],
+      "parameterInstance": "{\"lx\":\"login\",\"UserName\":\"demo_value\",\"Password1\":\"demo_value\"}",
+      "responseExample": "{     \"Result\": \"1\",     \"Message\": \"系统登陆成功。\",     \"Code\": \"000\",     \"ID\": \"[REDACTED_DEMO_TOKEN]\",     \"CZYID\": \"demo_czyid\" }",
+      "messageData": [
+        {
+          "id": "e88267cc-6608-4eaf-ae12-b6c86fccbdc3",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "98294f70-3370-4b0f-809b-da6f976fffc1",
+          "name": "Message",
+          "describe": "消息",
+          "leave": 1
+        },
+        {
+          "id": "997b617b-cb1d-475e-abf3-3fbdd4cd3ea4",
+          "name": "Code",
+          "describe": "消息代码",
+          "leave": 1
+        },
+        {
+          "id": "ce7fd42c-019e-4665-84ef-8f799c019554",
+          "name": "ID",
+          "describe": "token",
+          "leave": 1
+        },
+        {
+          "id": "9f3c2c29-2843-42a9-bc62-523d6fcbb7f3",
+          "name": "CZYID",
+          "describe": "操作员ID",
+          "leave": 1
+        }
+      ],
+      "illustrate": "json格式"
+    }
+  },
+  {
+    "id": "7950c44ac61b4f6c84fb103f96c30013",
+    "type": "6",
+    "title": "出口用途确认",
+    "data": {
+      "type": [
+        "6"
+      ],
+      "sort": "22",
+      "title": "出口用途确认",
+      "path": "/NEWKP/JXFP/CKYTQR",
+      "requestParameters": [
+        {
+          "id": "04bb0942-85ac-491e-8da9-55ff2e905477",
+          "name": "spid",
+          "describe": "终端id",
+          "leave": 1
+        },
+        {
+          "id": "63dc332d-30d1-442a-a349-c28c72db71d7",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1
+        },
+        {
+          "id": "38db9107-19f3-4f5c-964b-568d84a53c1b",
+          "name": "token",
+          "describe": "授权token",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "c4d5b3a9-94a2-4bbe-afce-cef7682697e0",
+          "name": "Result",
+          "describe": "结果",
+          "leave": 1
+        },
+        {
+          "id": "7475890b-48fc-4b10-8ca8-346dc595fcc2",
+          "name": "Message",
+          "describe": "信息",
+          "leave": 1
+        },
+        {
+          "id": "aa8018fb-0f9d-4328-8016-695ad2ee8cfa",
+          "name": "Rows",
+          "describe": "确认的发票列表",
+          "leave": 1,
+          "children": [
+            {
+              "id": "635fc849-ed76-4956-b0f0-65636c9adc3e",
+              "name": "FPHM",
+              "describe": "发票号码",
+              "leave": 2
+            }
+          ],
+          "zflx": "list"
+        }
+      ]
+    }
+  },
+  {
+    "id": "8bf5677f60cb48718c4a3a77db34533e",
+    "type": "6",
+    "title": "(抽取平台)同步记录查询",
+    "data": {
+      "type": [
+        "6"
+      ],
+      "sort": "23",
+      "title": "(抽取平台)同步记录查询",
+      "path": "/api/jcsk",
+      "requestParameters": [
+        {
+          "id": "c6d2f867-4c08-4f04-822f-4537eab2b075",
+          "name": "lx",
+          "describe": "固定填tbrz",
+          "leave": 1,
+          "children": []
+        },
+        {
+          "id": "907cf038-aaa1-4332-bb10-b5f1737c0323",
+          "name": "qysh",
+          "describe": "企业税号",
+          "leave": 1
+        },
+        {
+          "id": "8e013682-6d64-4c52-a69c-102a34f27939",
+          "name": "pageindex",
+          "describe": "页数",
+          "leave": 1
+        },
+        {
+          "id": "17569918-71de-4710-8136-a1ec7f47d579",
+          "name": "pagesize",
+          "describe": "页条数",
+          "leave": 1
+        },
+        {
+          "id": "508b38e3-b3d7-4271-b53c-e78ec704b2b5",
+          "name": "token",
+          "describe": "token秘钥",
+          "leave": 1
+        }
+      ],
+      "messageData": [
+        {
+          "id": "ff8f97f7-9d55-4d77-a259-018db975450b",
+          "name": "QSYF",
+          "describe": "起始月份",
+          "leave": 1
+        },
+        {
+          "id": "43b02140-4229-4ec3-88d2-f5d952571f3c",
+          "name": "TBSJ",
+          "describe": "同步时间",
+          "leave": 1
+        },
+        {
+          "id": "7bf3a5bc-991c-4a81-a6aa-3388d2c912d7",
+          "name": "JXBZ",
+          "describe": "功能",
+          "leave": 1
+        },
+        {
+          "id": "e4674497-e844-430d-9493-f052a0674540",
+          "name": "MESSAGE",
+          "describe": "类型",
+          "leave": 1
+        },
+        {
+          "id": "568077a0-b24f-4ae0-86a0-b404b53c217f",
+          "name": "YWLY",
+          "describe": "任务",
+          "leave": 1
+        },
+        {
+          "id": "2fb8c6ee-4c1e-4234-9199-bbbaa55a03f0",
+          "name": "JZRQ",
+          "describe": "截止月份",
+          "leave": 1
+        },
+        {
+          "id": "d9d54c93-941c-4e67-abe3-9fd67a89f89f",
+          "name": "TBMESSAGE",
+          "describe": "同步结果",
+          "leave": 1
+        },
+        {
+          "id": "d3585cdd-7a5e-409e-b90d-2492baf3df95",
+          "name": "TBJG",
+          "describe": "同步结果",
+          "leave": 1
+        }
+      ],
+      "parameterInstance": "{\"lx\":\"tbrz\",\"qysh\":\"REDACTED_TAXNO\",\"pageindex\":1,\"pagesize\":20,\"token\":\"demo_value\"}",
+      "responseExample": "{     \"total\": \"568\",     \"rows\": [         {             \"QSYF\": \"2026-05-05\",             \"TBSJ\": \"2026-05-05 18:01:01\",             \"JXBZ\": \"进项\",             \"MESSAGE\": \"当天同步\",             \"YWLY\": \"0\",             \"JZRQ\": \"2026-05-05\",             \"TBMESSAGE\": \"成功\",             \"TBJG\": \"成功\"         }     ],     \"Result\": \"1\",     \"Message\": \"成功\" }"
+    }
+  }
+]
